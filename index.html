@@ -66,11 +66,32 @@
       border-radius: 14px;
       font-weight: 700;
     }
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-postit {
+      background: #fef08a;
+      color: #422006;
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 7px 14px;
+      border: 1px solid #eab308;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-postit:hover {
+      background: #fde047;
+    }
     .btn-print {
       background: var(--accent-yellow);
       color: #000;
       font-weight: 700;
-      font-size: 1.08rem;
+      font-size: 1.02rem;
       padding: 7px 16px;
       border: none;
       border-radius: 5px;
@@ -299,7 +320,7 @@
       line-height: 1;
       padding: 2px 3px;
       border-radius: 3px;
-      color: #475569; /* Neutral gray default matching star */
+      color: #475569;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -315,7 +336,7 @@
       text-shadow: 0 0 6px rgba(245, 158, 11, 0.45);
     }
     .marker-btn.bookmarked {
-      color: var(--bookmark-blue); /* Bright blue when clicked */
+      color: var(--bookmark-blue);
       filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.65));
     }
     .marker-btn.bookmarked svg {
@@ -505,6 +526,125 @@
       border-color: var(--accent-cyan);
       color: #fff;
     }
+
+    /* Floating Post-It Sticky Note */
+    .postit-window {
+      position: fixed;
+      top: 75px;
+      right: 28px;
+      width: 360px;
+      min-width: 260px;
+      min-height: 240px;
+      height: 360px;
+      background: #fef08a;
+      color: #422006;
+      border: 2px solid #eab308;
+      border-radius: 8px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+      display: none;
+      flex-direction: column;
+      z-index: 9999;
+      resize: both;
+      overflow: hidden;
+    }
+    .postit-window.open {
+      display: flex;
+    }
+    .postit-header {
+      background: #fde047;
+      padding: 8px 12px;
+      cursor: move;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #eab308;
+      user-select: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+    .postit-mode-bar {
+      background: #fef9c3;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px dashed #ca8a04;
+      font-size: 0.78rem;
+      gap: 6px;
+    }
+    .postit-tab {
+      background: transparent;
+      border: 1px solid #ca8a04;
+      color: #713f12;
+      padding: 2px 7px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.76rem;
+    }
+    .postit-tab.active {
+      background: #ca8a04;
+      color: #fff;
+    }
+    .postit-context-label {
+      padding: 5px 12px 0 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #854d0e;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .postit-textarea {
+      flex: 1;
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      padding: 10px 12px;
+      font-family: "Comic Sans MS", "Segoe Print", "Segoe UI", sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.55;
+      color: #271504;
+      resize: none;
+    }
+    .postit-footer {
+      background: #fef9c3;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid #fde047;
+      font-size: 0.75rem;
+      color: #854d0e;
+    }
+    .postit-btn-small {
+      background: #eab308;
+      color: #422006;
+      border: none;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.75rem;
+    }
+    .postit-btn-small:hover {
+      background: #ca8a04;
+      color: #fff;
+    }
+    .postit-close {
+      background: transparent;
+      border: none;
+      color: #713f12;
+      font-weight: 900;
+      font-size: 1.1rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+    }
+    .postit-close:hover {
+      color: #dc2626;
+    }
   </style>
 </head>
 <body>
@@ -514,8 +654,32 @@
       <div class="app-title">⚖️ PERSONS AND FAMILY LAW REVIEWER BY PCGNG</div>
       <div class="badge-mode">3-PANE SYLLABUS VIEW</div>
     </div>
-    <button class="btn-print" onclick="window.print()">Print / PDF</button>
+    <div class="header-controls">
+      <button class="btn-postit" id="btnTogglePostit">📌 Post-It Note</button>
+      <button class="btn-print" onclick="window.print()">Print / PDF</button>
+    </div>
   </header>
+
+  <!-- Floating Post-It Sticky Note -->
+  <div class="postit-window" id="postitWindow">
+    <div class="postit-header" id="postitDragHandle">
+      <span>📌 STUDY POST-IT NOTE</span>
+      <button class="postit-close" id="btnClosePostit" title="Close note">✕</button>
+    </div>
+    <div class="postit-mode-bar">
+      <div>
+        <button class="postit-tab active" id="tabTopicNote">Current Topic</button>
+        <button class="postit-tab" id="tabGlobalNote">General Scratchpad</button>
+      </div>
+      <span id="postitSaveStatus">Saved</span>
+    </div>
+    <div class="postit-context-label" id="postitContextLabel">Topic: General</div>
+    <textarea class="postit-textarea" id="postitTextarea" placeholder="Type your bar review reminders, codal mnemonics, or professor's tips here..."></textarea>
+    <div class="postit-footer">
+      <span>Auto-saved locally</span>
+      <button class="postit-btn-small" id="btnExportNotes">Export All (.txt)</button>
+    </div>
+  </div>
 
   <main class="reviewer-workspace">
     <!-- Col 1: Left Pane (Syllabus Hierarchy) -->
@@ -576,6 +740,7 @@
     let flattenedSubtopics = [];
     let allCollapsed = false;
     let isPdfMode = false;
+    let postitMode = 'topic'; // 'topic' or 'global'
 
     const BOOKMARK_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
 
@@ -610,12 +775,10 @@
       localStorage.setItem('pfr_starred_cases', JSON.stringify([...set]));
     }
 
-    /* Unified Bookmark (supports both 'case' and 'subtopic') */
     function getBookmark() {
       try {
         const raw = localStorage.getItem('pfr_bookmark_v2');
         if (raw) return JSON.parse(raw);
-        // Migrate legacy case-only bookmark if present
         const legacy = localStorage.getItem('pfr_bookmarked_case');
         return legacy ? { type: 'case', id: legacy } : null;
       } catch (e) { return null; }
@@ -645,7 +808,6 @@
       const jumpBtn = document.getElementById('btnJumpBookmark');
       jumpBtn.disabled = !bm;
 
-      // Update Case Items
       document.querySelectorAll('.case-tree-item').forEach(li => {
         const id = li.getAttribute('data-case-id');
         const btn = li.querySelector('.bookmark-toggle-btn');
@@ -657,7 +819,6 @@
         }
       });
 
-      // Update Subtopic Items
       document.querySelectorAll('.subtopic-row').forEach(row => {
         const id = row.getAttribute('data-sub-id');
         const btn = row.querySelector('.bookmark-toggle-btn');
@@ -667,6 +828,135 @@
           btn.classList.toggle('bookmarked', !!isMatch);
           btn.title = isMatch ? 'Bookmarked (Where I stopped) - Click to remove' : 'Bookmark this subtopic';
         }
+      });
+    }
+
+    /* --- Post-It Note Logic --- */
+    function getAllPostitNotes() {
+      try {
+        const raw = localStorage.getItem('pfr_postit_notes');
+        return raw ? JSON.parse(raw) : { global: "" };
+      } catch (e) { return { global: "" }; }
+    }
+
+    function getActiveNoteKey() {
+      if (postitMode === 'global') return 'global';
+      if (currentSubtopicItem) {
+        return 'sub_' + (currentSubtopicItem.subtopic_id || currentSubtopicItem.subtopic_title);
+      }
+      return 'global';
+    }
+
+    function refreshPostitDisplay() {
+      const notes = getAllPostitNotes();
+      const key = getActiveNoteKey();
+      const textarea = document.getElementById('postitTextarea');
+      const label = document.getElementById('postitContextLabel');
+
+      textarea.value = notes[key] || "";
+      if (postitMode === 'global') {
+        label.textContent = "Scope: General Scratchpad (All Topics)";
+      } else {
+        const title = currentSubtopicItem ? currentSubtopicItem.subtopic_title : "General";
+        label.textContent = "Topic: " + title;
+      }
+    }
+
+    function saveCurrentPostitNote() {
+      const notes = getAllPostitNotes();
+      const key = getActiveNoteKey();
+      notes[key] = document.getElementById('postitTextarea').value;
+      localStorage.setItem('pfr_postit_notes', JSON.stringify(notes));
+      const status = document.getElementById('postitSaveStatus');
+      status.textContent = "Saved ✓";
+    }
+
+    function initPostitControls() {
+      const win = document.getElementById('postitWindow');
+      const toggleBtn = document.getElementById('btnTogglePostit');
+      const closeBtn = document.getElementById('btnClosePostit');
+      const tabTopic = document.getElementById('tabTopicNote');
+      const tabGlobal = document.getElementById('tabGlobalNote');
+      const textarea = document.getElementById('postitTextarea');
+      const exportBtn = document.getElementById('btnExportNotes');
+
+      toggleBtn.onclick = () => {
+        win.classList.toggle('open');
+        if (win.classList.contains('open')) {
+          refreshPostitDisplay();
+          textarea.focus();
+        }
+      };
+
+      closeBtn.onclick = () => win.classList.remove('open');
+
+      tabTopic.onclick = () => {
+        postitMode = 'topic';
+        tabTopic.classList.add('active');
+        tabGlobal.classList.remove('active');
+        refreshPostitDisplay();
+      };
+
+      tabGlobal.onclick = () => {
+        postitMode = 'global';
+        tabGlobal.classList.add('active');
+        tabTopic.classList.remove('active');
+        refreshPostitDisplay();
+      };
+
+      textarea.addEventListener('input', () => {
+        document.getElementById('postitSaveStatus').textContent = "Saving...";
+        saveCurrentPostitNote();
+      });
+
+      exportBtn.onclick = () => {
+        const notes = getAllPostitNotes();
+        let output = "PERSONS AND FAMILY LAW REVIEWER - POST-IT NOTES\n================================================\n\n";
+        if (notes.global) {
+          output += "[GENERAL SCRATCHPAD]\n" + notes.global + "\n\n------------------------------------------------\n\n";
+        }
+        flattenedSubtopics.forEach(item => {
+          const k = 'sub_' + (item.subtopic.subtopic_id || item.subtopic.subtopic_title);
+          if (notes[k] && notes[k].trim()) {
+            output += `[${item.subtopic.subtopic_title}]\n${notes[k].trim()}\n\n------------------------------------------------\n\n`;
+          }
+        });
+        const blob = new Blob([output], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'PFR_Study_Notes.txt';
+        a.click();
+        URL.revokeObjectURL(url);
+      };
+
+      // Drag support
+      const handle = document.getElementById('postitDragHandle');
+      let isDragging = false, startX = 0, startY = 0, initLeft = 0, initTop = 0;
+
+      handle.addEventListener('mousedown', (e) => {
+        if (e.target === closeBtn) return;
+        isDragging = true;
+        const rect = win.getBoundingClientRect();
+        initLeft = rect.left;
+        initTop = rect.top;
+        startX = e.clientX;
+        startY = e.clientY;
+        win.style.right = 'auto';
+        win.style.left = initLeft + 'px';
+        win.style.top = initTop + 'px';
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        win.style.left = Math.max(0, Math.min(window.innerWidth - 100, initLeft + dx)) + 'px';
+        win.style.top = Math.max(0, Math.min(window.innerHeight - 60, initTop + dy)) + 'px';
+      });
+
+      window.addEventListener('mouseup', () => {
+        isDragging = false;
       });
     }
 
@@ -802,7 +1092,7 @@
       });
     }
 
-    /* 1. Parser for Middle Pane (Overview) -> Bullets, --- Dividers, & Line-Start Article Badges */
+    /* 1. Parser for Middle Pane (Overview) */
     function formatOverviewMarkdown(text) {
       if (!text) return "";
       return text
@@ -823,7 +1113,7 @@
         });
     }
 
-    /* 2. Parser for Right Pane (Case Digest) -> Formats without Article Badges */
+    /* 2. Parser for Right Pane (Case Digest) */
     function formatDigestMarkdown(text) {
       if (!text) return "";
       return text
@@ -841,6 +1131,7 @@
     }
 
     async function initializeReviewer() {
+      initPostitControls();
       try {
         const response = await fetch('./syllabus.json?t=' + Date.now());
         if (!response.ok) {
@@ -904,7 +1195,6 @@
           const subKey = sub.subtopic_id || sub.subtopic_title;
           const isSubRead = readSubtopics.has(subKey);
 
-          // Subtopic Row with Bookmark Icon
           const subRow = document.createElement('div');
           subRow.className = 'subtopic-row' + 
                              (tIndex === 0 && sIndex === 0 ? ' active' : '') +
@@ -1032,12 +1322,36 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    function getSubtopicPdfPath(subtopic) {
-      if (subtopic.pdf_file) return subtopic.pdf_file;
+    /* Strips Windows-invalid characters (/:?*"<>|) so PDFs save cleanly */
+    function sanitizeFilename(name) {
+      return name.replace(/[\/\\:\*\?"<>\|]/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function getPdfCandidatePaths(subtopic) {
+      const paths = [];
+      if (subtopic.pdf_file) paths.push(subtopic.pdf_file);
+
       if (subtopic.subtopic_title) {
-        return `PDFs/${subtopic.subtopic_title}.pdf`;
+        const rawTitle = subtopic.subtopic_title;
+        const cleanTitle = sanitizeFilename(rawTitle);
+
+        paths.push(`PDFs/${rawTitle}.pdf`);
+        paths.push(`PDFs/${rawTitle.toUpperCase()}.pdf`);
+
+        if (cleanTitle !== rawTitle) {
+          paths.push(`PDFs/${cleanTitle}.pdf`);
+          paths.push(`PDFs/${cleanTitle.toUpperCase()}.pdf`);
+        }
       }
-      return null;
+
+      // Also check matching filename based on overview_file (e.g., Overviews/.../C 1. Legitimated Children.txt -> PDFs/C 1. Legitimated Children.pdf)
+      if (subtopic.overview_file) {
+        const baseName = subtopic.overview_file.split('/').pop().replace(/\.txt$/i, '');
+        paths.push(`PDFs/${baseName}.pdf`);
+        paths.push(`PDFs/${baseName.toUpperCase()}.pdf`);
+      }
+
+      return [...new Set(paths)];
     }
 
     function updatePdfToggleButton() {
@@ -1072,6 +1386,9 @@
       }
 
       document.getElementById('activeSubtopicLabel').textContent = subtopic.subtopic_title;
+      if (postitMode === 'topic') {
+        refreshPostitDisplay();
+      }
       renderMiddlePaneContent();
     }
 
@@ -1080,16 +1397,13 @@
       if (!currentSubtopicItem) return;
 
       if (isPdfMode) {
-        const basePath = getSubtopicPdfPath(currentSubtopicItem);
-        if (!basePath) {
+        const candidates = getPdfCandidatePaths(currentSubtopicItem);
+        if (candidates.length === 0) {
           container.innerHTML = `<div class="parchment-sheet">No PDF path configured for this subtopic.</div>`;
           return;
         }
 
         container.innerHTML = `<div class="parchment-sheet">Loading PDF...</div>`;
-
-        const upperFilenamePath = `PDFs/${currentSubtopicItem.subtopic_title.toUpperCase()}.pdf`;
-        const candidates = [basePath, upperFilenamePath];
         let validUrl = null;
 
         for (const path of candidates) {
@@ -1104,13 +1418,13 @@
         }
 
         if (!validUrl) {
+          const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title) + '.pdf';
           container.innerHTML = `
-            <div class="parchment-sheet" style="color:#64748b;">
+            <div class="parchment-sheet" style="color:#64748b; text-align:left;">
               <strong style="color:#ef4444;">PDF not found in the PDFs/ folder.</strong><br><br>
-              Checked paths:<br>
-              • <code>${basePath}</code><br>
-              • <code>${upperFilenamePath}</code><br><br>
-              <em>Make sure the PDF file is uploaded inside the <code>PDFs/</code> folder on GitHub.</em>
+              Save your PDF inside the <code>PDFs/</code> folder using this clean filename (special characters removed):<br>
+              <code style="background:#e2e8f0; padding:3px 6px; border-radius:4px; color:#0f172a;">${suggestedName}</code><br><br>
+              <small>Checked paths:<br>${candidates.map(p => '• ' + p).join('<br>')}</small>
             </div>`;
           return;
         }
