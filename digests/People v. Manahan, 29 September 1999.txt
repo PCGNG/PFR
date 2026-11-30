@@ -1,0 +1,68 @@
+**People v. Manahan**
+G.R. No. 128157, September 29, 1999, 374 Phil. 77 (En Banc, Bellosillo, J.)
+
+*The compulsory recognition point is a short passage near the end of a rape decision, and the Court cited no provision of the Family Code. It relied on Art. 345 of the Revised Penal Code and on* People v. Guerrero*.*
+
+---
+
+## FACTS
+
+Teresita, 16 years old, worked as a stay-in waitress at a canteen owned by Josefina. Manuel, a 28-year-old married man, was Josefina's brother-in-law and was temporarily living at the canteen with his wife.
+
+While Teresita was asleep, Manuel got on top of her, covered her mouth, forced her legs apart, and had sexual intercourse with her. He threatened to kill her and her family if she told anyone.
+
+Teresita became pregnant and later gave birth to a baby girl, Melanie. She filed a rape complaint. Manuel claimed they were sweethearts and that the intercourse was consensual.
+
+The RTC convicted Manuel of rape and sentenced him to death. It also ordered him to indemnify Teresita and to acknowledge and support the child. The case went to the SC on automatic review.
+
+---
+
+## ISSUE
+
+Can Manuel, a married man convicted of rape, be compelled to acknowledge the child born of the rape as his own?
+
+---
+
+## RULING
+
+> "On the matter of acknowledgment and support of the child, a correction of the view of the court a quo is in order. Article 345 of The Revised Penal Code provides that persons guilty of rape shall also be sentenced to 'acknowledge the offspring, unless the law should prevent him from doing so,' and 'in every case to support the offspring.' In the case before us, compulsory acknowledgment of the child Melanie Tibigar is not proper there being a legal impediment in doing so as it appears that the accused is a married man. As pronounced by this Court in People v. Guerrero, 'the rule is that if the rapist is a married man, he cannot be compelled to recognize the offspring of the crime, should there be any, as his child, whether legitimate or illegitimate.' Consequently, that portion of the judgment under review is accordingly deleted. In any case, we sustain that part ordering the accused to support the child as it is in accordance with law."
+
+**Authority relied upon**
+
+- Art. 345, Revised Penal Code (the offender must acknowledge the offspring "unless the law should prevent him from doing so," and must "in every case" support the offspring)
+- *People v. Guerrero*, 242 SCRA 606 (a married rapist cannot be compelled to recognize the offspring as his child, legitimate or illegitimate)
+- Art. 335, Revised Penal Code, as amended by Sec. 11, R.A. No. 7659 (used on the penalty, not on recognition)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Art. 345 of the Revised Penal Code sets two duties.** The rapist must acknowledge the offspring, but only "unless the law should prevent him from doing so." He must support the offspring in every case.
+2. **A married man's marriage is a legal impediment to acknowledgment.** The Court said a married rapist cannot be compelled to recognize the offspring as his child, whether legitimate or illegitimate, citing *Guerrero*.
+3. **The support obligation stays.** The Court sustained the order to support the child because it is in accordance with law.
+4. **The Court corrected the RTC.** The order to acknowledge Melanie was contrary to law and jurisprudence and was deleted.
+5. **The Court also reduced the penalty.** The crime was simple rape, so the penalty is reclusion perpetua, not death.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Decision of the Regional Trial Court of Dagupan City, Branch 40, dated 28 November 1996, convicting accused MANUEL MANAHAN alias Maning of the crime of rape is AFFIRMED subject however to the modification that the death sentence imposed on the accused is reduced to reclusion perpetua. The portion of the decision of the trial court ordering the accused, a married man, to acknowledge the child Melanie Tibigar is DELETED being contrary to law and jurisprudence. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Compulsory Recognition of Filiation
+
+**The rule.** A married man convicted of rape cannot be compelled to acknowledge the child born of the rape. He can be compelled to support the child.
+
+**Comparison with the other rape cases you've had me brief.**
+
+| Case | Offender | Order on the child |
+|---|---|---|
+| *Abella* | Apparently unmarried | Acknowledge and support under Art. 345, RPC |
+| *Bayani* | Married | Support only; reasoned from the Family Code (Art. 176: parental authority is in the mother) |
+| *Manahan* | Married | Acknowledgment deleted; support kept; no reasoning beyond *Guerrero* |
+
+**Why the Court gave no Family Code reasoning.** *Manahan* states the rule and rests on precedent. *Bayani* explains it. The following is my own reviewer's note, not part of the Court's ruling in *Manahan*. In *Bayani*, the Court said that after the Family Code, a child is either legitimate or illegitimate, no further act of recognition is required, and parental authority over an illegitimate child is in the mother. So no prohibition against acknowledgment by a married offender is needed to protect parental authority. This explains why a married offender is only ordered to support.
+
+**Proof of paternity.** The decision did not discuss how Manuel's paternity of Melanie was proven. The trial court had ordered acknowledgment and support, and the Court focused on whether acknowledgment could be ordered against a married man.
