@@ -1,0 +1,104 @@
+**Gotardo v. Buling**
+G.R. No. 165166, August 15, 2012, 692 Phil. 566 (Second Division, Brion, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. This brief focuses on compulsory recognition of filiation. I also covered the proof of filiation and the action to claim legitimacy, since your request listed them as well.*
+
+---
+
+## FACTS
+
+Divina, a casual bank employee, and Charles, the bank's accounting supervisor, became sweethearts. Divina testified that Charles began intimate sexual relations with her in September 1993, and that Charles was her only boyfriend. Her uncle, Rodulfo, managed the boarding house where Charles rented a room and corroborated their relationship.
+
+Divina learned she was pregnant on August 8, 1994. Charles was happy and made plans to marry her. They applied for a marriage license, and he asked about wedding costs. He later backed out. Divina gave birth to Gliffze. Charles did not support the child and ignored her written demand for recognition and support.
+
+Divina sued Charles for compulsory recognition and support pendente lite. Charles denied paternity. He claimed that his first sexual contact with Divina was in the first week of August 1994, so she could not have been three months pregnant when he was told of the pregnancy in September 1994. He also insinuated that Divina was promiscuous, but offered no proof.
+
+On cross-examination, Divina appeared to say that her first sexual contact with Charles was in the "last week of January 1993," which contradicted her direct testimony. She explained that this part of the transcript was erroneous, and that she had told her former counsel, who did nothing about it.
+
+The RTC dismissed the complaint, citing the inconsistency in her testimony. The CA reversed, holding that the inconsistency was an honest misunderstanding of the questions, and ordered Charles to recognize Gliffze and support him. Charles appealed to the SC.
+
+---
+
+## ISSUE
+
+Was Gliffze's filiation to Charles sufficiently established, despite the alleged inconsistency in Divina's testimony and Charles's denial, so that Charles may be compelled to recognize the child and give support?
+
+---
+
+## RULING
+
+**On the purpose of filiation proceedings and the burden of proof**
+
+> "We have recognized that '[f]iliation proceedings are usually filed not just to adjudicate paternity but also to secure a legal right associated with paternity, such as citizenship, support (as in this case) or inheritance. [In paternity cases, the burden of proof] is on the person who alleges that the putative father is the biological father of the child.'"
+
+**On how filiation is proved**
+
+> "One can prove filiation, either legitimate or illegitimate, through the record of birth appearing in the civil register or a final judgment, an admission of filiation in a public document or a private handwritten instrument and signed by the parent concerned, or the open and continuous possession of the status of a legitimate or illegitimate child, or any other means allowed by the Rules of Court and special laws. We have held that such other proof of one's filiation may be a 'baptismal certificate, a judicial admission, a family bible in which [his] name has been entered, common reputation respecting [his] pedigree, admission by silence, the [testimonies] of witnesses, and other kinds of proof [admissible] under Rule 130 of the Rules of Court.'"
+
+**On the procedural aspects of a paternity action**
+
+> "In *Herrera v. Alba*, we stressed that there are four significant procedural aspects of a traditional paternity action that parties have to face: a prima facie case, affirmative defenses, presumption of legitimacy, and physical resemblance between the putative father and the child. We explained that a prima facie case exists if a woman declares — supported by corroborative proof — that she had sexual relations with the putative father; at this point, the burden of evidence shifts to the putative father. We explained further that the two affirmative defenses available to the putative father are: (1) incapability of sexual relations with the mother due to either physical absence or impotency, or (2) that the mother had sexual relations with other men at the time of conception."
+
+**On the application to the facts**
+
+> "In this case, the respondent established a prima facie case that the petitioner is the putative father of Gliffze through testimony that she had been sexually involved only with one man, the petitioner, at the time of her conception. Rodulfo corroborated her testimony that the petitioner and the respondent had intimate relationship."
+
+> "However, the petitioner failed to substantiate his allegations of infidelity and insinuations of promiscuity. His allegations, therefore, cannot be given credence for lack of evidentiary support. The petitioner's denial cannot overcome the respondent's clear and categorical assertions."
+
+**On the alleged inconsistency**
+
+> "Jurisprudence teaches that in assessing the credibility of a witness, his testimony must be considered in its entirety instead of in truncated parts. The technique in deciphering a testimony is not to consider only its isolated parts and to anchor a conclusion based on these parts."
+
+**On support**
+
+> "Since filiation is beyond question, support follows as a matter of obligation; a parent is obliged to support his child, whether legitimate or illegitimate."
+
+**Authority relied upon**
+
+- Arts. 172 and 175, Family Code (proof of legitimate and illegitimate filiation)
+- Art. 195, Family Code (obligation to support legitimate and illegitimate children)
+- Arts. 194, 201 and 202, Family Code (what support covers, and its proportionality and variability)
+- *Herrera v. Alba*, 499 Phil. 185 (2005) (four procedural aspects of a paternity action)
+- *Estate of Rogelio G. Ong v. Diaz*, G.R. No. 171713, December 17, 2007, 540 SCRA 480 (purpose of filiation proceedings and burden of proof)
+- *Cruz v. Cristobal*, 529 Phil. 695 (2006) (other proof of filiation)
+- Rule 130, Rules of Court (admissible evidence)
+
+---
+
+## RATIO DECIDENDI
+
+1. **The burden is on the person alleging paternity.** Divina carried the burden of proving that Charles is Gliffze's father.
+2. **Divina made a prima facie case.** She testified that she had relations only with Charles at the time of conception, and her uncle corroborated that the relationship existed. The burden of evidence shifted to Charles.
+3. **Charles's defenses failed.** The two affirmative defenses are incapability of sexual relations and sexual relations with other men at the time of conception. His claim that Divina was promiscuous was never proven, and his denial could not overcome her categorical testimony.
+4. **The inconsistency was only apparent.** A witness's testimony is judged as a whole. Divina's erroneous cross-examination answer came from misunderstanding the question, and she explained it. Her consistent claim was that intimate relations began in September 1993.
+5. **Support follows from filiation.** Once filiation is established, the parent must support the child, whether legitimate or illegitimate. The monthly support of ₱2,000 was sustained, without prejudice to a motion in the RTC to determine support in arrears.
+
+---
+
+## FALLO
+
+> "WHEREFORE, we hereby DENY the petition for lack of merit. The March 5, 2004 decision and the July 27, 2004 resolution of the Court of Appeals in CA GR CV No. 76326 are hereby AFFIRMED. Costs against the petitioner. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Compulsory Recognition, Proof of Filiation, and the Action to Claim Legitimacy
+
+**Compulsory recognition.** An illegitimate child may compel the father to recognize him by filing an action. Under Art. 175, FC, the child proves illegitimate filiation by the same evidence as legitimate filiation under Art. 172.
+
+**Proof of filiation (Arts. 172 and 175, FC).** The Court listed two tiers:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent concerned |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws (examples listed by the Court: baptismal certificate, judicial admission, family bible, common reputation, admission by silence, testimony of witnesses) |
+
+**Procedure in a paternity action (*Herrera v. Alba*).**
+
+1. The mother makes a prima facie case: she declares, with corroboration, that she had sexual relations with the putative father.
+2. The burden of evidence then shifts to the putative father.
+3. His two affirmative defenses are incapability of sexual relations (physical absence or impotency), or the mother's relations with other men at the time of conception.
+4. The presumption of legitimacy and physical resemblance are the other recognized procedural aspects.
+
+**Contrast with the earlier cases.** In *Cabatania*, the mother's testimony and the child's resemblance failed because the primary proof was missing, the father took no part in the birth certificate, and the child enjoyed a presumption of legitimacy. Here the mother's testimony was credible and corroborated, the putative father's defenses were unproven, and there was no competing presumption of legitimacy.
+
+**Action to claim legitimacy (Art. 173, FC).** The Court did not apply Art. 173, since Gliffze was an illegitimate child. The following is my own reviewer's note, not part of the Court's ruling. Under Art. 173, the child may bring the action to claim legitimacy during his or her lifetime. It passes to the heirs if the child dies during minority or in a state of insanity.
