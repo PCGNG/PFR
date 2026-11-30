@@ -1,0 +1,79 @@
+**People v. Abella**
+G.R. No. 177295, January 6, 2010, 624 Phil. 18 (First Division, Leonardo-De Castro, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text.*
+
+*This case is a criminal prosecution for rape. The Court ordered the accused to acknowledge and support the child under **Article 345 of the Revised Penal Code**, not under the Family Code. It cited no provision of the Family Code. It is useful for compulsory recognition mainly as a contrast with the Family Code cases above.*
+
+---
+
+## FACTS
+
+AAA was a 38-year-old woman with a mental age of 7 to 8 years (moderate mental retardation, IQ of 51). Abella entered her house, armed with a knife, and forcibly had sexual intercourse with her.
+
+Several months later AAA's stomach grew, and she told her mother about the incident. A doctor confirmed the pregnancy. AAA gave birth to a baby girl. Abella and his family never gave any financial support.
+
+AAA was charged with nothing. Abella was charged with rape and pleaded not guilty. He denied the act and claimed that a certain "Mang Ben" had impregnated AAA. He also claimed that AAA's family had filed the case out of ill will.
+
+The RTC convicted Abella of rape and ordered him to recognize AAA's daughter as his illegitimate child and provide support when his means permit. It found that he fathered the child. The CA affirmed with a modification in the damages, and the case came to the SC on automatic review.
+
+---
+
+## ISSUE
+
+Can Abella, who was convicted of raping AAA, be compelled to acknowledge and support AAA's child as his offspring, where paternity was established by the victim's testimony and the child's resemblance to him?
+
+---
+
+## RULING
+
+**On the paternity finding and the order to acknowledge and support**
+
+> "We also accord high respect to the ruling of the trial court, as well as to the appellate court's deference thereto, that the accused-appellant was the biological father of the two-year old daughter of AAA as a result of the rape incident and in view of their 'striking facial similarities and features.' The order to acknowledge and support accused-appellant's offspring is in accordance with Article 345 of the Revised Penal Code."
+
+**On the credibility of the victim's identification of Abella**
+
+> "AAA's puzzling answers are understandable considering her undisputed low mental ability to comprehend the true import of the questions. Nonetheless, on further clarificatory questions of the trial court, AAA rectified her answers and testified consistently that she was raped by the accused-appellant, and not by a certain Mang Ben..."
+
+**On deference to the trial court's findings**
+
+> "By well-entrenched jurisprudence, the issue of credibility of witnesses is 'a question best addressed to the province of the trial court because of its unique position of having observed that elusive and incommunicable evidence of the witnesses' deportment on the stand while testifying which opportunity is denied to the appellate courts' and '[a]bsent any substantial reason which would justify the reversal of the trial court's assessments and conclusions, the reviewing court is generally bound by the former's findings...'"
+
+**Authority relied upon**
+
+- Art. 345, Revised Penal Code (order to acknowledge and support the offspring of the offended woman)
+- Arts. 266-A and 266-B, Revised Penal Code (rape and its penalty)
+- *People v. Nieto*, 547 SCRA 511 (deference to the trial court's findings on credibility, and the weakness of denial and alibi)
+- *People v. Santos*, 426 SCRA 133 (the same deference)
+
+---
+
+## RATIO DECIDENDI
+
+1. **The Court deferred to the trial court's finding of paternity.** The rape was proven by AAA's credible, consistent testimony. The trial court found that the child was Abella's, and the CA agreed. The Court saw no reason to disturb the finding.
+2. **The finding of paternity rested on AAA's testimony and the child's "striking facial similarities and features."** AAA's confusion about "Mang Ben" came from her limited mental ability and the suggestive questions she was asked. When clarified, she consistently named Abella alone.
+3. **The order to acknowledge and support was a consequence of the rape conviction.** It follows from Art. 345 of the Revised Penal Code. It is part of the civil liability of persons guilty of rape. The Court did not apply Art. 172 or Art. 175 of the Family Code.
+4. **The Court modified only the damages.** It awarded ₱75,000 civil indemnity, ₱75,000 moral damages, and ₱30,000 exemplary damages. The order to acknowledge and support was left undisturbed.
+
+---
+
+## FALLO
+
+> "WHEREFORE, in view of the foregoing, the Decision dated September 21, 2006 of the CA in CA-G.R. CR-HC No. 02085, which affirmed with modification the Judgment promulgated on June 3, 2003 by Branch 25 of the RTC of Naga City, is hereby AFFIRMED with the MODIFICATION that accused-appellant is hereby ordered to pay the private offended party civil indemnity in the amount of Seventy-Five Thousand Pesos (P75,000.00), moral damages also in the amount of Seventy-Five Thousand Pesos (P75,000.00), and exemplary damages in the amount of Thirty Thousand Pesos (P30,000.00), plus interest on all damages awarded at the legal rate of 6% from this date until fully paid. No costs. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Compulsory Recognition of Filiation
+
+**Two routes to compulsory recognition.** The cases you've had me brief show two routes:
+
+| Route | Basis | Cases |
+|---|---|---|
+| **Civil action under the Family Code** | Arts. 172 and 175, FC: the child must prove filiation with the primary or secondary proof | *Cabatania*, *Gotardo*, *Rivero* |
+| **Criminal case for rape, seduction or abduction** | Art. 345, RPC: the court orders the convicted offender to acknowledge and support the offspring | *Abella* |
+
+**The Art. 345 route.** This is my own reviewer's note, not part of the Court's ruling. Art. 345 provides that persons guilty of rape, seduction or abduction shall also be sentenced to indemnify the offended woman, to acknowledge the offspring unless the law prevents it, and in every case to support the offspring.
+
+**Contrast with *Cabatania*.** In *Cabatania*, the Court said that physical resemblance, a subjective test, is not enough to prove paternity in a civil action. In *Abella*, the Court deferred to a finding of paternity that rested partly on resemblance. The difference is context. Here, the finding came from a rape conviction in which the victim named the accused, and the Court gave high respect to the trial court's findings. The resemblance was not the only evidence of paternity.
+
+**Procedural point.** The order to acknowledge and support comes from the criminal court. The child did not need to file a separate civil action for compulsory recognition.
