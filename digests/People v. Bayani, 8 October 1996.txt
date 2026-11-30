@@ -1,0 +1,88 @@
+**People v. Bayani**
+G.R. No. 120894, October 3, 1996, 331 Phil. 169; 262 SCRA 660 (Third Division, Davide, Jr., J.)
+
+As in* People v. Abella*, this is a rape prosecution. The compulsory recognition discussion comes from the Court's closing note, which deals with Art. 345 of the Revised Penal Code and the Family Code.*
+
+---
+
+## FACTS
+
+Bayani, a married PNP sergeant, was a neighbor and family friend of Maria Elena, a 15-year-old high school student. She called him "uncle" and his wife "auntie." He took her to a motel in Laoag City and, while pointing a gun at her head, had sexual intercourse with her three times. He threatened to kill her and her family if she told anyone.
+
+Maria Elena became pregnant and gave birth to a child, Tracy.
+
+Bayani was charged with rape. He admitted the intercourse but claimed that Maria Elena was his mistress and that the acts were consensual. In his own memorandum and appellant's brief, he wrote that she "lost her boyfriend but also Bayani who promised to sustain her and the fruit of their love." In his testimony, however, he said he later told her, "I am not sure that is my child."
+
+The RTC convicted him of rape and ordered him to indemnify Maria Elena ₱50,000. It did not address the child. The Solicitor General recommended on appeal that he also be ordered to support the child under Art. 345(3) of the Revised Penal Code. Bayani appealed to the SC.
+
+---
+
+## ISSUE
+
+Can Bayani, a married man convicted of rape, be ordered to acknowledge and support the illegitimate child born of the rape, given his admission of paternity, and what effect does the Family Code have on the Revised Penal Code's order to acknowledge the offspring?
+
+---
+
+## RULING
+
+**On the evidence of paternity**
+
+> "While it has been held that recognition of offspring of rape cannot be ordered in the absence of evidence, in this instance, however, before both the trial court and this Court, the accused expressly admitted paternity of the complainant's child thus giving rise to the obligation to provide support, i.e., 'But this ploy of hers boomeranged because she not only lost her boyfriend but also Bayani who promised to sustain her and the fruit of their love, if she would not see anymore her boyfriend.' With this judicial admission twice recited, the accused has indisputably admitted his paternity of the complainant's child."
+
+**On the law**
+
+> "Article 345 of the Revised Penal Code provides that persons guilty of rape, seduction, or abduction, shall be sentenced to: (a) indemnify the offended woman; (b) acknowledge the offspring, unless the law should prevent him from so doing; and (c) in every case, to support the offspring. While under Article 283 of the Civil Code, the father is obliged to recognize the child as his natural child in cases of rape, abduction, and seduction when the period of the offense coincides, more or less, with the period of the conception. It has been held, however, that acknowledgment is disallowed if the offender is a married man, with only support for the offspring as part of the sentence."
+
+**On the effect of the Family Code**
+
+> "With the passage of the Family Code, however, the classifications of acknowledged natural children and natural children by legal fiction have been eliminated. At present, children are classified as only either legitimate or illegitimate, with no further positive act required of the parent as the law itself provides the child's status. As such, natural children under the Civil Code fall within the classification of illegitimate children in the Family Code."
+
+> "Article 176 of the Family Code confers parental authority over illegitimate children on the mother, and likewise provides for their entitlement to support in conformity with the Family Code. As such, there is no further need for the prohibition against acknowledgment of the offspring by an offender who is married which would vest parental authority in him. Therefore, under article 345 of the Revised Penal Code, the offender in a rape case who is married can only be sentenced to indemnify the victim and support the offspring, if there be any."
+
+**On the amount of support**
+
+> "In the instant case then, the accused should also be ordered to support his illegitimate offspring, Tracy Jhuen Nieto, with Marie Elena Nieto, but in light of Article 201 of the Family Code, the amount and terms thereof to be determined by the trial court only after due notice and hearing."
+
+(Footnote 73 gives the text of Art. 201: "The amount of support, in cases referred to in Articles 195 and 196, shall be in proportion to the resources or means of the giver and to the necessities of the recipient.")
+
+**Authority relied upon**
+
+- Art. 345, Revised Penal Code
+- Art. 283, Civil Code (father's obligation to recognize the child as natural in cases of rape, abduction and seduction when the offense coincides, more or less, with the period of conception)
+- Arts. 164 and 165, Family Code (children are either legitimate or illegitimate)
+- Art. 176, Family Code (parental authority over illegitimate children belongs to the mother; they are entitled to support)
+- Art. 201, Family Code (amount of support)
+- *People v. Belandres*, 85 Phil. 874 (acknowledgment disallowed if the offender is a married man)
+- *People v. Amiscua*, 37 SCRA 813 (recognition cannot be ordered absent evidence)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Paternity was shown by a judicial admission.** Bayani's own pleadings twice described the child as the "fruit of their love" and recited his promise to sustain her. This was an indisputable admission of paternity.
+2. **The offender's obligation to support arises from Art. 345 and the Family Code.** Art. 345 requires support of the offspring in every case.
+3. **A married offender cannot be ordered to acknowledge the child.** Old rulings barred acknowledgment by a married rapist because it would vest parental authority in him. Under the Family Code, a child is either legitimate or illegitimate, and the law itself fixes the status, so no further act of recognition is required. Art. 176 puts parental authority over illegitimate children in the mother. The reason for the old prohibition therefore no longer exists, and the offender is sentenced only to indemnify the victim and support the child.
+4. **The amount of support is set by the trial court after hearing.** It follows Art. 201 of the Family Code. Support in arrears is reckoned from the date of the RTC decision.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the instant appeal is DISMISSED, and the challenged decision of 28 April 1995 of Branch 11 of the Regional Trial Court of Laoag City in Criminal Case No. 6433 is AFFIRMED in toto. Furthermore, accused-appellant MORENO BAYANI is ordered to support his illegitimate child Tracy Jhuen Nieto in an amount to be determined by the trial court after due notice and hearing, called only to determine the amount and terms of support, with support in arrears to be reckoned from 28 April 1995. Costs against the accused-appellant. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Compulsory Recognition of Filiation
+
+**What *Bayani* adds to the cases above.**
+
+| Case | Context | Result |
+|---|---|---|
+| *Abella* | Rape; the offender was apparently unmarried; paternity found from the victim's testimony and the child's resemblance | Ordered to acknowledge and support under Art. 345, RPC |
+| *Bayani* | Rape; the offender was **married**; paternity admitted in his own pleadings | Ordered to **support only**; no order to acknowledge |
+
+**Evidence of paternity.** The Court acknowledged that recognition cannot be ordered "in the absence of evidence." Bayani's express admission supplied the proof. This is consistent with Art. 172, FC, which treats an admission of filiation by the parent concerned as primary proof.
+
+**Why acknowledgment is not ordered against a married offender.** The Court reasoned from the Family Code's change in classification. Illegitimate children are all alike, parental authority is in the mother (Art. 176), and the child's status flows from law without a separate act of recognition. In that setting, the support obligation is what matters.
+
+**Support (Arts. 194, 195 and 201, FC).** Illegitimate children are entitled to support from the parent. The amount depends on the giver's means and the recipient's needs, and the trial court fixes it after hearing.
