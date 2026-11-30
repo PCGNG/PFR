@@ -1,0 +1,91 @@
+**Rivero v. Court of Appeals**
+G.R. No. 141273, May 17, 2005, 458 SCRA 714; 498 Phil. 1 (Second Division, Callejo, Sr., J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. The decision was framed around a compromise agreement, so the controlling principle for compulsory recognition is that filiation must be judicially established and cannot be compromised.*
+
+---
+
+## FACTS
+
+Benito Sr. died intestate. His legitimate children were Mary Jane, and Benito Jr. and Benson, who were confined in a mental hospital.
+
+Benedick, a minor, sued through his mother Shirley for compulsory recognition as Benito Sr.'s illegitimate son, and for partition of Benito Sr.'s estate. In their answer, the siblings denied that Benedick was their father's son. They called him an impostor and alleged that their father was incapable of bearing children.
+
+Before trial, Benedick and Mary Jane entered into a compromise agreement. Mary Jane signed for herself and purportedly for her brothers, under a special power of attorney (SPA) that did not mention any compromise with Benedick. She recognized Benedick as the illegitimate son of Benito Sr. In exchange, Benedick would receive ₱6,000,000 from the estate, and the parties would waive their other claims and counterclaims.
+
+The RTC approved the compromise and rendered judgment on it. Benedick's claim was then executed on estate properties, which were sold at auction to the Riveros and others.
+
+Benito Jr. and Benson, through their uncle Henry, asked the CA to annul the RTC judgment. The CA annulled it, and the Riveros appealed to the SC.
+
+---
+
+## ISSUE
+
+Can an action for compulsory recognition of illegitimate filiation be settled by a compromise agreement, in which one heir of the alleged father recognizes the claimant, so that the court may render a valid judgment of recognition based on it?
+
+---
+
+## RULING
+
+**On the rule that filiation cannot be compromised**
+
+> "Article 2035(1) of the New Civil Code provides that no compromise upon the civil status of persons shall be valid. As such, paternity and filiation, or the lack of the same, is a relationship that must be judicially established, and it is for the court to determine its existence or absence. It cannot be left to the will or agreement of the parties."
+
+**On the invalidity of a compromise contrary to law**
+
+> "A compromise is a contract whereby parties, making reciprocal concerns, avoid litigation or put an end to one already commenced. Like any other contract, it must comply with the requisite provisions in Article 1318 of the New Civil Code, to wit: (a) consent of the contracting parties; (b) object certain which is the subject matter of the contract; and (c) cause of the obligation which is established. Like any other contract, the terms and conditions of a compromise agreement must not be contrary to law, morals, good customs, public policy and public order. Any compromise agreement which is contrary to law or public policy is null and void, and vests no rights and holds no obligation to any party. It produces no legal effect at all. Considering all these, there can be no other conclusion than that the decision of the RTC on the basis of a compromise agreement where Benedick was recognized as the illegitimate child of Benito, Sr. is null and void."
+
+**On the want of authority to compromise**
+
+> "Article 1878 of the New Civil Code provides that an SPA is required for a compromise. Furthermore, the power of attorney should expressly mention the action for which it is drawn; as such, a compromise agreement executed by one in behalf of another, who is not duly authorized to do so by the principal, is void and has no legal effect, and the judgment based on such compromise agreement is null and void. The judgment may thus be impugned and its execution may be enjoined in any proceeding by the party against whom it is sought to be enforced."
+
+**On the nature of the agreement**
+
+> "As previously stated, the Court is convinced that the compromise agreement signed by Mary Jane and Benedick was a compromise relating to the latter's filiation. Mary Jane recognized Benedick as the illegitimate son of her deceased father, the consideration for which was the amount of P6,000,000.00 to be taken from the estate, the waiver of other claims from the estate of the deceased, and the waiver by the Dy Chiao siblings of their counterclaims against Benedick."
+
+**On the effect on the execution and sale**
+
+> "Since the decision of the RTC is null and void, the writ of execution issued pursuant thereto and the subsequent sale at public auction of the properties belonging to the estate of Benito Dy Chiao, Sr. are null and void."
+
+**Authority relied upon**
+
+- Art. 2035(1), Civil Code (no compromise on civil status)
+- Art. 1318, Civil Code (requisites of a contract)
+- Art. 1878, Civil Code (special power of attorney required for a compromise)
+- Art. 2036, Civil Code (a compromise is strictly construed)
+- *De Asis v. CA*, 303 SCRA 176, and *Arbolario v. CA*, 401 SCRA 360 (paternity and filiation cannot be left to the agreement of the parties)
+- *Cosmic Lumber Corp. v. CA*, 265 SCRA 168 (a compromise by an unauthorized agent is void)
+- *Anacleto v. Van Twest*, 339 SCRA 211 (the judgment may be impugned and its execution enjoined in any proceeding)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Filiation is a matter of civil status.** It must be established by the court and cannot be left to what the parties agree. A compromise on it is void under Art. 2035(1) of the Civil Code.
+2. **The agreement was in substance a compromise on filiation.** Mary Jane recognized Benedick in exchange for ₱6,000,000 and mutual waivers. This was so even though the siblings had earlier denied the claim and called Benedick an impostor.
+3. **Mary Jane had no authority to bind her brothers.** An SPA is required for a compromise and must expressly mention the action. The SPA she used was dated about a year before the complaint and did not authorize any compromise with Benedick.
+4. **The judgment, the execution, and the auction sale were all void.** A void compromise produces no legal effect, so the judgment based on it, the writ of execution, and the sale to the Riveros and others were all void.
+5. **The Court did not decide the other issues.** It did not resolve the RTC's jurisdiction or the extrinsic fraud issue, noting there was no need to.
+
+---
+
+## FALLO
+
+> "IN LIGHT OF ALL THE FOREGOING, the petition is DENIED for lack of merit. Costs against the petitioners. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Compulsory Recognition of Filiation
+
+**Compulsory recognition.** An illegitimate child who has not been voluntarily recognized may bring an action to compel the alleged parent, or on the parent's death his heirs, to recognize him. Under Art. 175, FC, the child proves illegitimate filiation by the same evidence as legitimate filiation under Art. 172, FC. The two tiers are:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent concerned |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws |
+
+**The rule in this case.** Even where the claimant sues the heirs of a deceased putative father, recognition must come from a court judgment after proof. It cannot come from a compromise, because paternity and filiation are matters of status.
+
+**Contrast with voluntary recognition.** In *Eceta* and *De Jesus*, the child already had primary proof, a birth certificate signed by the father or an authentic writing. That already amounted to voluntary recognition, so no court action was needed. In *Rivero*, there was no such proof from the father. The claimant needed a judicial finding, and the compromise could not supply it.
+
+**Time to bring the action.** The following is my own reviewer's note, not part of the Court's ruling. Under Art. 175, FC, the action to establish illegitimate filiation must be brought within the period in Art. 173. If it is based on the second paragraph of Art. 172 (the secondary proof), it may be brought during the alleged parent's lifetime. Art. 173 lets the child sue during his or her lifetime and passes the action to the heirs if the child dies during minority or in a state of insanity.
