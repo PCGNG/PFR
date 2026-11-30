@@ -1,0 +1,113 @@
+**Cabatania v. Court of Appeals and Regodos**
+G.R. No. 124814, October 21, 2004, 441 SCRA 96 (Third Division, Corona, J.)
+
+*I couldn't open your uploaded file, so I prepared this from the full text of the decision on batasnatin.com. The ruling passages below are quoted from that text.*
+
+---
+
+## FACTS
+
+Florencia was married to a man who left her. She then worked as a maid in the household of Cabatania, a sugar planter. She claimed that Cabatania had sexual intercourse with her and that she later gave birth to Camelo. Her husband was still alive.
+
+Florencia, in behalf of Camelo, sued Cabatania for recognition and support. She petitioned as a "widow." To prove paternity, she presented:
+
+1. Camelo's birth and baptismal certificates, which Cabatania did not know about or consent to;
+2. her own testimony that Cabatania rented a house for her in Bacolod; and
+3. the child himself, whose physical appearance she offered as proof that Cabatania was the father.
+
+Cabatania admitted a single sexual encounter with Florencia. He insisted she was already pregnant by her husband at the time and denied paternity and the house rental.
+
+The RTC ruled for Camelo, relying on Florencia's testimony and the child's "personal appearance." It brushed aside her lie that she was a widow. The CA affirmed. Cabatania appealed to the SC.
+
+---
+
+## ISSUE
+
+Was Camelo's filiation to Cabatania established by the evidence required under Articles 172 and 175, given that the mother was a married woman whose husband was alive and the child was born during her marriage?
+
+*(Sub-issues: Are birth and baptismal certificates, the mother's testimony, and the child's physical resemblance competent proof of filiation? Does the presumption of legitimacy apply?)*
+
+---
+
+## RULING
+
+**On the standard of proof**
+
+> "Time and again, this Court has ruled that a high standard of proof is required to establish paternity and filiation. An order for recognition and support may create an unwholesome situation or may be an irritant to the family or the lives of the parties so that it must be issued only if paternity or filiation is established by clear and convincing evidence."
+
+**On the governing law**
+
+> "The applicable provisions of the law are Articles 172 and 175 of the Civil Code:
+>
+> Art. 172. The filiation of legitimate children is established by any of the following:
+> (1) The record of birth appearing in the civil register or a final judgment; or
+> (2) An admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned.
+> In the absence of the foregoing evidence, the legitimate filiation shall be proved by:
+> (1) The open and continuous possession of the status of a legitimate child; or
+> (2) Any other means allowed by the Rules of Court and special laws.
+>
+> Art. 175. Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children."
+
+**On birth and baptismal certificates**
+
+> "A certificate of live birth purportedly identifying the putative father is not competent evidence of paternity when there is no showing that the putative father had a hand in the preparation of said certificate. The local civil registrar has no authority to record the paternity of an illegitimate child on the information of a third person."
+
+> "...while a baptismal certificate may be considered a public document, it can only serve as evidence of the administration of the sacrament on the date specified but not the veracity of the entries with respect to the child's paternity. Thus, certificates issued by the local civil registrar and baptismal certificates are per se inadmissible in evidence as proof of filiation and they cannot be admitted indirectly as circumstantial evidence to prove the same."
+
+**On the mother's testimony**
+
+> "Aside from Florencia's self-serving testimony that petitioner rented a house for her in Singcang, Bacolod City, private respondent failed to present sufficient proof of voluntary recognition."
+
+**On the presumption of legitimacy**
+
+> "The fact that Florencia's husband is living and there is a valid subsisting marriage between them gives rise to the presumption that a child born within that marriage is legitimate even though the mother may have declared against its legitimacy or may have been sentenced as an adulteress. The presumption of legitimacy does not only flow out of a declaration in the statute but is based on the broad principles of natural justice and the supposed virtue of the mother. The presumption is grounded on the policy to protect innocent offspring from the odium of illegitimacy."
+
+(The Court's footnote: "Article 256 of the Civil Code, now Article 167 of the Family Code." It also cited *Liyao v. Liyao*, 428 Phil. 628 (2002), for the policy basis.)
+
+**On physical resemblance**
+
+> "In this age of genetic profiling and deoxyribonucleic acid (DNA) analysis, the extremely subjective test of physical resemblance or similarity of features will not suffice as evidence to prove paternity and filiation before the courts of law."
+
+**Doctrines and prior cases relied upon**
+
+- *Baluyut v. Baluyut*, 186 SCRA 506: a high standard of proof is required to establish paternity and filiation.
+- *Constantino v. Mendez*, 209 SCRA 18: recognition and support need clear and convincing evidence.
+- *Fernandez v. CA*, 230 SCRA 130 (citing *Roces v. Local Civil Registrar*): a birth certificate is not competent proof of paternity without the putative father's participation.
+- *Macandang v. CA*, 100 SCRA 73: a baptismal certificate proves only the administration of the sacrament.
+- *Jison v. CA*, 350 Phil. 138: such certificates cannot be admitted indirectly as circumstantial evidence of filiation.
+
+---
+
+## RATIO DECIDENDI
+
+1. **Filiation must be proved by clear and convincing evidence.** Recognition and support orders can disturb families, so the standard is high.
+2. **Articles 172 and 175 list the only acceptable proof.**
+   - *Primary proof:* the record of birth in the civil register or a final judgment, or an admission in a public document or a signed private handwritten instrument by the parent.
+   - *Secondary proof (only if the primary proof is absent):* open and continuous possession of the status of a child, or any other means allowed by the Rules of Court and special laws.
+   - Art. 175 applies the same proof to illegitimate children.
+3. **The certificates were worthless as proof.** The birth certificate and baptismal certificate were prepared without Cabatania's participation. They are *per se* inadmissible as proof of filiation, directly or as circumstantial evidence.
+4. **The mother's testimony was insufficient and unreliable.** It was self-serving, and she had lied that she was a widow. Because her husband was alive and their marriage subsisted, Camelo was presumed legitimate. The mother cannot declare against his legitimacy.
+5. **Physical resemblance is not enough.** It is a subjective test and cannot establish paternity.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is hereby granted. The assailed decision of the Court of Appeals in CA-G.R. 36708 dated March 15, 1996, affirming the decision of the Regional Trial Court of Cadiz City, Branch 60, in Spec. Proc. No. 88-C is reversed and set aside. Private respondent's petition for recognition and support is dismissed. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Action to Claim Legitimacy and Proof of Legitimacy
+
+**Proof of legitimacy (Art. 172, FC).** The Court's discussion is the main takeaway of the case, and the proof is arranged in two tiers:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission of filiation in a public document or a signed private handwritten instrument by the parent |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a legitimate child; (2) any other means allowed by the Rules of Court and special laws |
+
+The mere existence of a birth certificate is not enough. The parent concerned must have taken part in preparing it.
+
+**Presumption of legitimacy (Art. 167, FC).** A child born during a valid marriage is presumed legitimate, even if the mother declares against it or was convicted of adultery.
+
+**Action to claim legitimacy.** The Court did not discuss Art. 173 of the Family Code, because this was a petition for recognition of an illegitimate child. The following is my own reviewer's note, not part of the Court's ruling. Under Art. 173, the child may bring the action during his or her lifetime. The action passes to the heirs if the child dies during minority or in a state of insanity. The same Arts. 172 proof applies, and Art. 175 extends it to illegitimate filiation.
