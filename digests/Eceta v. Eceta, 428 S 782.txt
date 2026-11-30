@@ -1,0 +1,78 @@
+**Eceta v. Eceta**
+G.R. No. 157037, May 20, 2004, 428 SCRA 782 (First Division, Ynares-Santiago, J.)
+
+*I prepared this from the full text of the decision on ChanRobles. The ruling passages below are quoted from that text.*
+
+---
+
+## FACTS
+
+Rosalina was married to Isaac, and they had a son, Vicente. Isaac died, leaving Rosalina and Vicente as his compulsory heirs. Vicente later died. During his lifetime he sired Maria Theresa, an illegitimate daughter.
+
+Maria Theresa sued Rosalina for partition and accounting of a Cubao property owned by the spouses. She claimed to be Rosalina's co-heir and co-owner through her father, Vicente. At pre-trial, the parties stipulated that Rosalina is Maria Theresa's grandmother. Maria Theresa presented a duly authenticated birth certificate signed by Vicente himself.
+
+Rosalina argued that Maria Theresa's filiation to Vicente was not proven. She said the birth certificate was only a certified xerox copy of a xerox copy, and that her admission of the grandmother relationship was not enough to prove filiation. She also claimed that the action for recognition had prescribed.
+
+The RTC and CA both ruled for Maria Theresa, with the CA reducing her share to 1/8.
+
+---
+
+## ISSUE
+
+Was Maria Theresa's filiation to Vicente sufficiently proven under the Family Code by a birth certificate that Vicente himself signed, so that no separate action for recognition was required?
+
+---
+
+## RULING
+
+**On the nature of the action**
+
+> "We note Rosalina's attempt to mislead the Court by representing that this case is one for compulsory recognition, partition and accounting with damages. Notably, what was filed and tried before the trial court and the Court of Appeals is one for partition and accounting with damages only. The filiation, or compulsory recognition by Vicente Eceta of Maria Theresa, was never put in issue. In fact, both parties have already agreed and admitted, as duly noted in the trial court's pre-trial order, that Maria Theresa is Rosalina's granddaughter."
+
+**On the proof of filiation**
+
+> "Notwithstanding, Maria Theresa successfully established her filiation with Vicente by presenting a duly authenticated birth certificate. Vicente himself signed Maria Theresa's birth certificate thereby acknowledging that she is his daughter. By this act alone, Vicente is deemed to have acknowledged his paternity over Maria Theresa, thus:
+>
+> The filiation of illegitimate children, like legitimate children, is established by (1) the record of birth appearing in the civil register or a final judgment; or (2) an admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned. In the absence thereof, filiation shall be proved by (1) the open and continuous possession of the status of a legitimate child; or (2) any other means allowed by the Rules of Court and special laws. The due recognition of an illegitimate child in a record of birth, a will, a statement before a court of record, or in any authentic writing is, in itself, a consummated act of acknowledgement of the child, and no further court action is required. In fact, any authentic writing is treated not just a ground for compulsory recognition; it is in itself a voluntary recognition that does not require a separate action for judicial approval."
+
+**On the other issues**
+
+> "In view of the foregoing, we find no necessity to discuss the other issues submitted."
+
+**Authority relied upon**
+
+The decision does not cite an article by number. The passage quoted above restates the proof of filiation under **Articles 172 and 175 of the Family Code**. It cites *De Jesus v. Estate of Decedent Juan Gamboa Dizon*, G.R. No. 142877, 2 October 2001, 366 SCRA 499, 503, for the principle that an authentic writing is itself a voluntary recognition and needs no separate judicial approval.
+
+---
+
+## RATIO DECIDENDI
+
+1. **The case was not an action for recognition.** The action was only for partition and accounting. Maria Theresa's filiation to Vicente was never put in issue, and Rosalina had admitted at pre-trial that Maria Theresa is her granddaughter.
+2. **Filiation was proven by the primary proof under Art. 172.** The authenticated birth certificate was signed by Vicente, the putative father. That signature is his own acknowledgment of paternity. This differs from *Cabatania*, where the father had no part in preparing the certificate.
+3. **Acknowledgment in a birth record or authentic writing is already complete.** It is a "consummated act of acknowledgement," and it is itself a voluntary recognition. No separate court action for recognition is required.
+4. **The other issues need not be discussed.** These were the competence of the xerox copy, the sufficiency of Rosalina's admission, and prescription.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition for Review on Certiorari is DENIED. The decision of the Court of Appeals in CA-G.R. CV No. 50449, which affirmed with modification the decision of the Regional Trial Court of Quezon City, Branch 218, in Civil Case No. Q-91-8922, is AFFIRMED in toto. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Action to Claim Legitimacy and Proof of Legitimacy
+
+**Proof of filiation (Arts. 172 and 175, FC).** The two tiers are the same as in *Cabatania*:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent concerned |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws |
+
+Art. 175 extends the same proof to illegitimate children.
+
+**Contrast with *Cabatania*.** A birth certificate is competent proof only when the parent concerned took part in preparing or signing it. Here, Vicente signed it, so it proved filiation. In *Cabatania*, the father did not take part, so the certificate proved nothing.
+
+**Recognition needs no separate action.** Once the primary proof exists, the child does not have to file an action to compel recognition. Filiation was only an incident to the partition case.
+
+**Action to claim legitimacy (Art. 173, FC).** The Court did not discuss Art. 173, because this was not an action to claim legitimacy or illegitimate filiation. The following is my own reviewer's note, not part of the Court's ruling. Under Art. 173, the child may bring the action during his or her lifetime. The action passes to the heirs if the child dies during minority or in a state of insanity. Here, no such action was necessary, because the primary proof already existed.
