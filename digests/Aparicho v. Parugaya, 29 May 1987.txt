@@ -1,0 +1,89 @@
+**De Aparicio v. Paraguya** *(the name in the decision is Consolacion Lumain de Aparicio v. Hipolito Paraguya)*
+G.R. No. L-29771, May 29, 1987, 150 SCRA 279 (Second Division, Gancayco, J.)
+
+*I prepared this from the full text of the decision on ChanRobles. The ruling passages below are quoted from that text. The Court expressly declined to decide the legitimacy issue, and this brief says so where it matters. The case was decided under the **Civil Code**.*
+
+---
+
+## FACTS
+
+Trinidad, almost four months pregnant by Fr. Lumain, a priest, married Anastacio to hide her disgrace. Fr. Lumain himself solemnized the marriage. Trinidad and Anastacio never lived together as spouses.
+
+Consolacion was born 192 days after the marriage. Her birth certificate lists Trinidad and Anastacio as her parents.
+
+Fr. Lumain later died. In his probated will, he acknowledged Consolacion as his daughter and made her his sole heir. He had no compulsory heirs.
+
+Consolacion sued Hipolito to recover land she claimed to have inherited from Fr. Lumain. Hipolito argued that Consolacion is the legitimate child of Anastacio and Trinidad, because she was born more than 180 days after the marriage and no physical impossibility of access was shown. He also argued that Trinidad's declarations against her legitimacy could not overcome the presumption, so Fr. Lumain's acknowledgment was void.
+
+The RTC held that the presumption of legitimacy is disputable and that Trinidad had overcome it. It declared Consolacion a natural child of Fr. Lumain, and in the alternative his heir under the will. Hipolito appealed.
+
+---
+
+## ISSUE
+
+Was Consolacion, born 192 days after her mother's marriage and registered as the spouses' child, presumed legitimate, so that Fr. Lumain's acknowledgment of her as his own child was void?
+
+*(The Court did not rule on this question. It decided the case on another ground. See the Ruling.)*
+
+---
+
+## RULING
+
+**On the arguments raised against Consolacion's status**
+
+The decision quotes the following provisions as the arguments of Hipolito. It did not rule on them.
+
+> "ART. 255. Children born after one hundred and eighty days following the celebration of the marriage and before three hundred days following its dissolution or the separation of the spouses shall be presumed to be legitimate.
+>
+> Against this presumption no evidence shall be admitted other than that of the physical impossibility of the husband's having access to his wife within the first one hundred and twenty days of the three hundred which preceded the birth of the child.
+>
+> This physical impossibility may be caused:
+>
+> (1) By the impotence of the husband;
+>
+> (2) By the fact that the husband and wife were living separately in such a way that access was not possible;
+>
+> (3) By the serious illness of the husband."
+
+> "The filiation of legitimate children is proved by the *record of birth* appearing in the Civil Register, or by an authentic document or a final judgment."
+
+(The decision cites this as Art. 115 of the Spanish Civil Code, now Art. 265 of the Civil Code. It also refers to Art. 109 of the Spanish Civil Code, now Art. 256 of the Civil Code, in connection with the mother's declarations against legitimacy.)
+
+**On the Court's resolution**
+
+> "However, the Court finds it unnecessary to determine the paternity of appellee Consolacion in this case. In the last will and testament of Fr. Lumain he not only acknowledged appellee Consolacion as his natural daughter but designated her as his *only heir.* Said will was duly probated in Court. As Fr. Lumain died without any compulsory heir, appellee Consolacion is therefore his lawful heir as duly instituted in his will. One who has no compulsory heirs may dispose by will of all his estate or any part of it in favor of any person having capacity to succeed."
+
+**Authority relied upon**
+
+The Court relied on Arts. 840 and 842, Civil Code. These provide that a person with no compulsory heirs may freely dispose of his estate by will in favor of anyone with capacity to succeed.
+
+---
+
+## RATIO DECIDENDI
+
+1. **The Court avoided the legitimacy question.** Hipolito argued that Consolacion was presumptively legitimate under Art. 255 of the Civil Code and that her birth record proved legitimate filiation. The Court found it unnecessary to settle her paternity.
+2. **The case was decided on succession grounds.** Fr. Lumain's will had been probated and instituted Consolacion as his only heir. He had no compulsory heirs, so he was free to leave his estate to her. Her inheritance did not depend on whether she was his natural child.
+3. **Fallo.** The Court modified the ruling on one portion of the land only. Portion G was outside Roman Lumain's property, so it belonged to Hipolito. The Court rejected Hipolito's claim for moral damages for lack of bad faith.
+
+---
+
+## FALLO
+
+> "WHEREFORE, with the only modification that portion G of sketch Exhibit E-1 and its improvement of the questioned property is hereby declared to be owned by appellant who is entitled to its possession, the judgment appealed from is hereby AFFIRMED in all other respects without pronouncement as to costs. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Action to Claim Legitimacy and Proof of Legitimacy
+
+**Value of this case for the topic.** This case is of limited value on the topic itself, because the Court did not decide the legitimacy question. It is useful for the following points:
+
+- **Proof of legitimate filiation.** Hipolito invoked a record of birth in the civil register as proof of legitimate filiation. Art. 172, FC, still treats the record of birth as primary proof.
+- **Presumption of legitimacy.** He also invoked the presumption for a child born more than 180 days after the marriage and the narrow grounds to rebut it. The Family Code now sets these out in Arts. 164 and 166.
+- **Mother's declarations.** He argued that the mother's declarations cannot overcome the presumption. The Family Code now states in Art. 167 that a child is legitimate even if the mother declared against its legitimacy.
+- **Acknowledgment by another man.** In the cases you've had me brief, this is the counterpart of *De Jesus v. Dizon*. In that case, the Court barred children born in wedlock from using another man's acknowledgment without first impugning their legitimacy. Here, the Court avoided that question.
+
+The following are my own reviewer's notes, not part of the Court's ruling:
+
+- Under Art. 164, FC, children **conceived or born** during the marriage are legitimate. Consolacion was conceived before the marriage but born during it, so the Family Code would treat her as legitimate.
+- Only the husband, or in exceptional cases his heirs, may impugn legitimacy, and only within the periods of Art. 170.
+- Under Art. 173, FC, the child may bring the action to claim legitimacy during his or her lifetime. It passes to the heirs if the child dies during minority or in a state of insanity.
