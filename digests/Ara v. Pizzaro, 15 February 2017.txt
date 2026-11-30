@@ -1,0 +1,128 @@
+**Ara v. Pizarro**
+G.R. No. 187273, February 15, 2017 (Second Division, Leonen, J.)
+
+---
+
+## FACTS
+
+Josefa died. Her property was in the possession of Pizarro, who claimed to be Josefa's only child. Pizarro's and Rossi's filiation to Josefa was admitted in the pleadings and was not disputed on appeal.
+
+Ara and Garcia, together with Rossi and another man, claimed to be Josefa's illegitimate sons and sued Pizarro for partition of the estate. To prove filiation, Ara and Garcia presented:
+
+1. Garcia's baptismal certificate, marriage certificate, and a late-registered birth certificate listing Josefa as his mother. The birth certificate was obtained after the partition case was filed;
+2. group pictures with Josefa and the other parties;
+3. the testimony of Ara and a cousin of Josefa.
+
+Pizarro presented earlier birth certificates of Ara and Garcia from the civil registry. These named other women as their mothers.
+
+The RTC held that all plaintiffs were Josefa's children because they had enjoyed the status of recognized illegitimate children, since she had supported them and treated them as her children throughout her life. The CA reversed as to Ara and Garcia. It held that open and continuous possession of status had to be proven during Josefa's lifetime. Ara and Garcia appealed to the SC.
+
+---
+
+## ISSUE
+
+After the death of the alleged parent, may Ara and Garcia establish their illegitimate filiation to Josefa through open and continuous possession of the status of illegitimate children under the second paragraph of Article 172 of the Family Code, or through the other evidence they presented?
+
+---
+
+## RULING
+
+**On the provisions governing proof of illegitimate filiation**
+
+> "Article 175. Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children.
+>
+> The action must be brought within the same period specified in Article 173, except when the action is based on the second paragraph of Article 172, in which case the action may be brought during the lifetime of the alleged parent."
+
+> "Article 172. The filiation of legitimate children is established by any of the following:
+>
+> (1) The record of birth appearing in the civil register or a final judgment; or
+>
+> (2) An admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned.
+>
+> In the absence of the foregoing evidence, the legitimate filiation shall be proved by:
+>
+> (1) The open and continuous possession of the status of a legitimate child; or
+>
+> (2) Any other means allowed by the Rules of Court and special laws."
+
+> "Article 173. The action to claim legitimacy may be brought by the child during his or her lifetime and shall be transmitted to the heirs should the child die during minority or in a state of insanity. In these cases, the heirs shall have a period of five years within which to institute the action.
+>
+> The action already commenced by the child shall survive notwithstanding the death of either or both of the parties."
+
+**On the rule after the putative parent's death**
+
+> "Thus, a person who seeks to establish illegitimate filiation after the death of a putative parent must do so via a record of birth appearing in the civil register or a final judgment, or an admission of legitimate filiation."
+
+**On the claim that the evidence is secondary proof (quoting *Uyguangco v. CA*)**
+
+> "It is clear that the private respondent can no longer be allowed at this time to introduce evidence of his open and continuous possession of the status of an illegitimate child or prove his alleged filiation through any of the means allowed by the Rules of Court or special laws. The simple reason is that Apolinario Uyguangco is already dead and can no longer be heard on the claim of his alleged son's illegitimate filiation."
+
+**On the evidence presented**
+
+> "None of the foregoing constitutes evidence under the first paragraph of Article 172 of the Family Code."
+
+**On the delayed registration of birth**
+
+> "True, birth certificates offer prima facie evidence of filiation. To overthrow the presumption of truth contained in a birth certificate, a high degree of proof is needed. However, the circumstances surrounding the delayed registration prevent us from according it the same weight as any other birth certificate."
+
+> "A delayed registration of birth, made after the death of the putative parent, is tenuous proof of filiation."
+
+**On the absence of any admission**
+
+> "Even without a record of birth appearing in the civil register or a final judgment, filiation may still be established after the death of a putative parent through an admission of filiation in a public document or a private handwritten instrument, signed by the parent concerned. However, petitioners did not present in evidence any admissions of filiation."
+
+> "An admission is an act, declaration, or omission of a party on a relevant fact, which may be used in evidence against him."
+
+> "The evidence presented by petitioners such as group pictures with Josefa and petitioners' relatives, and testimonies do not show that Josefa is their mother. They do not contain any acts, declarations, or omissions attributable directly to Josefa, much less ones pertaining to her filiation with petitioners. Although petitioner Garcia's Baptismal Certificate, Certificate of Marriage, and Certificate of Live Birth obtained via late registration all state that Josefa is his mother, they do not show any act, declaration, or omission on the part of Josefa. Josefa did not participate in making any of them. The same may be said of the testimonies presented. Although Josefa may have been in the photographs, the photographs do not show any filiation. By definition, none of the evidence presented constitutes an admission of filiation under Article 172 of the Family Code."
+
+**On the reason for the rule**
+
+> "An alleged parent is the best person to affirm or deny a putative descendant's filiation. Absent a record of birth appearing in a civil register or a final judgment, an express admission of filiation in a public document, or a handwritten instrument signed by the parent concerned, a deceased person will have no opportunity to contest a claim of filiation."
+
+> "The limitation that an action to prove filiation as an illegitimate child be brought within the lifetime of an alleged parent acknowledges that there may be other persons whose rights should be protected from spurious claims. This includes other children, legitimate and illegitimate, whose statuses are supported by strong evidence of a categorical nature."
+
+**Authority relied upon**
+
+- Arts. 172, 173 and 175, Family Code
+- Sec. 5, Act No. 3753 (Civil Register Law) and Rule 25, NSO Administrative Order No. 1-93 (delayed registration)
+- Sec. 26, Rule 130, Rules of Court (definition of an admission)
+- *Uyguangco v. CA*, 258-A Phil. 467 (1989)
+- *Fernandez v. CA*, 300 Phil. 131 (1994), citing *Roces v. Local Civil Registrar*, 102 Phil. 1050 (a birth certificate not signed by the father is not competent proof of paternity)
+- *Berciles v. GSIS*, 213 Phil. 48 (1984)
+- *People v. Villar*, 193 Phil. 203 (1981) (a delayed registration is only prima facie evidence)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Secondary proof must be presented during the alleged parent's lifetime.** Under Art. 175, par. 2, an action based on the second paragraph of Art. 172 (open and continuous possession of the status of an illegitimate child, or any other means allowed by the Rules of Court and special laws) must be brought during the lifetime of the alleged parent. Josefa had already died, so Ara and Garcia could no longer prove their filiation by possession of status or by testimony and photographs.
+2. **After death, only the primary proof is allowed.** The only proof that may be used is a record of birth in the civil register, a final judgment, or an admission of filiation in a public document or a signed private handwritten instrument by the parent.
+3. **None of the evidence was an admission by Josefa.** The baptismal certificate, marriage certificate, and birth certificate did not involve Josefa. The photographs and testimonies showed no act or declaration by her about filiation.
+4. **The delayed-registered birth certificate was tenuous proof.** It was obtained after the putative parent's death and after the partition case was filed. It also contradicted an earlier birth certificate naming another woman as Garcia's mother, so the Court gave it little weight.
+5. **The civil registry birth certificates stood.** They named other women as the mothers of Ara and Garcia, so the two were not Josefa's children.
+6. **Pizarro's and Rossi's filiation was not contested.** Ara and Garcia had admitted it in their own complaint, so the CA properly accepted it without further proof.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition for review on certiorari is DENIED. The August 1, 2008 Decision and the March 16, 2009 Resolution of the Court of Appeals in CA-G.R. CV No. 00729 are AFFIRMED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Proof of Illegitimacy Under the Family Code
+
+**The rule (Arts. 175 and 172, FC).** An illegitimate child proves filiation the same way and with the same evidence as a legitimate child. The two tiers are:
+
+| Tier | Proof | When it may be used |
+|---|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent | Within the period in Art. 173; may be used even after the parent's death |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of an illegitimate child; (2) any other means allowed by the Rules of Court and special laws | Only during the lifetime of the alleged parent |
+
+**The point of the case.** The parent's death closes the door on the secondary proof. This is why *Ara* denies the claim even though the trial court found that Josefa had supported and treated all the claimants as her children.
+
+**Birth certificates.** A birth certificate counts as primary proof only if the parent concerned took part in making it (*Fernandez*, *Berciles*, and *Roces* in this case; the same principle as in *Cabatania*). A delayed registration made after the parent's death is tenuous proof, particularly when other civil registry records contradict it.
+
+**Contrast with *Eceta*.** In *Eceta*, the father signed the child's birth certificate, so it counted as an admission and primary proof, and the claim succeeded. In *Ara*, no document or act by Josefa existed, so the claim failed.
+
+**Related point on timing.** The following is my own reviewer's note, not part of the Court's ruling. The Court did not decide an action under Art. 173, which the decision quotes. Under Art. 173, the child may sue during his or her lifetime, and the heirs have five years if the child dies during minority or in a state of insanity. The decision also records that a motion to submit the parties to DNA testing was denied. The Court did not discuss DNA evidence.
