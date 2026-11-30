@@ -1,0 +1,116 @@
+**Alberto v. Court of Appeals**
+G.R. No. 86639, June 2, 1994, 232 SCRA 745 (Third Division, Romero, J.)
+
+*I prepared this from the full text of the decision on ChanRobles. The ruling passages below are quoted from that text. This case was decided under the **Civil Code** (Arts. 283 and 285), before the Family Code governed the claim. Its principles on proof by continuous possession of status carry over to Art. 172 of the Family Code, and the time limit carries over to Art. 173.*
+
+---
+
+## FACTS
+
+Juan and Aurora were sweethearts before Juan married Yolanda. Aurora conceived and gave birth to Ma. Theresa out of wedlock, on September 18, 1953. Ma. Theresa used "Alberto" as her surname in all her school records, and Juan never tried to stop her. Juan's recognition of her showed in these acts:
+
+1. He gave Aurora and Ma. Theresa sums of money for support and schooling.
+2. He met Ma. Theresa at least a few times from the time she was nine, gave her money, and visited her at school.
+3. He introduced her to his friends and school personnel as his daughter and proudly showed his friends her report cards.
+4. His relatives (his sister, his stepmother, a priest-cousin, uncles and aunts) treated her as his daughter, niece, or sister.
+
+On September 18, 1967, which was Ma. Theresa's 14th birthday, Juan died intestate. Yolanda, his widow, was appointed administratrix, and the estate proceedings were closed.
+
+On September 15, 1978, Ma. Theresa moved to intervene and re-open the estate proceedings. She prayed to be declared Juan's natural child and an heir.
+
+Yolanda denied that Juan ever recognized Ma. Theresa. She presented Aurora's old letters asking Juan for help. She also pointed to a letter in which Ma. Theresa wrote that she knew Juan only as a "Big Man."
+
+The probate court found for Ma. Theresa. The CA reversed, saying the evidence did not prove continuous possession of the status of a child. Ma. Theresa appealed to the SC.
+
+---
+
+## ISSUE
+
+Can Juan's estate and heirs be compelled to recognize Ma. Theresa as his child on the strength of her open and continuous possession of the status of a child through Juan's direct acts and those of his family, and was her action brought on time?
+
+---
+
+## RULING
+
+**On the opening principle**
+
+> "When a putative father manifests openly through words and deeds his recognition of a child, the courts can do no less than confirm said acknowledgment."
+
+**On the provision relied upon for continuous possession of status**
+
+> "In view of the foregoing, we hold that petitioner has been in continuous possession of the status of a natural child of the deceased in accordance with Article 283 of the Civil Code which provides, *inter alia*:
+>
+> Art. 283. In any of the following cases, the father is obliged to recognize the child as his natural child:
+>
+> xxx xxx xxx
+>
+> (2) when the child is in continuous possession of status of a child of the alleged father by the direct acts of the latter or his family."
+
+**On the acts of recognition**
+
+> "On the contrary, during his lifetime, Juan M. Alberto acted in such a manner as to evince his intent to recognize Ma. Theresa Alberto, herein oppositor, as his flesh and blood, first, by allowing her from birth to use his family name; second, by giving her and her mother sums of money by way of support and lastly, by openly introducing her to members of his family, relatives and friends as his daughter. Supplementing such unmistakable acts of recognition were those of his kin and gangmates manifesting open acceptance of such relationship. Taken altogether, the claimed filiation would be hard to disprove."
+
+**On the hearsay objection (declaration against interest)**
+
+> "This testimony is now being discredited for being hearsay. This Court holds that the same falls within the exceptions to the hearsay rule. Sec. 38, Rule 130 of the Rules of Court provides as follows:
+>
+> Sec. 38. Declaration Against Interest. - The declaration made by a person deceased, or unable to testify, against the interest of the declarant, if the fact asserted at the declaration was at the time it was made so far contrary to declarant's own interest that a reasonable man in his position would not have made his declaration unless he believed it to be true, may be received in evidence against himself or his successors in interest and against third persons."
+
+**On the failure to present relatives**
+
+> "Private respondent only had to present any one of those relatives to negate petitioner's testimony that she had been acknowledged by them as the eldest daughter of the deceased. Her failure to do so baffles this Court. If indeed Ma. Theresa Alberto were fabricating her testimony, the family of the deceased would have been more than willing to destroy the claims of an intruder. Under the circumstances, it is safe for us to assume that had any of the relatives mentioned by petitioner been presented as witness for private respondent, their testimonies would be detrimental to the latter's cause."
+
+**On the time to bring the action**
+
+> "Since the oppositor seeks a judicial declaration that she be recognized as a natural child to enable her to participate in the estate of the deceased, Article 285 of the Civil Code prescribing the period when such action should be brought governs. It provides:
+>
+> Art. 285. The action for the recognition of natural children may be brought only during the lifetime of the presumed parents, except in the following cases:
+>
+> (1) If the father or mother died during the minority of the child, in which case the latter may file the action before the expiration of four years from the attainment of his majority.
+>
+> xxx xxx xxx
+>
+> The oppositor's case falls clearly under the above exception.
+>
+> Juan M. Alberto died during the minority of petitioner, that is, on September 18, 1967 - the day petitioner turned fourteen. As such, petitioner had four years from the time she reached twenty-one on September 18, 1974, which was then the age of majority, within which to bring the aforesaid action. Thus, petitioner had until September 18, 1978 within which to file the action for recognition. Petitioner filed her motion for leave to intervene as oppositor and to re-open the proceedings with the prayer that she be declared to have acquired the status of a natural child and as such, entitled to share in the estate of the deceased, on September 15, 1978. Said motion was, therefore, seasonably filed three days before the expiration of the four-year period."
+
+**Authority relied upon**
+
+- Art. 283(2), Civil Code (continuous possession of status of a child by the direct acts of the father or his family)
+- Art. 285(1), Civil Code (period for the action when the parent dies during the child's minority)
+- Sec. 38, Rule 130, Rules of Court (declaration against interest)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Continuous possession of status is proven by the parent's own acts.** Juan did four things:
+   - allowed Ma. Theresa to use his surname from birth;
+   - gave her and her mother money for support;
+   - met and visited her; and
+   - introduced her as his daughter to relatives, friends, and school personnel.
+   These are "unmistakable acts of recognition." The acts of his relatives, who openly accepted her, supplemented them.
+2. **Hearsay did not bar the evidence.** Juan's remarks to a friend that the report cards belonged to "his daughter" fell under the exception for declarations against interest.
+3. **The widow's evidence did not rebut the claim.** The letters showed only that Aurora was asking for help, not that Juan refused to recognize the child. Ma. Theresa's letter to Juan's friend was a child's natural longing for her father. The widow also failed to present any relative to deny the acknowledgment, so the Court assumed their testimony would have hurt her case.
+4. **The action was filed on time.** Juan died during Ma. Theresa's minority, so she had four years from reaching majority to sue. She filed three days before the period ended.
+
+---
+
+## FALLO
+
+> "WHEREFORE, in view of the foregoing, this petition is hereby GRANTED, the decision of the Court of Appeals is REVERSED and that of the probate court AFFIRMED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Action to Claim Legitimacy and Proof of Legitimacy
+
+**Proof under Art. 172, Family Code.** The Family Code counterpart of Art. 283(2), Civil Code is the **secondary proof** under Art. 172, para. 2. It applies only when the primary proof (the birth record, a final judgment, or a signed public or private handwritten admission) is absent. The secondary proof consists of:
+
+1. open and continuous possession of the status of a child; or
+2. any other means allowed by the Rules of Court and special laws.
+
+Art. 175 allows illegitimate children to prove filiation the same way.
+
+**What counted as possession of status here.** The Court looked at the father's direct acts (surname, support, visits, introductions) and the family's acts of acceptance. Together these showed continuous possession of status.
+
+**Time to bring the action (Art. 173, Family Code).** This was my own comparison, not the Court's: Art. 285 of the Civil Code, applied in this case, is the predecessor of Art. 173 of the Family Code. Under Art. 173, the child may bring the action during his or her lifetime. It passes to the heirs if the child dies during minority or in a state of insanity. The Court here applied the old Civil Code period of four years from majority, because the claim arose before the Family Code.
