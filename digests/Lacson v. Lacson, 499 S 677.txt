@@ -1,0 +1,56 @@
+# Lacson v. Lacson, G.R. No. 150644 (28 August 2006), 499 SCRA 677 (531 Phil. 277), Second Division, Garcia, J.
+
+**Two cautions:**
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases below are closely tracked paraphrases. Check them against the [SC E-Library text](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/40474) before reciting.
+- **Scope of the case.** The decision does not discuss Arts. 195–197 or exemption from levy and attachment. I flag below what the Court actually held and what I added from general Family Code knowledge.
+
+## Facts
+
+Edward and Lea had two legitimate daughters, Maowee and Maonaa. Not long after Maonaa's birth, Edward left the conjugal home. Lea and the girls moved from one relative's house to another for about 18 years, staying longest with Lea's brother, Noel. Edward signed a handwritten note undertaking to support his daughters "as requested by their mother." He then reneged. For years Lea went to Edward's mother's house to ask for support, but he gave only token school money. Noel lent Lea ₱400,000 to ₱600,000 for the girls' sustenance and schooling.
+
+Through Lea, the sisters sued Edward for support only after they were nearly through college. The RTC awarded support in arrears covering 18 years, and the CA affirmed. Edward admitted his duty to support his daughters. He argued, however, that:
+- there could be no arrears because no judicial or extrajudicial demand had been made before the suit;
+- he lacked the financial means; and
+- Lea's sale of property for ₱5 million, whose proceeds the sisters allegedly received, already satisfied his obligation.
+
+## Issues
+
+1. From when is support demandable and payable, and does a formal written demand have to be made before arrears can be awarded?
+2. Can a third person who advanced support to the children recover from the parent, and in what amount is support fixed?
+3. Can Edward set off the proceeds of a sale made by Lea against the support in arrears?
+
+## Ruling (legal basis)
+
+**Who is entitled to support (Arts. 195–197)**
+- *In the case:* Edward admitted that, as father, he is obliged to support his legitimate daughters. The Court did not cite Arts. 195–197 or discuss the order of liability among obligors.
+- *From the Family Code, not from the case:*
+  - Art. 195 lists the persons obliged to support each other. These include the spouses, legitimate ascendants and descendants, parents and their children, and legitimate brothers and sisters.
+  - Art. 196 deals with siblings.
+  - Art. 197 says that for ascendants, descendants and siblings, the obligor's separate property answers first. The absolute community or conjugal partnership advances support only if the obligor has no separate property and is financially capable, and the advance is charged to that spouse's share on liquidation.
+- Please verify these provisions against the Code.
+
+**Art. 194, Family Code (what support covers).** The Court, in the discussion of Noel's advances, said support covers everything indispensable for sustenance, dwelling, clothing, medical attendance and education. It added that this is "whatever is necessary to keep a person alive." Edward's token school amounts did not meet it.
+
+**Art. 203, Family Code (when demandable).** Support becomes demandable from the time the person entitled to it needs it for maintenance. Under the same article, it is payable only from "shall not be paid except from the date of judicial or extrajudicial demand." The Court held that demand need not be formal or written in the manner of a lawyer's demand letter. It said that asking the obligor to comply, even by request or plea, is no less a demand. Edward's own note, stating his commitment "as requested by their mother," practically confirmed that demand had been made. The Court also added that sisters of tender years could not be expected to demand support themselves, since Edward had abandoned them.
+
+**Art. 207, Family Code (third-person advances).** When the person obliged unjustly refuses or fails to give support when urgently needed, a third person may furnish it and has the right of reimbursement. The Court said Noel could rightfully claim reimbursement from Edward. It added that the relationship is a quasi-contract, based on the principle against unjust enrichment.
+
+**Art. 201, Family Code (amount).** Support is in proportion to the giver's resources and the recipient's needs. The Court upheld the lower courts' computation, which rested on the sisters' varying needs over the years and on Edward's financial resources as proved by the evidence.
+
+**Doctrines.**
+- Factual findings of the CA, especially on demand and on Noel's advances, are accorded respect and finality. No exception applied.
+- Under Rule 45, review is generally limited to errors of law, and the SC does not reweigh evidence.
+
+**Exemption from levy and attachment.** The Court did not discuss this. It rejected the set-off argument on other grounds, discussed below. As general Family Code knowledge, Art. 205 provides that the right to receive support, and money or property obtained as support, cannot be levied on attachment or execution. Please verify this before relying on it.
+
+## Ratio decidendi
+
+- **Demand.** Demand under Art. 203 is satisfied by an informal extrajudicial demand. A request or plea can suffice. Here it was proved by Lea's repeated requests and by Edward's own note. A formal written demand is not required, so arrears ran from 1976.
+- **Abandonment.** A father who abandons his infant children cannot require them to make a formal demand.
+- **Third-person advances.** Noel's loans are reimbursable under Art. 207, and Edward's token school contributions did not meet the standard of Art. 194.
+- **Amount.** The trial court's figures reasonably followed the Art. 201 test of the sisters' needs against Edward's resources.
+- **Set-off.** The set-off was rejected for two reasons. First, there was no proof that the property sold was Edward's exclusive property rather than conjugal. Second, the sisters were not parties to the sale, so any part of the proceeds they received could not be set off against his obligation. The Court called the argument "at best gratuitous and self-serving."
+
+## Fallo
+
+The petition was **DENIED**. The CA decision and resolution, which affirmed the RTC's award of support in arrears, were **AFFIRMED**, with costs against Edward.
