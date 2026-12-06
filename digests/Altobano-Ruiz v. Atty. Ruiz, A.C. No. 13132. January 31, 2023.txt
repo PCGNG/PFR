@@ -1,0 +1,82 @@
+# Altobano-Ruiz v. Atty. Ruiz, A.C. No. 13132 (31 January 2023), En Banc, Per Curiam
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision online.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision. The rest of the legal bases are closely tracked paraphrases, so please check them against the [SC decision](https://sc.judiciary.gov.ph/13132-teodora-altobano-ruiz-vs-attys-wilfredo-a-ruiz-cherry-anne-dela-cruz-and-francisco-s-benedicto-iii/).
+- **Scope.** This is a disbarment case, and support is only one of its grounds. The Court did not discuss Arts. 195–197 or 199–200. I put what I added from the Family Code in a separate part below.
+
+## Facts
+
+Teodora sued her husband, Atty. Ruiz, under the Anti-VAWC Law for depriving her and their children of support. The RTC granted a Permanent Protection Order (PPO). Among other reliefs, it directed Atty. Ruiz to support Teodora and their child Jarren, and also their other child, Irel, if still studying and unemployed. The support was fixed at 50% of his income, to be withheld by his employer and remitted to Teodora. Atty. Ruiz did not appeal, so the PPO became final and a writ of execution was issued.
+
+Atty. Ruiz still gave no support. He gave five false addresses during the proceedings, so that processes could not be served on him. He also signed a Memorandum of Agreement with his mistress, with provisions that:
+- placed their properties in the name of the mistress's son; and
+- excluded Jarren from any financial support.
+
+Atty. Ruiz argued that he had justifiable reasons for withholding support:
+- Teodora was adulterous;
+- Jarren was not his biological child; and
+- his marriage to Teodora was later declared void for psychological incapacity.
+
+Teodora filed a disbarment complaint against him and two other lawyers.
+
+## Issue
+
+Does a father's obligation to support his child cease because the mother is allegedly adulterous, the child is allegedly not his biological child, or the parents' marriage was later declared void?
+
+## Ruling (legal basis)
+
+**Legitimacy of the child:**
+- The Court held that Jarren was legitimate, citing **Art. 164, Family Code**, since children conceived or born during the marriage of the parents are legitimate.
+- Under **Art. 54, in relation to Art. 36, Family Code**, the declaration of nullity does not affect the legitimate status of children conceived or born before the judgment became final.
+- The Court said Atty. Ruiz "was and may still be legally obliged" to support Jarren despite the dissolution of the marriage.
+
+**Spouse versus child, from the Court's prior ruling in *Ruiz v. AAA* (G.R. No. 231619):**
+- Atty. Ruiz was no longer obliged to legally support Teodora once their marriage was nullified.
+- His duty to support his minor child continued. The Court quoted its earlier ruling that the obligation *"does not cease even if care and custody are no longer with respondent."*
+- The earlier ruling added that the obligation does not depend on his relationship with Teodora.
+- As their father, he must still support the child and also Irel, if still studying and unemployed.
+
+**Other doctrines and provisions the Court cited:**
+- Final and executory judgments are immutable and unalterable.
+- **Sec. 5(e), RA 9262, citing *Del Socorro v. Van Wilsem*:** deprivation or denial of financial support to the child is an act of violence against women and children.
+- **Sec. 16, RA 9262:** a permanent PPO is effective until revoked by a court upon application of the person in whose favor it was issued. Only Teodora, and not Atty. Ruiz, could ask for revocation.
+- **Venzon v. Atty. Peleo III:** under the Family Code, a parent is obliged to support and provide everything indispensable for the child's sustenance, dwelling, clothing, medical attendance, education and transportation.
+
+## Ratio decidendi
+
+- **Child support does not depend on the spouses' relationship.** The mother's alleged adultery did not affect Atty. Ruiz's duty to support Jarren. She had not been found guilty of the crime, and the PPO's reliefs do not depend on the marriage subsisting. The support was for the children and was owed regardless of what Teodora did.
+- **Nullity ends spousal support, not child support.** The later nullity of the marriage ended only his support obligation to Teodora, and only from finality of the nullity decree. It did not end his duty to Jarren.
+- **Jarren is a legitimate child.** Atty. Ruiz's "not biological" defense failed because Jarren was born during the marriage and so is legitimate.
+- **The PPO was in force the whole time.** The PPO was issued long before the nullity decree, and Atty. Ruiz ignored it for years.
+- **The lifting of the PPO and the later settlement did not excuse the earlier violations.** The belated compliance did not erase his earlier infractions.
+- **His conduct was gross misconduct.** The false addresses, the Memorandum of Agreement excluding Jarren, and his blaming Teodora for not enforcing the PPO were economic abuse, immoral conduct, and abuse of court processes. The Court held these warranted disbarment.
+
+## Who must pay support (Arts. 195–197, 199–200)
+
+**Not discussed in this case.** The following comes from the Family Code from general knowledge. It is not from this decision, so please verify it against the Code.
+
+- **Art. 195.** The persons obliged to support each other include:
+  - the spouses;
+  - legitimate ascendants and descendants;
+  - parents and their illegitimate children, and the legitimate and illegitimate children of the latter; and
+  - legitimate brothers and sisters, whether of the full or half blood.
+- **Art. 196.** Illegitimate brothers and sisters are likewise bound to support each other, except when the need for support of the recipient is due to a cause imputable to the recipient's fault or negligence.
+- **Art. 197.** For legitimate ascendants, descendants and siblings, only the obligor's separate property answers for support. If the obligor has no separate property, the absolute community or conjugal partnership advances it, if financially capable. The advance is deducted from the obligor spouse's share upon liquidation. Support for the spouses and for the common children of the spouses is chargeable to the absolute community or conjugal partnership.
+- **Art. 199.** When two or more persons are obliged to give support, liability falls on the following, in this order:
+  - the spouse;
+  - the descendants in the nearest degree;
+  - the ascendants in the nearest degree; and
+  - the brothers and sisters.
+- **Art. 200.** When the obligation falls on two or more persons of the same rank, they pay in proportion to their resources. In case of urgent need, the court may order only one of them to furnish support provisionally, without prejudice to his right to claim from the others their shares.
+
+**How this case fits.** Atty. Ruiz was the child's father, so he was the person obliged to give support. The Court applied the parent-child obligation and did not need to look at the order of liability among several obligors.
+
+## Fallo
+
+The complaint against Attys. Dela Cruz and Benedicto III was **DISMISSED** for lack of merit, because conspiracy among the respondents was not proved by substantial evidence. Atty. Ruiz was found liable on three grounds:
+- economic abuse, emotional abuse and gross immorality (Rules 1.01, 1.02, 7.03, CPR);
+- falsehood and misuse of court processes (Rules 10.01, 10.03); and
+- delay, impeding execution of judgment, and misuse of court processes (Rule 12.04).
+
+He was **DISBARRED**, effective upon receipt of the decision, and his name was ordered stricken from the Roll of Attorneys.
