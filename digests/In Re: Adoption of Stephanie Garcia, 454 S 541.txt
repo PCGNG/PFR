@@ -1,0 +1,57 @@
+# In re: Adoption of Stephanie Nathy Astorga Garcia, G.R. No. 148311 (31 March 2005), 454 SCRA 541, Third Division, Sandoval-Gutierrez, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/43773) before reciting.
+- **Later law.** The case applied RA 8552 and the Family Code. RA 11642 (2022) later changed adoption procedure and effects. Please check it for current rules.
+
+## Facts
+
+Honorato is a widower. He petitioned to adopt his minor illegitimate daughter, Stephanie, whose mother is Gemma Astorga Garcia. Stephanie had been using her mother's middle name and surname. He asked that her middle name "Astorga" be changed to "Garcia," her mother's surname, and that her surname "Garcia" be changed to his surname, "Catindig."
+
+The RTC granted the adoption and declared Stephanie his legitimate child and heir, to be known as "Stephanie Nathy Catindig" under Art. 189, Family Code. This left her with no middle name. Honorato moved for clarification and reconsideration so she could keep "Garcia" as her middle name. The RTC denied the motion, holding that no law or jurisprudence allowed an adopted child to use her biological mother's surname as a middle name. The OSG agreed with Honorato that she should be allowed to use it.
+
+## Issue
+
+May an illegitimate child, upon adoption by her natural father, use her natural mother's surname as her middle name? What are the nature and effects of adoption, as relevant to her filiation with her biological mother?
+
+## Ruling (legal basis)
+
+**Nature of adoption.** The Court described adoption as the process of making a child, whether related to the adopter or not, possess in general the rights accorded to a legitimate child. It is a juridical act and a proceeding in rem that creates between two persons a relationship similar to that of legitimate paternity and filiation. The modern trend is to treat it as an act that endows the child with a legitimate status. The Court tied this to the UN Convention on the Rights of the Child, which the Philippines accepted in 1989. It said adoption's underlying intent is geared to favor the adopted child, and that RA 8552 secures these rights.
+
+**Effects of adoption, Art. 189, Family Code, and Sec. 17, Art. V, RA 8552.** The adoptee is *"deemed to be a legitimate child of the adopter for all intents and purposes."* The adoptee and the adopters acquire reciprocal rights and obligations of parent and child, including the right to use the adopters' surname. The adoptee is entitled to all rights of a legitimate child without discrimination, including love, guidance and support in keeping with the family's means.
+
+**Succession, Art. 189(3), Family Code, and Sec. 18, RA 8552.** The adoptee remains an intestate heir of the biological parents. Adopter and adoptee have reciprocal rights of succession without distinction from legitimate filiation.
+
+**Surnames, Arts. 364–380, Civil Code.**
+- Art. 365: an adopted child shall bear the surname of the adopter.
+- Art. 375(1): the middle name or the mother's surname is considered only where there is identity of names between ascendants and descendants.
+- The Court found that the law is silent on the middle name an adoptee may use. Art. 176, Family Code (as amended by RA 9255), and Art. 189 are also silent.
+
+**Interpretive aids.**
+- Filipino custom, recognized in the minutes of the Civil Code and Family Law Committees, that the mother's surname or initial precedes the father's surname.
+- Adoption statutes, being humane and salutary, are liberally construed. The child's welfare is paramount.
+- **Art. 10, Civil Code:** where a law is doubtful, the lawmaking body is presumed to have intended right and justice to prevail.
+
+## Ratio decidendi
+
+- **Legitimate status carries the right to both surnames.** By virtue of adoption, Stephanie became a legitimate child of Honorato with all the rights of a legitimate child. This includes the right to bear the surname of her father and her mother, consistent with the committees' intent and with Filipino custom.
+- **No prohibition.** No law prohibits an illegitimate child adopted by her natural father from using her mother's surname as a middle name. The statutes regulate surnames only, and what the law does not prohibit it allows.
+- **Maternal filiation survives adoption.** Because the adoptee remains an intestate heir of her biological parent, using the mother's surname as her middle name maintains her maternal lineage and allows her to assert her hereditary rights from her natural mother.
+- **Child's welfare.** Stephanie lived with her mother in a home built by Honorato. She was attached to both parents. Using her mother's surname sustains the loving relationship and eliminates the stigma of illegitimacy.
+
+## Nature and effects of adoption: summary
+
+**Nature:** a juridical act and proceeding in rem that creates a relationship like legitimate paternity and filiation and endows the child with legitimate status. It is meant to benefit the child.
+
+**Effects, from the decision:**
+- legitimate status for all intents and purposes;
+- reciprocal parent-child rights and obligations;
+- the right to bear the adopters' surname; and
+- intestate succession both from the adopter(s) and from the biological parents.
+
+**Not discussed in this case (general knowledge, so please verify):** Art. 189 also provides for the transfer of parental authority to the adopters and dissolution of authority of the biological parents, and RA 8552 severed legal ties with biological parents except in stepparent adoption. In this case the Court did not apply these. It focused on the preservation of the maternal link and the use of the mother's surname as middle name.
+
+## Fallo
+
+The petition was **GRANTED**. The RTC decision was **partly MODIFIED**, so that Stephanie is allowed to use her mother's surname "Garcia" as her middle name. The correct and complete name was to be entered in the decree of adoption.
