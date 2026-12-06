@@ -1,0 +1,61 @@
+# Suzuki v. OSG, G.R. No. 212302 (2 September 2020), Second Division, Inting, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66689) before reciting.
+- **Scope and later law.** The case's main issue is judicial recognition of a foreign adoption decree. It quotes the rules on who may adopt and who may be adopted but applies them only briefly. It was decided under RA 8043 and RA 8552, and RA 11642 (2022) later changed adoption procedure, so please check it for current rules.
+
+## Facts
+
+Yuta was born to Sadao, a Japanese national, and Lorlie, a Filipino citizen, who were married. Yuta is a Filipino citizen. His parents later divorced in Japan. Lorlie then married another Japanese national, Hayashi. When Yuta was 16, Hayashi adopted him under Japanese law, and the adoption is reflected in Hayashi's Koseki (family register), authenticated at the Philippine Consulate.
+
+At 24, Yuta petitioned the RTC for judicial recognition of the foreign adoption decree. The OSG opposed, arguing that adoption of Filipinos by aliens is valid only under RA 8043 (inter-country) or RA 8552 (domestic). The RTC dismissed the petition as contrary to law and public policy, reasoning that recognition would nullify local adoption laws and that Yuta presented only the Koseki registration and no foreign judgment. Yuta went directly to the SC on pure questions of law.
+
+## Issue
+
+May the adoption of a Filipino citizen, who is the legitimate child of a Filipino spouse, by the alien spouse under foreign law be judicially recognized in the Philippines, given the Philippine rules on who may adopt and who may be adopted?
+
+## Ruling (legal basis)
+
+**Art. 15, Civil Code (nationality principle).** Laws relating to family rights and duties, or to the status, condition and legal capacity of persons, bind Filipino citizens even when living abroad. So Philippine adoption laws bind Yuta. But Philippine courts cannot decide the family rights and legal capacity of Hayashi, a Japanese citizen. They decide only whether to extend the foreign judgment's effect to Yuta, the Filipino party.
+
+**Nature of adoption.** The Court restated that adoption is the process of making a child possess the rights accorded to a legitimate child. It is a juridical act, a proceeding in rem that creates a status similar to legitimate paternity and filiation, with parental authority, the adopter's surname, support and successional rights flowing from it.
+
+**Arts. 183 and 184, Family Code (who may adopt).** Art. 183 requires an adopter of age and with full civil capacity, who can support the children, and at least 16 years older than the adoptee, unless the adopter is the biological parent or the spouse of the adoptee's legitimate parent. Art. 184 bars aliens from adopting, except:
+- a former Filipino citizen adopting a relative by consanguinity;
+- one who seeks to adopt the legitimate child of his or her Filipino spouse; or
+- one married to a Filipino who adopts jointly with the spouse a relative by consanguinity of the latter.
+
+Aliens not covered may adopt Filipino children only by inter-country adoption.
+
+**RA 8043 (inter-country adoption).** It does not apply to Hayashi because he falls within an Art. 184 exception. Besides, the Court noted that *"only a legally free child may be the subject of inter-country adoption"* (Sec. 8). A legally free child is one voluntarily or involuntarily committed to the DSWD. Yuta was not a legally free child.
+
+**RA 8552, Secs. 7 and 8 (domestic adoption).** Sec. 7 lists who may adopt and waives the alien's residency and certification requirements for one who adopts the legitimate child of his or her Filipino spouse. The Court quoted Sec. 8 on who may be adopted:
+- a person below 18 who has been administratively or judicially declared available for adoption;
+- the legitimate child of one spouse, by the other spouse;
+- an illegitimate child, by a qualified adopter, to improve the child's status to legitimacy;
+- a person of legal age who has been consistently considered and treated by the adopter as his or her own child since minority;
+- a child whose adoption was previously rescinded; and
+- a child whose biological or adoptive parents have died, provided no proceedings are initiated within six months of the parents' death.
+
+**Sec. 48, Rule 39, Rules of Court, and generally accepted principles of international law.** A foreign judgment is presumptive evidence of a right between the parties and may be repelled by want of jurisdiction, want of notice, collusion, fraud, or clear mistake of law or fact. The Court relied on *Mijares v. Rañada* and *Fujiki v. Marinay* for the principle that the recognition of foreign judgments forms part of international law through the Constitution's incorporation clause.
+
+**Rules 132, Secs. 24–25, with Rule 39, Sec. 48.** The foreign judgment must be proven as a fact, by an official publication or a certified copy, authenticated by the proper consular officer if kept abroad.
+
+## Ratio decidendi
+
+- **Hayashi's adoption of Yuta is one Philippine law allows.** Under Art. 184(3)(b), Family Code, an alien may adopt the legitimate child of his or her Filipino spouse. Yuta, the legitimate son of Lorlie, fits the class of persons who may be adopted under Sec. 8 of RA 8552 (a legitimate child of one spouse by the other spouse). The Court said his adoption by Hayashi may validly be effected under RA 8552. Inter-country adoption was unavailable and unnecessary.
+- **Domestic law does not exclude recognition of foreign decrees.** The RTC's sweeping conclusion that foreign adoption decrees involving Filipinos cannot be recognized was wrong. The Court said the rules on domestic adoption should not be pitted against the recognition of a foreign decree. They should be reconciled.
+- **The Court's role is limited.** Philippine courts only check whether the judgment is contrary to an overriding public policy and whether an extrinsic ground exists to repel it. Absent these, they recognize it by default as part of the comity of nations.
+- **What Yuta must prove.** He needs only to prove the foreign judgment as a fact under the Rules of Court. The RTC criticized the lack of a foreign court judgment, so the case went back for him to prove it.
+- **Registration.** If proven, the foreign judgment of adoption establishes a new status and should be reflected in the Philippine civil registry.
+
+## Who may be adopted: summary
+
+**Applied in this case:** the legitimate child of one spouse, adopted by the other spouse. A minor in this position need not first be declared available for adoption. Inter-country adoption requires a legally free child, which Yuta was not.
+
+**Quoted but not applied:** the other categories of Sec. 8, RA 8552.
+
+## Fallo
+
+The petition was **GRANTED**. The RTC orders of 21 November 2013 and 23 April 2014 were **REVERSED and SET ASIDE**. The RTC was **ORDERED to REINSTATE** the petition for further proceedings in accordance with the decision.
