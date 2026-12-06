@@ -1,0 +1,63 @@
+# Spouses Lim v. Lim, G.R. No. 163209 (30 October 2009), Third Division, Carpio, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on Lawphil.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [full text](https://lawphil.net/judjuris/juri2009/oct2009/gr_163209_2009.html).
+- **Scope.** The Court discussed Arts. 194, 195, 199, 200(3) and 204 (and Arts. 214 and 216 of the Civil Code, as amended by the Family Code, as the grandparents' argument). It did not discuss Arts. 196–197, so I mark what I added from the Code separately.
+
+## Facts
+
+Cheryl married Edward, the son of Spouses Prudencio and Filomena. They had three children, Lester, Candice and Mariano III. The family lived in the spouses' house. Edward's only income was a ₱6,000 monthly salary from the family business, and Cheryl had no steady income. Cheryl left the house with the children after catching Edward with the in-house midwife in a compromising situation. She sued Edward, the spouses and others for support for herself and the children. Her concubinage charge against Edward did not prosper for insufficient evidence.
+
+The RTC held Edward and the spouses jointly liable for ₱40,000 monthly. Edward would pay ₱6,000, and the spouses, as the remoter line under Art. 199, would pay the balance of ₱34,000. The CA affirmed.
+
+The spouses argued that their liability arises only upon default of parental authority. They said that since Cheryl and Edward still exercised parental authority and Edward's income was insufficient, the law itself ties support to the family's financial capacity under Art. 194. As an alternative, they invoked Art. 204 and asked to maintain Cheryl and the children in their own residence.
+
+## Issue
+
+Are grandparents liable to provide support to their grandchildren, and to their daughter-in-law, together with the children's father, when the father's means are insufficient to meet the children's needs?
+
+## Ruling (legal basis)
+
+**Provisions and rulings relied upon:**
+- **Art. 195, Family Code** (as applied by the CA). Parents and their legitimate children are obliged to support one another, and the obligation extends down to the legitimate grandchildren.
+- **Art. 199, Family Code.** When two or more persons are obliged to give support, liability devolves in this order:
+  - the spouse;
+  - the descendants in the nearest degree;
+  - the ascendants in the nearest degree; and
+  - the brothers and sisters.
+- **Art. 200, par. 3, Family Code.** The CA relied on this to hold that if the person obliged lacks sufficient means to satisfy all claims, the next persons in the Art. 199 order provide the necessary support. The SC said the CA "misapplied" this provision. Art. 199 concerns the ordering of persons obliged to provide support, which is different from the preference of right to receive it under Art. 200, par. 3 (footnote 16).
+- **Title VIII (Support) governs, not Title IX (Parental Authority).** The grandparents wrongly relied on Arts. 214 and 216 of the Civil Code, as amended (substitute parental authority).
+- **Art. 204, Civil Code, as amended by the Family Code (option to maintain the person in the family dwelling).** The Court held it unavailable where there is a moral or legal obstacle.
+- ***Patricio v. Dario III*** (cited by the Court). Grandchildren cannot demand support directly from grandparents if they have parents of nearest degree who are capable of supporting them, since the order in Art. 199 must be followed.
+
+## Ratio decidendi
+
+- **Support is separate from parental authority.** The obligation to provide support arising from parental authority ends with emancipation of the child. The obligation arising from familial ties ideally lasts during the obligee's lifetime. Parental authority passes to ascendants only upon its termination or suspension. The duty to give legal support passes to ascendants not only on default of the parents but also on their inability to provide sufficient support.
+- **Application to this case.** Edward's ₱6,000 was insufficient to meet his children's basic needs, and Cheryl had no income. That inability of the parents shifted a portion of the obligation to the ascendants in the nearest degree under Art. 199, on both the paternal and maternal lines. The Court said that holding otherwise would mean *"tolerating extreme material deprivation of children because of parental inability to give adequate support"*, even if the ascendants are more than able to fill the gap.
+- **Liability is limited to descendants by blood.** The grandparents' concurrent obligation covers only their descendants by blood, and so only the three grandchildren. Cheryl's right to support is against her husband Edward alone, arising from their marital bond. The Court said that in-laws are strangers to the husband's obligation to support his wife. It remanded the case so Cheryl's share of the award could be determined. If the nullity ruling in Edward's case were affirmed, the mutual obligation to provide support between Cheryl and Edward would cease.
+- **Art. 204 option denied.** Cheryl's charge of Edward's infidelity did not rise to a legal obstacle. Her steadfast insistence on it was a moral impediment to returning to the house, so the option was unavailable.
+
+## Who must pay support (Arts. 195–197, 199–200)
+
+**From the case:**
+- **Art. 195:** the parent-child and ascendant-descendant relationship makes grandparents obliged to support their legitimate grandchildren.
+- **Art. 199 (order of liability):**
+  - the spouse comes first;
+  - then descendants in the nearest degree;
+  - then ascendants in the nearest degree; and
+  - finally brothers and sisters.
+- **Art. 199 in practice:**
+  - a closer obligor pays first;
+  - the next obligor in the order pays only when the closer one is absent or unable to give sufficient support, and then only the shortfall; and
+  - here Edward and Cheryl (the children's parents) came first, and the grandparents paid the balance that Edward could not.
+- **Art. 200, par. 3:** the CA applied it, but the SC corrected this, as stated above. It addresses preference of the right to receive support, not the order of liability among those obliged.
+
+**Not discussed in the case (from the Family Code, from general knowledge, so please verify):**
+- **Art. 196.** Illegitimate brothers and sisters are obliged to support one another, unless the need arises from the recipient's own fault or negligence.
+- **Art. 197.** For ascendants, descendants and siblings, only the obligor's separate property answers. If the obligor has none, the absolute community or conjugal partnership advances support, if financially capable, and the advance is deducted from the obligor spouse's share on liquidation.
+- **Art. 200, pars. 1–2.** When two or more persons of the same rank are obliged, they pay in proportion to their resources. In urgent cases, the court may order one of them to furnish support provisionally, subject to the right to claim the others' shares.
+
+## Fallo
+
+The petition was **DENIED**. The CA decision and resolution were **AFFIRMED** with the **MODIFICATION** that the spouses are liable to provide support only to Lester, Candice and Mariano III. The case was **REMANDED** to the RTC for further proceedings consistent with the ruling, including determining Cheryl's share. The Court also noted that the grandparents' liability is reckoned from the time of the RTC judgment.
