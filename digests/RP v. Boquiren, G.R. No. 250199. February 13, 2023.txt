@@ -1,0 +1,66 @@
+# Republic v. Boquiren, G.R. No. 250199 (13 February 2023), Third Division, Inting, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68901) before reciting.
+- **Scope.** The Court did not decide whether the children were validly legitimated. It decided how, and by whom, that status may be challenged. The requisites of legitimation appear in the decision only in its discussion and footnotes, and I flag that below.
+
+## Facts
+
+Oliver and Roselyn were born out of wedlock to Oscar and Rosalinda. Before the children were born, Oscar had already married another woman, Gloria, and that marriage was never dissolved. Oscar and Rosalinda later married each other. Using their affidavits of legitimation, the civil registrar annotated the children's birth certificates as "legitimated by subsequent marriage of parents." The children then used the surname "Boquiren."
+
+Years later, the PSA told Rosalinda that the legitimation could not be effected because of Oscar's prior marriage. Oliver and Roselyn filed a Rule 108 petition for correction of entries in the RTC. They argued that their parents' marriage was bigamous and void, and that they were therefore illegitimate. They asked the court to cancel the annotation of legitimation and to annotate Oscar's affidavit of acknowledgment instead, so they could keep using his surname. Oscar did not dispute that he was their father. The RTC and CA granted the petition. The Republic, through the OSG, appealed to the SC.
+
+## Issue
+
+May children impugn their own legitimated status, and the validity of their parents' marriage, through a Rule 108 petition for correction of entries? Who may impugn legitimation under the Family Code?
+
+## Ruling (legal basis)
+
+**Art. 182, Family Code:** the Court relied on this provision, which says that *"Legitimation may be impugned only by those who are prejudiced in their rights"*, within five years from the accrual of their cause of action.
+
+**Art. 178, Family Code:** legitimation takes place by a subsequent valid marriage between parents. The Court framed this as a subsequent valid marriage between the biological parents who were under no legal impediment to marry at the time of the child's conception.
+
+**Art. 177, Family Code, as amended by RA 9858 (footnote 70):** only children conceived and born outside wedlock of parents who, at the time of conception, were not disqualified by any impediment to marry each other may be legitimated. The amendment also covers parents disqualified only because either or both were below 18.
+
+**Arts. 179–180, Family Code:** legitimated children enjoy the same rights as legitimate children, and the effects of legitimation retroact to the time of the child's birth.
+
+**Art. 176, Family Code:** the legitime of each illegitimate child is one-half of that of a legitimate child. The Court used this to show that the children would not be economically prejudiced by remaining "legitimated."
+
+**Rule 108, Rules of Court:** the Court held that a Rule 108 proceeding cannot be used to nullify marriages or to rule on legitimacy and filiation. It cited *Braza v. City Civil Registrar of Himamaylan City*, *Miller v. Miller*, *Ordoña v. Local Civil Registrar of Pasig City*, and *Fujiki v. Marinay*. Legitimacy and filiation can be questioned only in a direct action seasonably filed by the proper party.
+
+**Rule 108 exception (*Republic v. Kho*):** it applies only when there was in fact no marriage, so that no marriage is being attacked.
+
+**Arts. 166, 170–171, Family Code (*Geronimo v. Santos*):** the Court rejected the CA's use of this case, because *Geronimo* involved a person who was not the child of the named couple at all.
+
+**Doctrines:**
+- The presumption of legitimacy applies equally to legitimated children, so their status cannot be collaterally attacked.
+- Persons "prejudiced in their rights" under Art. 182 are generally those with successional rights, such as the legal heirs of the parents. Their cause of action accrues upon the parents' death.
+- A void marriage may be collaterally attacked in other suits (*Niñal v. Bayadog*, cited in cases like *De Castro* and *Cariño*), but none of those cases involved a Rule 108 petition.
+
+## Ratio decidendi
+
+- **Rationale of legitimation.** The Court said legitimation equalizes children born out of wedlock with legitimate children and puts them fully on equal footing with children born in lawful wedlock. It operates retroactively from birth, and the children are treated as products of the lawful marriage. Because their status is improved, a legitimated child cannot claim prejudice.
+- **Requisites, as discussed in the decision:**
+  1. the child was conceived and born outside wedlock;
+  2. the parents had no impediment to marry each other at the time of conception, or were disqualified only by being below 18; and
+  3. a subsequent valid marriage of the parents (Arts. 177–178).
+- **No collateral attack.** The children's Rule 108 petition amounted to a collateral attack on their recorded legitimated status and on the validity of their parents' marriage. Legitimation can be impugned only in a direct proceeding. A Rule 108 case could have been used only if no marriage existed at all, as in *Kho*. Here a marriage was in fact celebrated, so *Braza* governs, and the RTC should have dismissed the petition outright.
+- **Wrong parties.** Even if the petition were treated as a direct action, the children were not the proper parties. Art. 182 gives standing only to those whose rights are prejudiced, typically the parents' heirs. The children stood to gain, not lose, from legitimation, so they could not claim prejudice.
+- **The right path.** The status can be impugned only by proper parties in a direct action, where the trial court can rule on the validity of the parents' marriage. A judgment there can then be the basis for a Rule 108 petition to record the nullity or the children's illegitimate status.
+- **Dissent (Singh, J.).** Justice Singh dissented, arguing that Rule 108 adversarial proceedings were properly followed and that the children were not attacking anyone's rights. She concurred only in the annotation of the acknowledgment.
+
+## Legitimated children: rationale and requisites
+
+**Rationale (from the decision):**
+- It is to elevate the child to equal footing with children of lawful wedlock.
+- Effects retroact to birth.
+- The presumption of legitimacy extends to the legitimated child.
+
+**Requisites:** conceived and born outside wedlock, no impediment at conception (or impediment of age only), subsequent valid marriage of the parents.
+
+**Who may impugn:** persons prejudiced in their rights, within five years from the accrual of their cause of action, in a direct proceeding. The children themselves cannot.
+
+## Fallo
+
+The petition was **GRANTED**. The CA decision and resolution were **REVERSED and SET ASIDE**, and a new judgment **DISMISSED** the petition for correction of entries. The Local Civil Registry was directed to annotate on the children's birth certificates the PSA certification of Oscar's prior marriage to Gloria, since the OSG did not contest it.
