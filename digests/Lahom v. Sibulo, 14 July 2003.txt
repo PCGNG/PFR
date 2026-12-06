@@ -1,0 +1,68 @@
+# Lahom v. Sibulo, G.R. No. 143989 (14 July 2003), 406 SCRA 135, First Division, Vitug, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/48681) before reciting.
+- **Later law.** The case applied RA 8552 (the Domestic Adoption Act). RA 11642 (2022) later changed adoption procedure and the rules on rescission. Please check it for current rules.
+
+## Facts
+
+Isabelita and her husband, Dr. Lahom, took in her nephew, Jose Melvin Sibulo, and raised him as their own. A court later granted their petition to adopt him, and the civil registrar changed his name to Jose Melvin Lahom. The adoption was granted under the Civil Code regime, long before 1998. Dr. Lahom died.
+
+Isabelita later petitioned the RTC to rescind the adoption. She alleged that Jose Melvin:
+- never changed his surname despite pleas;
+- kept using the name Sibulo in his professional dealings;
+- was indifferent and callous toward her, visiting only once a year, even when she was ill;
+- was jealous of her relatives; and
+- was motivated only by his expectation of her property, as shown by his suit for partition against her.
+
+Before she filed, RA 8552 had taken effect, and it deleted the adopter's right to rescind an adoption. Jose Melvin moved to dismiss for lack of jurisdiction and for lack of cause of action. Isabelita argued that her right to rescind had vested under Art. 348 of the Civil Code and Art. 192 of the Family Code and could not be taken away retroactively. The RTC dismissed the petition, holding that RA 8552 deleted the adopter's right and that, in any case, the grounds had been known to her for more than five years so the action had prescribed.
+
+## Issue
+
+May an adopter still rescind an adoption decreed before RA 8552 when she files the petition after RA 8552 took effect? (The Court noted the related question of prescription only in passing.)
+
+## Ruling (legal basis)
+
+**Sec. 19, Art. VI, RA 8552.** Rescission is only upon petition of the adoptee, with the assistance of the DSWD if a minor or over 18 but incapacitated, as guardian or counsel. The grounds, all committed by the adopter(s), are:
+- repeated physical and verbal maltreatment despite counseling;
+- an attempt on the life of the adoptee;
+- sexual assault or violence; and
+- abandonment and failure to comply with parental obligations.
+
+The statute further declares that adoption, being in the best interest of the child, *"shall not be subject to rescission by the adopter(s)."* Adopters may disinherit the adoptee for causes in **Art. 919, Civil Code**.
+
+**Sec. 26, RA 8552 (repealing clause).** The Court said the new law abrogated and repealed the adopter's right under the Civil Code and the Family Code to rescind a decree of adoption.
+
+**Prior rules (as quoted in the decision's footnotes):**
+- **Art. 348, Civil Code**, and **Art. 192, Family Code**, gave adopters the right to petition for rescission or judicial rescission. Art. 192 lists the grounds as an attempt on the life of the adopter, an adopted minor abandoning the adopter's home for more than three years, and other acts definitely repudiating the adoption.
+- **Rule 100, Sec. 5, Rules of Court:** a minor or incapacitated adoptee must file within five years following majority or recovery from incompetency. The adopter must file within five years from the time the cause or causes took place.
+
+**Doctrines:**
+- **Vested rights.** These are present interests that are absolute, unconditional, and perfect or fixed and irrefutable. The Court cited *Republic v. CA (Bobiles)* and *Republic v. Miller*, where the law at the time the petition was filed governed.
+- A right exercisable only within a prescriptive period cannot qualify as a vested right.
+- A person has no vested right in statutory privileges.
+- Adoption is a privilege created by statute and governed by the State's determination of what is in the child's best interest.
+- A statutory right of action may be taken away at any time before it has been exercised.
+
+## Ratio decidendi
+
+- **RA 8552 governs.** The right to rescind was no longer available to the adopter once RA 8552 took effect. Isabelita filed months after its effectivity, so the new law had already abrogated her right. Following *Bobiles* and *Miller*, the law at the time of filing controls, and she had not yet exercised the right.
+- **No vested right.** Even before the statute, an adopter's right to revoke was subject to the five-year period under Rule 100, and the right was lost after it lapsed. Such a right could not be vested. Adoption is a statutory privilege subject to State regulation.
+- **Policy.** The new law favors the adopted child. It affirms the child's legitimate status and gives the adoptee, and not the adopter, the sole right to sever the legal ties.
+- **Hardship acknowledged, but alternative remains.** The Court admitted that RA 8552 withdrew the right even where an adoption turns out undesirable. It said "dura lex sed lex." But it noted that an adopter can, for valid reasons, cause forfeiture of benefits to an undeserving child, for example by denying his legitime on legal grounds and excluding him from the disposable portion by will.
+
+## Rescission of adoption: grounds and who may file
+
+**Under RA 8552 (applied here):**
+- *Who may file:* the adoptee only, assisted by the DSWD if a minor or an incapacitated adult.
+- *Grounds:* the four grounds against the adopter listed above.
+- *Adopter:* may not rescind. Disinheritance under Art. 919, Civil Code, is the remedy.
+
+**Under the old regime (Civil Code, Family Code):** adopters could seek rescission on grounds like an attempt on their life or repudiation of the adoption. The five-year period under Rule 100 applied.
+
+**Not discussed in this case (general knowledge, so please verify):** the effects of rescission, and the current framework under RA 11642, which may vest rescission in an administrative body.
+
+## Fallo
+
+The RTC's order dismissing the petition for rescission was **AFFIRMED**. No costs.
