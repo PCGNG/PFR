@@ -1,0 +1,75 @@
+# In re: Adoption of Michelle P. Lim and Michael Jude P. Lim, G.R. Nos. 168992-93 (21 May 2009), First Division, Carpio, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the other legal bases are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/49221) before reciting.
+- **Later law.** The case applied RA 8552 and the Family Code. RA 11642 (2022) later changed adoption procedure and moved adoption from judicial to administrative proceedings. Please check it for current rules.
+
+## Facts
+
+Monina and Primo, a childless couple, were entrusted with two infants of unknown parentage, Michelle and Michael, by a woman named Ayuban. To make it appear that the children were their own, they registered them as their children. They raised the children as their own and used the surname Lim in school records.
+
+Primo died. Monina then married Olario, an American citizen. To avail of the amnesty under RA 8552 for persons who simulated births, Monina filed separate petitions to adopt Michelle and Michael, **without Olario joining as petitioner.** At filing, Michelle was 25 and married, and Michael was 18. Both adoptees consented, as did Michelle's husband and Olario, by affidavits. The DSWD certified the children as abandoned. The RTC dismissed the petitions because Monina, who had remarried, had to adopt jointly with her husband. She argued that:
+- Olario's consent sufficed;
+- joint parental authority was unnecessary since the adoptees were already of age and emancipated; and
+- Olario had filed for dissolution of their marriage in the United States.
+
+## Issue
+
+May a married person adopt alone, with only the spouse's affidavit of consent, when the adoptees are of legal age and emancipated? What are the substantive and procedural requirements for a married adopter?
+
+## Ruling (legal basis)
+
+**Sec. 7, Art. III, RA 8552 (who may adopt).** The Court quoted this section. It lists the Filipino adopter qualifications:
+- legal age, full civil capacity, good moral character, no conviction for a crime of moral turpitude, emotionally and psychologically capable of caring for children, in a position to support the child, and at least 16 years older than the adoptee.
+
+For an alien, it requires that:
+- his or her country has diplomatic relations with the Philippines;
+- the alien has lived in the Philippines for at least three continuous years before filing and maintains that residence until the decree;
+- the alien is certified to have legal capacity to adopt in his or her country; and
+- the alien's government allows the adoptee to enter the country as an adopted child.
+
+Residency and certification may be waived only for specified relatives and a Filipino spouse's legitimate child. The same section states that husband and wife shall jointly adopt, except where:
+- one spouse adopts the legitimate child of the other;
+- one spouse adopts his or her own illegitimate child, with the other spouse's consent; or
+- the spouses are legally separated.
+
+**Emphasis on the mandatory character.** The Court said that *"joint adoption by the husband and the wife is mandatory."* It reasoned that the adoptee is elevated to a legitimate child, so spouses should adopt jointly, which is consistent with joint parental authority and harmony between the spouses (citing *Republic v. Toledano*).
+
+**Arts. 209, 210, 212, Family Code, and Art. 236, Family Code as amended by RA 6809.** Parental authority is jointly exercised, and emancipation at 18 terminates it. The Court held that parental authority is only one of the effects of adoption.
+
+**Secs. 16–18, RA 8552, and Sec. 33–34 of the Implementing Rules (effects of adoption).** These cover:
+- severance of ties with biological parents (except where the parent is the spouse of the adopter);
+- legitimacy of the adoptee for all intents and purposes, with the rights of a legitimate child (surname, support, legitime, successional rights); and
+- reciprocal rights of succession between adopter and adoptee. The adopters also enjoy rights such as support under Art. 195, Family Code.
+
+**Sec. 22, RA 8552 (amnesty for simulated births)**, as reproduced in footnote 5. It exempts from penalty a person who simulated a birth, provided the simulation was for the child's best interest and the child was consistently treated as the person's own. The application for correction of the birth registration and the petition for adoption were to be filed within five years from the Act's effectivity.
+
+**Doctrines:**
+- Adoption statutes are humane and are liberally construed for the child's welfare, but the Court cannot legislate (*Republic v. Vergara*). "Dura lex sed lex."
+- A pending case for dissolution of marriage is not a decree of dissolution, so the marriage subsists and joint adoption is required.
+
+## Ratio decidendi
+
+- **Joint adoption is mandatory.** The law uses the word "shall." Monina remarried before filing. Not being joined by Olario, she could not adopt alone, and the trial court was correct to deny the petitions.
+- **No exception applied.** The children were not the legitimate children of Monina or Olario, they were not Monina's illegitimate children, and the spouses were not legally separated.
+- **Consent is not a substitute for joinder.** Olario's affidavit of consent was insufficient. As an American citizen, he had to meet the alien requirements: diplomatic relations, three years' continuous residence, legal capacity to adopt in his country, and the child's ability to enter his country. None of these was shown or proved at trial. The waivers did not apply because the children were not relatives within the fourth degree or the legitimate children of either spouse.
+- **Emancipation does not remove the requirement.** Even if emancipation ends parental authority, the adoptee is still considered a legitimate child of the adopter with all the rights of a legitimate child, and the adopters have rights such as support and succession.
+- **Pending dissolution case is irrelevant.** Until a decree of dissolution, the marriage subsists.
+
+## Substantive and procedural requirements
+
+**Substantive:**
+- The adopter must have the qualifications under Sec. 7(a), RA 8552.
+- An alien adopter must meet the diplomatic, residency, capacity and entry conditions.
+- Spouses must adopt jointly, subject to the three exceptions.
+
+**Procedural:**
+- The spouse must be a co-petitioner and not merely give consent.
+- An alien spouse's qualifications must be shown and proved at the hearing.
+- Consent affidavits from the adoptees and from others are supporting documents but do not cure the lack of joinder.
+- For simulated births, the application for correction and the petition for adoption had to be filed within the Sec. 22 period, which the Court noted in the footnote. It did not decide the case on that ground.
+
+## Fallo
+
+The petition was **DENIED**. The RTC decision of General Santos City, Branch 22, dismissing without prejudice the petitions for adoption of Michelle and Michael, was **AFFIRMED**. Costs were assessed against Monina.
