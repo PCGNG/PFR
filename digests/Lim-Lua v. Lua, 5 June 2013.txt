@@ -1,0 +1,44 @@
+# Lim-Lua v. Lua, G.R. Nos. 175279-80 (5 June 2013), First Division, Villarama, Jr., J.
+
+**Note on quotations:** you asked for verbatim quotes of the Court's language. I can reproduce only one short quote from the decision, and the rest is closely tracked but in my own words. Please verify against the full text in the [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56037) before using this for recitation.
+
+## Facts
+
+Susan sued Danilo in the RTC for declaration of nullity of marriage. She asked for ₱500,000 monthly support pendente lite for herself and their two children, citing Danilo's huge earnings from salaries and dividends in several businesses. Susan was unemployed and a full-time housewife. Danilo was wealthy enough to provide for her and the children alone. He paid the children's schooling in full, gave them cars, and gave them credit cards. His counsel offered only ₱75,000 monthly for the children and Susan together.
+
+The RTC found ₱75,000 insufficient and fixed support at ₱250,000 monthly. The CA reduced it to ₱115,000, because Danilo's income was shown only by Susan's allegations and corporate registration documents, and Danilo claimed the corporations belonged to his parents and siblings. Neither party appealed this. The CA also ordered arrears paid, less the amounts Danilo had supposedly given Susan and the children as monthly support.
+
+Danilo then deducted ₱2,482,348.16 from the arrears. This covered the two cars and their maintenance, credit card statements, and similar items. He later claimed another ₱946,465.64, covering medical and dental expenses, travel, salon, school expenses and cash given to the children. The RTC rejected the deductions, but the CA allowed all ₱3,428,813.80 as advances in equity. Susan went to the SC, arguing the cars and similar items were not indispensable to sustenance. Danilo argued that disallowing them would make him pay twice, and that cars suit children of an upper-class family.
+
+## Issue
+
+Can Danilo credit against Susan's and the children's accrued support pendente lite the expensive items he gave the children directly (cars, maintenance, luxury purchases), considering that support is measured both by the recipient's actual needs and the giver's capacity to pay?
+
+## Ruling (legal basis)
+
+**Provisions and doctrines relied upon:**
+- **Art. 194, Family Code:** support covers what is indispensable for sustenance, dwelling, clothing, medical attendance, education and transportation, in keeping with the family's financial capacity.
+- **Art. 201, Family Code:** support is proportionate to the giver's means and the recipient's needs. In the Court's words, it is *"in proportion to the resources or means of the giver"* and to the recipient's needs.
+- **Art. 202, Family Code:** support may be reduced or increased proportionately as the recipient's necessities or the giver's resources change.
+- **Rule on Provisional Orders (A.M. No. 02-11-12-SC), Secs. 1–3:** the court may grant support pendente lite in nullity, annulment and legal separation cases. It sets spousal support by the standard of living during the marriage and by listed factors, including comparative financial resources, each spouse's needs, and the supporting spouse's ability to give. Child support is likewise in proportion to the giver's means and the child's necessities, considering the parents' and child's resources and the standard of living the child is used to.
+- **Doctrine:** support pendente lite is provisional, so the court need not fully delve into the merits. Affidavits or documentary evidence suffice.
+- **Doctrine:** a judgment for support never becomes final (*Advincula v. Advincula*, cited in *Lam v. Chua*). It may be modified as needs or means change.
+- **Persuasive US authorities:** *Bradford v. Futrell* and *Martin v. Martin*. A paying parent cannot, as a rule, credit voluntary payments made directly to the children against support ordered paid to the custodial parent, unless equity so justifies without injustice to the recipient.
+
+## Ratio decidendi
+
+**Capacity to pay.** The Court held that Danilo's financial capacity was "beyond doubt". He could alone provide for his children and for Susan. The SC also noted that the CA had cut the award because his income was not proven, and that ruling was no longer questioned.
+
+**Actual needs.** The ₱115,000 monthly award was meant mainly for sustenance. This covered food, clothing, salaries of drivers and house helpers, household expenses, and Susan's scoliosis therapy, vitamins and medicines. Susan's own testimony described these needs. The need-based amount was the measure of what could be credited.
+
+**How the two interact.** Danilo's great wealth justified a higher award and his generosity to the children was commendable. But capacity to pay does not turn every luxury into "support" that offsets what he owes. Items such as the two expensive cars, their maintenance, travel expenses and non-grocery credit card purchases bore no relation to the needs on which the award was based. The Court said the CA's ruling ignored the unfair consequences to Susan, whose sustenance had been given due regard by the trial and appellate courts. The CA's ruling was also inconsistent with its own earlier final decision. The "less amounts given" clause in that decision was limited to basic needs and expenses of the kind the courts had considered.
+
+**What could be deducted.** Only items matching those needs were allowed: Susan's medical expenses, Daniel Ryan's dental expenses, and credit card purchases limited to groceries and dry goods.
+
+**Continuing adjustment.** Danilo's claims that Susan could earn her own income and that the children were already employed were for the trial court. The SC is not a trier of facts, and the amount may be adjusted to changes in needs and means.
+
+**Contempt.** Danilo was not in contempt. His non-payment was in good faith, since he kept shouldering the children's education and needs and believed the courts would let him offset his advances.
+
+## Fallo
+
+The petition was **partly granted**, and the CA decision was modified. The contempt petition remained dismissed. Danilo's certiorari petition was granted only in part. The deduction from arrears was cut from ₱3,428,813.80 to **₱648,102.29**. Danilo must resume the ₱115,000 monthly support, subject to that deduction, and the judgment is to be executed immediately. No costs were awarded.
