@@ -1,0 +1,68 @@
+# Abella v. Cabañero, G.R. No. 206647 (9 August 2017), Second Division, Leonen, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on Lawyerly, which reproduces the SC text.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the legal bases below are closely tracked paraphrases. Please check them against the [SC decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/63499) before reciting.
+- **Scope.** The Court cited Art. 176 as amended by RA 9255 only to say that an illegitimate child is entitled to support. The other rights in Art. 176 appear in the decision only in a footnote that reproduces the article. I flag this below.
+
+## Facts
+
+Richelle alleged that while she was still a minor, Cabañero, a relative of her mother whom she treated as an uncle, repeatedly sexually abused her. She gave birth to a daughter, Jhorylle. Her rape complaint and a later child abuse complaint against Cabañero were both dismissed. Jhorylle's birth certificate does not name Cabañero as her father, and he never acknowledged her. He denied any sexual relations with Richelle and denied being the father.
+
+Richelle sued Cabañero for support of Jhorylle at ₱3,000 a month. The RTC dismissed the case for failure to implead Jhorylle as plaintiff. The CA agreed that the case should be dismissed, but for a different reason. It held that Richelle should first have filed a separate filiation action, since paternity had not yet been established.
+
+## Issue
+
+Must an illegitimate child, whose filiation has not been established and whose putative father denies paternity, first win a separate action for compulsory recognition before she may sue for support? Or may filiation be determined within the action for support itself?
+
+## Ruling (legal basis)
+
+**Art. 176, Family Code, as amended by RA 9255:**
+- Illegitimate children use their mother's surname and are under their mother's parental authority.
+- They are entitled to support under the Family Code.
+- They may use the father's surname if their filiation is expressly recognized by him in the record of birth or in a public document or private handwritten instrument.
+- The father may institute an action to prove non-filiation during his lifetime.
+- Their legitime is one-half of that of a legitimate child.
+
+**Arts. 194–195, Family Code:** support covers what is indispensable for sustenance, dwelling, clothing, medical attendance, education and transportation. Under Art. 195(4), parents and their illegitimate children, and the legitimate and illegitimate children of the latter, are obliged to support each other.
+
+**Arts. 201–203, Family Code:**
+- Support is proportionate to the giver's resources and the recipient's needs, and may be adjusted.
+- It is demandable from the time the recipient needs it but payable only from judicial or extrajudicial demand.
+- Support pendente lite may be claimed under the Rules of Court.
+
+**Arts. 172 and 175, Family Code (proof of illegitimate filiation):**
+- It is established in the same way and on the same evidence as legitimate filiation.
+- The first means are the record of birth in the civil register or a final judgment, or an admission in a public document or private handwritten instrument signed by the parent.
+- Absent these, filiation may be proved by open and continuous possession of status or any other means allowed by the Rules of Court and special laws.
+
+**Doctrines:**
+- To claim support, the child must first have been acknowledged or must have otherwise established filiation. The Court quoted *Dolina v. Vallecera*: *"If filiation is beyond question, support follows as matter of obligation."*
+- The judicial remedy is an action for compulsory recognition. Alternatively, the child may directly file an action for support in which compulsory recognition is integrated and resolved (*Dolina*, citing *Agustin v. CA*).
+- *Agustin* integrated the two actions and drew analogy from *Tayag v. CA* and *Briz v. Briz*, which allowed an action to compel recognition to be joined with a claim for inheritance. The rationale is to avoid a multiplicity of suits, since support depends entirely on filiation.
+- **Rule 2, Sec. 5, and Rule 3, Sec. 6, Rules of Court:** proper joinder of causes of action and of parties.
+- **Policy:** the child's welfare is paramount, and the Family Code liberalizes the investigation of paternity, especially for illegitimate children. The burden of proof lies on the person alleging that the putative father is the biological father, and liberal application does not prejudice the putative father's defenses.
+
+## Ratio decidendi
+
+- **Filiation must be established first or concurrently.** An illegitimate child is entitled to support, but to claim it the child must have been acknowledged by the putative parent or otherwise established filiation. Support depends on filiation. Here the birth certificate did not name Cabañero, so the CA was right that filiation had yet to be established.
+- **No separate action is required.** The CA was wrong to insist on a separate action and to dismiss the case. A direct action for support is a valid alternative if it involves the same parties, is filed in a court with proper jurisdiction, prays to compel recognition of paternal relations, and invokes judicial intervention to do so. This avoids multiplicity of suits and serves judicial economy.
+- **Procedural rules are liberally construed.** The Court noted that the rigors of proceedings had already been taxing for a mother and daughter claiming a modest ₱3,000 monthly, and that the child, then a toddler, was by now well into adolescence.
+- **Remand.** The proper course was to remand the case so Richelle and Jhorylle could present evidence of paternity, then support.
+
+## Rights of illegitimate children (Art. 176 / RA 9255)
+
+**Applied by the Court in this case:**
+- **Right to support:** illegitimate children are entitled to support, subject to proof of filiation. Art. 195(4) makes parent and illegitimate child mutually obliged to support each other.
+
+**Found in Art. 176 as amended (reproduced in the decision's footnote but not applied here):**
+- **Surname.** The child uses the mother's surname. Under RA 9255, the child may use the father's surname if the father expressly recognized filiation through the birth record in the civil register, or in a public document or private handwritten instrument.
+- **Parental authority.** The mother holds parental authority.
+- **Father's remedy.** The father may bring an action to prove non-filiation during his lifetime.
+- **Legitime.** One-half of that of a legitimate child.
+
+Other rulings (for example, on whether the father's signature is required on the instrument) fall outside this case.
+
+## Fallo
+
+The petition was **GRANTED**. The CA's decision and resolution were **REVERSED and SET ASIDE**. The case was **REMANDED** to the RTC of San Jose, Antique, to settle Jhorylle's purported paternal relation with Cabañero and, if the finding is favorable, to rule on support.
