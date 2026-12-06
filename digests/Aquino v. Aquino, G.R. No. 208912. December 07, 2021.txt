@@ -1,0 +1,76 @@
+# Aquino v. Aquino, G.R. Nos. 208912 & 209018 (7 December 2021), En Banc, Leonen, J.
+
+**Three cautions:**
+- **No attachment.** No file came through in our chat, so I worked from the full decision on the SC E-Library.
+- **Quotes.** I can reproduce only one short verbatim quote from the decision, so the legal bases below are closely tracked paraphrases. Please check them against the [decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/12/68154) before reciting.
+- **Scope.** The main holding concerns succession (the reinterpretation of Art. 992 of the Civil Code). I limited this brief to the filiation issue you asked for and mention succession only where needed for the fallo.
+
+## Facts
+
+Angela claims to be the child of Arturo and Susan, who were unmarried but had no impediment to marry and were planning to wed. Arturo died before Angela was born. She was born 272 days after his death. Her birth record names a different man, Enrique Ho, as her father.
+
+Angela was born before the Family Code took effect. Arturo's family treated her as his child:
+- she lived with her mother in the Aquino ancestral home;
+- Arturo's brother, Abdulah, was her godfather;
+- the family's doctor attended her mother, and her grandfather, Miguel, paid her mother's expenses and supported her schooling; and
+- she was named in her baptismal certificate as Arturo's daughter.
+
+Miguel died intestate in 1999. In 2003, Angela asked to be included in the distribution of his estate as Arturo's representative. Miguel's other sons, Rodolfo and Abdulah, opposed. They argued that:
+- Arturo never recognized her;
+- she could not prove her filiation, because he died before she was born; and
+- she never filed an action for recognition within the period allowed by law.
+
+The RTC held the Aquino family estopped from denying her filiation, but the CA ruled she failed to prove it.
+
+## Issue
+
+May a child who was born after her putative father's death, and whose parents were unmarried with no impediment to marry, still establish filiation through an action for compulsory recognition? If so, under which law and within what period must the action be brought, and how may filiation be proved?
+
+## Ruling (legal basis)
+
+The Court found the respondents mistaken on the period for filing the action.
+
+**Which law governs.** Angela was born when the Civil Code rules on proving filiation applied. She filed her claim in 2003, when the Family Code was already in effect. The Court held that this question was already settled in ***Bernabe v. Alejo***.
+
+**Under the Family Code.** *Bernabe* explains that the action *"must be brought within the lifetime of the alleged parent."* The Family Code makes no distinction on whether the child was still a minor when the putative parent died. The rationale is that the putative parent should have the chance to affirm or deny filiation, which a dead parent cannot do.
+
+**Art. 285, Civil Code.** The right to file an action for recognition within four years from attaining majority is substantive and had already vested before the Family Code. **Art. 255, Family Code** states that the Code has retroactive effect only insofar as it does not prejudice or impair vested or acquired rights.
+
+**Vested rights doctrine.** A vested right is one which is absolute, complete and unconditional, with no obstacle to its exercise. Illegitimate children who were still minors when the Family Code took effect, and whose putative parent died during their minority, keep the right to seek recognition under Art. 285 for up to four years from attaining majority. The Court added that the overriding consideration is to protect the vested rights of minors who could not have filed suit on their own during the putative parent's lifetime.
+
+**Majority age.** Under **Art. 402, Civil Code**, the age of majority was 21 years old.
+
+**Art. 283, Civil Code (compulsory recognition).** One ground is the continuous possession of the status of a child of the alleged father by direct acts of the father or his family. The Court held that this possession is only a ground for obligatory recognition and is not by itself a sufficient acknowledgment.
+
+**Gap for a child born after the father's death.** The Court noted that no Civil Code provision guides a child born after the father's death in proving filiation. Compulsory recognition involves the father's express recognition, which is impossible here. The Court cited its earlier rulings that only natural children legally acknowledged according to the Civil Code's requirements may inherit.
+
+**Estoppel doctrine (*Tongoy v. CA*, *Ramos v. Ramos*).** Where the child has long enjoyed the status of an acknowledged child, treated as such by the father and also the extended family, requiring formal compulsory recognition may be "awkward, if not unnecessary." The Court extended this to *Pactor v. Pestaño*.
+
+**DNA evidence.** DNA testing is a valid means of determining paternity and filiation under the **Rule on DNA Evidence**. Any biological sample may be used, and the Court sanctioned exhumation for testing, including where the putative father is dead (*Estate of Ong v. Diaz*).
+
+## Ratio decidendi
+
+- **Who files.** The action for recognition is brought by the child. Under the Civil Code rule applied here, the child had four years from reaching majority to file.
+- **When.**
+  - *Under the Civil Code:* the action may be filed only during the lifetime of the presumed parent. Where the parent dies during the child's minority, the child may file within four years from attaining majority.
+  - *Under the Family Code:* the action must be brought within the alleged parent's lifetime, with no exception for minority. This limitation did not apply to Angela, because her Civil Code right had already vested.
+- **Application.** Angela turned 21 on 9 October 1999. She had until 9 October 2003 to assert her right to prove filiation. Her motion in July 2003 was timely.
+- **Proof of filiation.** Possession of status alone does not make a child legally acknowledged. Because her father was dead, the courts could look at estoppel (the family's long recognition of her) and DNA evidence. The estoppel doctrine from *Tongoy* was extended by analogy.
+- **Remand for evidence.** Resolving the facts needs documents authenticated, witnesses examined, and DNA testing. The conflicting findings of the RTC and CA could not be settled by the SC, which is not a trier of facts. It therefore remanded the case.
+
+## Who and when: summary
+
+- **Who:** the child (Angela), as the person seeking recognition.
+- **When (Civil Code):**
+  - during the lifetime of the presumed parent; or
+  - if the parent died during the child's minority, within four years from reaching majority.
+- **When (Family Code):** during the putative parent's lifetime. The Court held this cannot impair a vested Civil Code right.
+
+**Not discussed in detail in the decision (general knowledge, so please verify):**
+- **Art. 285, Civil Code, second exception:** where a document recognizing the child later appears, the action may be brought within four years from finding the document.
+- **Art. 173, Family Code:** the child's action is transmitted to the heirs if the child dies during minority or in a state of insanity.
+- **Art. 175, Family Code:** illegitimate children may establish filiation in the same way as legitimate children, but the action based on open and continuous possession of status may be brought only during the putative parent's lifetime.
+
+## Fallo
+
+Angela's Motion for Reconsideration in G.R. No. 208912 was **PARTIALLY GRANTED**. The CA decision of 21 January 2013 was **REVERSED and SET ASIDE**. The cases were **REMANDED** to the RTC of origin for resolution within 90 days of receipt of the decision. The RTC must resolve Angela's filiation, including the reception of DNA evidence in coordination with DNA experts, and her entitlement to a share in Miguel's estate, in light of the Court's reinterpretation of Art. 992 of the Civil Code.
