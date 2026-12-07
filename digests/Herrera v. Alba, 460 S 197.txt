@@ -1,0 +1,126 @@
+**Herrera v. Alba**
+G.R. No. 148220, June 15, 2005, 499 Phil. 185; 460 SCRA 197 (First Division, Carpio, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. This is the leading decision on the probative value of DNA analysis in paternity cases. It was promulgated on the same day as* Agustin v. CA*, which you briefed earlier.*
+
+---
+
+## FACTS
+
+Alba, a 13-year-old minor, represented by his mother Armi, filed a petition for compulsory recognition, support and damages against Herrera. Armi claimed that Herrera was Alba's biological father. She offered letters and pictures as corroborative proof, including pictures of the two side by side to show their resemblance.
+
+Herrera denied paternity. He denied ever having sexual relations with Armi and said Alba was Armi's child with another man.
+
+Alba moved for DNA paternity testing to abbreviate the proceedings. To support the motion, he presented Dr. Halos, a molecular biologist and head of the UP Natural Sciences Research Institute DNA laboratory. She described the testing process and testified that it had an accuracy rate of 99.9999% in establishing paternity.
+
+Herrera opposed, arguing that DNA paternity testing had not gained acceptability and that it violated his right against self-incrimination. The RTC ordered Herrera, Alba and Armi to undergo DNA testing. The CA affirmed, and Herrera appealed to the SC.
+
+---
+
+## ISSUE
+
+Is DNA analysis a valid probative tool to determine paternity and filiation, what is its probative value, and does ordering the putative father to submit to DNA testing violate his right against self-incrimination?
+
+---
+
+## RULING
+
+**On the burden of proof and the procedural aspects of a paternity action**
+
+> "Filiation proceedings are usually filed not just to adjudicate paternity but also to secure a legal right associated with paternity, such as citizenship, support (as in the present case), or inheritance. The burden of proving paternity is on the person who alleges that the putative father is the biological father of the child. There are four significant procedural aspects of a traditional paternity action which parties have to face: a prima facie case, affirmative defenses, presumption of legitimacy, and physical resemblance between the putative father and child."
+
+> "A prima facie case exists if a woman declares that she had sexual relations with the putative father. In our jurisdiction, corroborative proof is required to carry the burden forward and shift it to the putative father."
+
+> "There are two affirmative defenses available to the putative father. The putative father may show incapability of sexual relations with the mother, because of either physical absence or impotency. The putative father may also show that the mother had sexual relations with other men at the time of conception."
+
+> "Finally, physical resemblance between the putative father and child may be offered as part of evidence of paternity. Resemblance is a trial technique unique to a paternity proceeding. However, although likeness is a function of heredity, there is no mathematical formula that could quantify how much a child must or must not look like his biological father. This kind of evidence appeals to the emotions of the trier of fact."
+
+**On the limits of conventional proof and the move to science**
+
+> "So far, the laws, rules, and jurisprudence seemingly limit evidence of paternity and filiation to incriminating acts alone. However, advances in science show that sources of evidence of paternity and filiation need not be limited to incriminating acts. There is now almost universal scientific agreement that blood grouping tests are conclusive on non-paternity, although inconclusive on paternity."
+
+**On the admissibility of DNA analysis**
+
+> "By 2002, there was no longer any question on the validity of the use of DNA analysis as evidence. The Court moved from the issue of according 'official recognition' to DNA analysis as evidence to the issue of observance of procedures in conducting DNA analysis."
+
+> "Obviously, neither the Frye-Schwartz standard nor the Daubert-Kumho standard is controlling in the Philippines. At best, American jurisprudence merely has a persuasive effect on our decisions. Here, evidence is admissible when it is relevant to the fact in issue and is not otherwise excluded by statute or the Rules of Court. Evidence is relevant when it has such a relation to the fact in issue as to induce belief in its existence or non-existence."
+
+> "This Rule does not pose any legal obstacle to the admissibility of DNA analysis as evidence. Indeed, even evidence on collateral matters is allowed 'when it tends in any reasonable degree to establish the probability or improbability of the fact in issue.'" (The Rule referred to is Sec. 49, Rule 130, Rules of Court, on expert testimony.)
+
+> "In our jurisdiction, the restrictive tests for admissibility established by Frye-Schwartz and Daubert-Kumho go into the weight of the evidence."
+
+**On the probative value of DNA analysis**
+
+> "Despite our relatively liberal rules on admissibility, trial courts should be cautious in giving credence to DNA analysis as evidence. We reiterate our statement in Vallejo:
+>
+> In assessing the probative value of DNA evidence, therefore, courts should consider, among other things, the following data: how the samples were collected, how they were handled, the possibility of contamination of the samples, the procedure followed in analyzing the samples, whether the proper standards and procedures were followed in conducting the tests, and the qualification of the analyst who conducted the tests."
+
+> "It is not enough to state that the child's DNA profile matches that of the putative father. A complete match between the DNA profile of the child and the DNA profile of the putative father does not necessarily establish paternity. For this reason, following the highest standard adopted in an American jurisdiction, trial courts should require at least 99.9% as a minimum value of the Probability of Paternity ('W') prior to a paternity inclusion. W is a numerical estimate for the likelihood of paternity of a putative father compared to the probability of a random match of two unrelated individuals. An appropriate reference population database, such as the Philippine population database, is required to compute for W. Due to the probabilistic nature of paternity inclusions, W will never equal to 100%. However, the accuracy of W estimates is higher when the putative father, mother and child are subjected to DNA analysis compared to those conducted between the putative father and child alone."
+
+> "DNA analysis that excludes the putative father from paternity should be conclusive proof of non-paternity. If the value of W is less than 99.9%, the results of the DNA analysis should be considered as corroborative evidence. If the value of W is 99.9% or higher, then there is refutable presumption of paternity. This refutable presumption of paternity should be subjected to the Vallejo standards."
+
+**On the right against self-incrimination**
+
+> "Petitioner ignores our earlier pronouncements that the privilege is applicable only to testimonial evidence."
+
+> "Obtaining DNA samples from an accused in a criminal case or from the respondent in a paternity case, contrary to the belief of respondent in this action, will not violate the right against self-incrimination. This privilege applies only to evidence that is 'communicative' in essence taken under duress." (The Court approved this passage from the trial court's Order.)
+
+**On the policy of the Family Code**
+
+> "The policy of the Family Code to liberalize the rule on the investigation of the paternity and filiation of children, especially of illegitimate children, is without prejudice to the right of the putative parent to claim his or her own defenses. Where the evidence to aid this investigation is obtainable through the facilities of modern science and technology, such evidence should be considered subject to the limits established by the law, rules, and jurisprudence."
+
+**Authority relied upon**
+
+- Arts. 172 and 175, Family Code (proof of filiation); Art. 166, Family Code (grounds for impugning legitimacy)
+- Secs. 39 and 40, Rule 130, Rules of Court (pedigree evidence); Sec. 49, Rule 130 (expert testimony); Rule 128, Secs. 3 and 4 (admissibility and relevance)
+- Sec. 17, Art. III, 1987 Constitution (right against self-incrimination)
+- *People v. Vallejo*, 431 Phil. 798 (2002) (factors for weighing DNA evidence)
+- *People v. Yatar*, 428 SCRA 504 (2004); *Tijing v. CA*, 354 SCRA 17 (2001); *In re Habeas Corpus for Reynaldo de Villa*, G.R. No. 158802 (2004)
+- *Jao v. CA*, 152 SCRA 359, and *Co Tao v. CA*, 101 Phil. 188 (blood grouping tests are conclusive on non-paternity, inconclusive on paternity)
+- *Mendoza v. CA*, 201 SCRA 675 (Family Code policy of liberal investigation of paternity)
+
+---
+
+## RATIO DECIDENDI
+
+1. **DNA analysis is valid and admissible.** It is relevant to the fact in issue and not excluded by statute or the Rules of Court. Sec. 49, Rule 130, on expert opinion, poses no obstacle. The strict US standards (*Frye-Schwartz* and *Daubert-Kumho*) are not controlling here, and they go to the **weight** of the evidence, not its admissibility.
+2. **The weight of DNA evidence depends on how it was obtained.** Courts should consider how the samples were collected and handled, the possibility of contamination, the procedure followed in analysis, whether proper standards and procedures were observed, and the analyst's qualifications.
+3. **A DNA match alone does not prove paternity.** The Court set a minimum value of **99.9%** for the Probability of Paternity (W) before paternity may be found. W is computed against an appropriate reference population database, and it is more accurate when the mother, child, and putative father are all tested.
+4. **The result is read in three ways.**
+   - **Exclusion:** conclusive proof of non-paternity.
+   - **W below 99.9%:** corroborative evidence only.
+   - **W at 99.9% or higher:** a refutable presumption of paternity, still subject to the *Vallejo* standards.
+5. **Compulsory testing does not violate the right against self-incrimination.** The privilege covers only testimonial or communicative evidence, not physical samples from the body.
+6. **The Family Code's policy favors this evidence.** The policy of liberal investigation of paternity, especially of illegitimate children, welcomes evidence that science can supply. The putative father keeps his right to raise his own defenses.
+
+---
+
+## FALLO
+
+> "WHEREFORE, we DISMISS the petition. We AFFIRM the Decision of the Court of Appeals dated 29 November 2000 in CA-G.R. SP No. 59766. We also AFFIRM the Orders dated 3 February 2000 and 8 June 2000 issued by Branch 48 of the Regional Trial Court of Manila in Civil Case No. SP-98-88759. SO ORDERED."
+
+---
+
+## REVIEW NOTES: DNA Tests and Their Probative Value in Paternity Cases
+
+**Summary of the rules in the case.**
+
+| Question | Answer |
+|---|---|
+| Is DNA analysis admissible to prove paternity? | Yes, if relevant and not excluded by law or the Rules of Court |
+| Do the *Frye* or *Daubert* tests control? | No, they affect only the weight of the evidence |
+| How does a court weigh the result? | By the *Vallejo* factors: sample collection and handling, contamination risk, procedure, standards followed, and analyst qualifications |
+| When does a DNA result show paternity? | At W of 99.9% or higher, there is a refutable presumption of paternity |
+| What if W is below 99.9%? | The result is only corroborative evidence |
+| What if the DNA excludes the putative father? | Conclusive proof of non-paternity |
+| May the putative father be compelled to give a sample? | Yes, because the privilege against self-incrimination covers only testimonial evidence |
+
+**Four procedural aspects of a paternity action.** The Court named the prima facie case, the affirmative defenses, the presumption of legitimacy, and physical resemblance. These are the same points the Court applied later in *Gotardo*.
+
+**Related decision, same day.** *Agustin v. CA* (briefed earlier) held that a court may order DNA testing even in a support case, and it rejected the privacy and self-incrimination objections. *Herrera* supplies the rules on weight and probability.
+
+The following are my own reviewer's notes, not part of the Court's ruling.
+
+- **Later clarification.** In *Lucas v. Lucas* (G.R. No. 190710, June 6, 2011), the Court clarified that *Herrera's* four aspects do not require a prima facie case merely from the allegations. A prima facie case is built by a party's evidence. A court may order DNA testing only after the applicant presents prima facie evidence or shows a reasonable possibility of paternity, which protects the putative father from harassment suits.
+- **Rule on DNA Evidence.** The Court later promulgated the Rule on DNA Evidence (A.M. No. 06-11-5-SC, October 15, 2007), which the Court itself cites in a later decision. Please check its text before relying on it.
+- **Cabatania contrast.** *Cabatania* (briefed earlier) rejected physical resemblance as unreliable. *Herrera* shows why: resemblance has no mathematical measure, while DNA analysis does.
