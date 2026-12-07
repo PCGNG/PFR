@@ -1,0 +1,112 @@
+**Nepomuceno v. Lopez**
+G.R. No. 181258, March 18, 2010, 630 Phil. 135; 616 SCRA 145 (First Division, Carpio Morales, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. The **Family Code** applies. The case is about proof of illegitimate filiation, and the claim for support depended on it.*
+
+---
+
+## FACTS
+
+Araceli, for her daughter Arhbencel, sued Ben-Hur for recognition and support. She claimed that Arhbencel was born of an extramarital affair between her and Ben-Hur. Ben-Hur refused to sign Arhbencel's birth certificate.
+
+He did, however, execute a handwritten note. In it, he undertook to give ₱1,500 on the 15th and 30th of each month, a total of ₱3,000 monthly, "to Arhbencel Ann Lopez, presently in the custody of her mother Araceli Lopez," subject to later adjustment based on the child's needs and his income. The note made no statement about the child being his own.
+
+Ben-Hur denied paternity. He said he signed the note only because of threats from the New People's Army. The RTC granted support pendente lite, treating the note as "contractual support." After Arhbencel rested her case, the RTC granted Ben-Hur's demurrer to evidence and dismissed the case for insufficiency of evidence.
+
+The CA reversed and declared Arhbencel his illegitimate daughter. It reasoned that Ben-Hur's payment of Araceli's hospital bills and his commitment to give monthly support could only mean that he was the father. He had omitted a statement of paternity in bad faith. Ben-Hur appealed to the SC and argued that the hospital bills were neither alleged nor proven.
+
+---
+
+## ISSUE
+
+Does a handwritten undertaking to give financial support to a child, which says nothing about her being his child, establish illegitimate filiation under Arts. 172(2) and 175 of the Family Code, so as to entitle her to support from the putative father?
+
+---
+
+## RULING
+
+**On the link between filiation and support**
+
+> "Arhbencel's demand for support, being based on her claim of filiation to petitioner as his illegitimate daughter, falls under Article 195(4). As such, her entitlement to support from petitioner is dependent on the determination of her filiation."
+
+**On the governing provisions (quoting *Herrera v. Alba*)**
+
+> "ART. 175. Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children."
+>
+> "ART. 172. The filiation of legitimate children is established by any of the following:
+>
+> (1) The record of birth appearing in the civil register or a final judgment; or
+>
+> (2) An admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned.
+>
+> In the absence of the foregoing evidence, the legitimate filiation shall be proved by:
+>
+> (1) The open and continuous possession of the status of a legitimate child; or
+>
+> (2) Any other means allowed by the Rules of Court and special laws."
+
+**On the acts that prove filiation (quoting *Herrera v. Alba*)**
+
+> "Under Article 278 of the New Civil Code, voluntary recognition by a parent shall be made in the record of birth, a will, a statement before a court of record, or in any authentic writing. To be effective, the claim of filiation must be made by the putative father himself and the writing must be the writing of the putative father. A notarial agreement to support a child whose filiation is admitted by the putative father was considered acceptable evidence. Letters to the mother vowing to be a good father to the child and pictures of the putative father cuddling the child on various occasions, together with the certificate of live birth, proved filiation. However, a student permanent record, a written consent to a father's operation, or a marriage contract where the putative father gave consent, cannot be taken as authentic writing. Standing alone, neither a certificate of baptism nor family pictures are sufficient to establish filiation."
+
+**On the handwritten note**
+
+> "The abovequoted note does not contain any statement whatsoever about Arhbencel's filiation to petitioner. It is, therefore, not within the ambit of Article 172(2) vis-à-vis Article 175 of the Family Code which admits as competent evidence of illegitimate filiation an admission of filiation in a private handwritten instrument signed by the parent concerned."
+
+> "The note cannot also be accorded the same weight as the notarial agreement to support the child referred to in Herrera. For it is not even notarized. And Herrera instructs that the notarial agreement must be accompanied by the putative father's admission of filiation to be an acceptable evidence of filiation. Here, however, not only has petitioner not admitted filiation through contemporaneous actions. He has consistently denied it."
+
+**On the birth certificate**
+
+> "The only other documentary evidence submitted by Arhbencel, a copy of her Certificate of Birth, has no probative value to establish filiation to petitioner, the latter not having signed the same."
+
+**On the conclusion**
+
+> "At bottom, all that Arhbencel really has is petitioner's handwritten undertaking to provide financial support to her which, without more, fails to establish her claim of filiation. The Court is mindful that the best interests of the child in cases involving paternity and filiation should be advanced. It is, however, just as mindful of the disturbance that unfounded paternity suits cause to the privacy and peace of the putative father's legitimate family."
+
+**Authority relied upon**
+
+- Arts. 172(2) and 175, Family Code
+- Arts. 194, 195(4) and 196, Family Code (support)
+- Art. 278, Civil Code (voluntary recognition)
+- Secs. 39 and 40, Rule 130, Rules of Court (pedigree evidence)
+- *Herrera v. Alba*, G.R. No. 148220, June 15, 2005, 460 SCRA 197 (laws, rules, and jurisprudence on establishing filiation)
+- *Pe Lim v. CA* (the writing must be the putative father's own, and the claim of filiation must come from him)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Support depends on filiation.** A claim for support by an illegitimate child falls under Art. 195(4), so the child must first prove filiation.
+2. **Filiation must be proved by Art. 172 and Art. 175 evidence.** The admission must come from the putative father himself, through the record of birth, a public document, or a private handwritten instrument he signed. Without those, the child may use open and continuous possession of status, or other means allowed by the Rules of Court.
+3. **The note did not admit filiation.** It was a promise to give financial support and said nothing about Arhbencel being his child. A promise to support is not an admission of paternity.
+4. **The note could not be treated like a notarial agreement.** The *Herrera* agreement admitted filiation, and the note here was not notarized. Ben-Hur also had not admitted filiation by any contemporaneous act and had denied it consistently.
+5. **The birth certificate was useless.** Ben-Hur did not sign it.
+6. **The CA's inference was unsupported.** The CA relied on the hospital bills, which the complaint did not allege and the trial did not prove. A promise of support cannot turn into proof of paternity by inference.
+7. **The Court balanced the two interests.** The best interests of the child should be advanced, but so should the protection of the putative father's family from unfounded suits.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED. The Court of Appeals Decision of July 20, 2007 is SET ASIDE. The Order dated June 7, 2006 of Branch 130 of the Caloocan City RTC dismissing the complaint for insufficiency of evidence is REINSTATED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Proof of Illegitimacy
+
+**The rule.** Illegitimate filiation is proved the same way as legitimate filiation (Art. 175, FC), by the two tiers in Art. 172:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws |
+
+**What the case adds.** The admission must be of **filiation**, not just of an obligation to give support. A promise to support is not an admission that the child is his. Doubts about the document are resolved against the child when the putative father consistently denies paternity.
+
+**Contrast with earlier cases.**
+
+- *Verceles*: handwritten letters in which the father expressed responsibility for the pregnancy and the child admitted filiation, and the Court ordered support.
+- *Montefalcon*: the father signed the birth certificate and supplied its data, so filiation was established and support followed.
+- *Nepomuceno*: a handwritten note promised only financial support, with no statement of paternity, so filiation failed and the support claim failed with it.
+
+**Reviewer's note.** The following is my own note, not part of the Court's ruling. In *Nepomuceno*, the Court relied on the evidence and did not discuss other means of proof, such as DNA testing. The note's financial undertaking was a separate matter, which the RTC had treated as contractual support pendente lite before the demurrer was granted.
