@@ -1,0 +1,113 @@
+**Agustin v. Court of Appeals**
+G.R. No. 162571, June 15, 2005, 499 Phil. 307; 460 SCRA 315 (Third Division, Corona, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. Some passages are the Court's quotations of earlier decisions (*Tijing*,* Tecson*,* Yatar*), and I label them. This was the first case in which the admissibility of DNA testing to determine paternity was the main issue. The **Family Code and the Civil Code** provisions on filiation are cited only in the petitioner's arguments, and the Court decided the case mainly on evidence and procedure.*
+
+---
+
+## FACTS
+
+Fe and Arnel had an intimate relationship. Fe gave birth to Martin, and she alleged that Arnel was the father. Martin's birth certificate was purportedly signed by Arnel as father. Arnel paid the prenatal and hospital expenses but later refused to support Martin and suggested that the child be put up for adoption.
+
+Fe, for herself and Martin, sued Arnel for support and support pendente lite. Arnel admitted the sexual relationship but denied that he fathered Martin. He said the affair ended long before Martin was conceived and that Fe had another lover. He claimed the signature and community tax certificate attributed to him on the birth certificate were falsified, and he presented a PNP Crime Laboratory certification that his signature was forged.
+
+Fe and Martin moved for an order directing all parties to submit to DNA paternity testing under Rule 28 of the Rules of Court. Arnel opposed on the ground of his right against self-incrimination and moved to dismiss for lack of cause of action. He argued that an illegitimate child not recognized by the putative father cannot demand support and must first establish filiation in a separate suit.
+
+The RTC denied the motion to dismiss and ordered the parties to undergo DNA testing at the applicants' expense. The CA affirmed, and Arnel went to the SC.
+
+---
+
+## ISSUE
+
+Can DNA paternity testing be ordered in an action for support, without violating the putative father's right to privacy and right against self-incrimination, so that filiation may be determined in the same case?
+
+---
+
+## RULING
+
+**On the cause of action and the determination of filiation**
+
+> "It is undisputed and even admitted by the parties that there existed a sexual relationship between Arnel and Fe. The only remaining question is whether such sexual relationship produced the child, Martin. If it did, as respondents have alleged, then Martin should be supported by his father Arnel. If not, petitioner and Martin are strangers to each other and Martin has no right to demand and petitioner has no obligation to give support."
+
+> "The assailed resolution and order did not convert the action for support into one for recognition but merely allowed the respondents to prove their cause of action against petitioner who had been denying the authenticity of the documentary evidence of acknowledgement. But even if the assailed resolution and order effectively integrated an action to compel recognition with an action for support, such was valid and in accordance with jurisprudence."
+
+> "Whether or not respondent Martin is entitled to support depends completely on the determination of filiation. A separate action will only result in a multiplicity of suits, given how intimately related the main issues in both cases are. To paraphrase Tayag, the declaration of filiation is entirely appropriate to these proceedings."
+
+**On the evolution of the Court's view of DNA evidence**
+
+> "In 1997, we cautioned against the use of DNA because 'DNA, being a relatively new science, (had) not as yet been accorded official recognition by our courts. Paternity (would) still have to be resolved by such conventional evidence as the relevant incriminating acts, verbal and written, by the putative father.'" (*Pe Lim v. CA*)
+
+> "A final note. Parentage will still be resolved using conventional methods unless we adopt the modern and scientific ways available. Fortunately, we have now the facility and expertise in using DNA test for identification and parentage testing. . . . Of course, being a novel scientific technique, the use of DNA test as evidence is still open to challenge. Eventually, as the appropriate case comes, courts should not hesitate to rule on the admissibility of DNA evidence. For it was said, that courts should apply the results of science when competently obtained in aid of situations presented, since to reject said result is to deny progress." (*Tijing v. CA*, quoted by the Court)
+
+> "In case proof of filiation or paternity would be unlikely to satisfactorily establish or would be difficult to obtain, DNA testing, which examines genetic codes obtained from body cells of the illegitimate child and any physical residue of the long dead parent could be resorted to. A positive match would clear up filiation or paternity." (*Tecson v. COMELEC*, quoted by the Court)
+
+**On the factors for assessing the probative value of DNA evidence (quoting *People v. Yatar*)**
+
+> "In assessing the probative value of DNA evidence, courts should consider, inter alia, the following factors: how the samples were collected, how they were handled, the possibility of contamination of the samples, the procedure followed in analyzing the samples, whether proper standards and procedures were followed in conducting the tests, and the qualification of the analyst who conducted the tests."
+
+> "Under Philippine law, evidence is relevant when it relates directly to a fact in issue as to induce belief in its existence or non-existence. Applying the Daubert test to the case at bar, the DNA evidence obtained through PCR testing and utilizing STR analysis, and which was appreciated by the court a quo is relevant and reliable since it is reasonably based on scientifically valid principles of human genetics and molecular biology."
+
+**On the right against self-incrimination (quoting *People v. Yatar*)**
+
+> "The kernel of the right is not against all compulsion, but against testimonial compulsion. The right against self-incrimination is simply against the legal process of extracting from the lips of the accused an admission of guilt. It does not apply where the evidence sought to be excluded is not an incrimination but as part of object evidence."
+
+> "DNA testing and its results, per our ruling in Yatar, are now similarly acceptable."
+
+**On the right to privacy**
+
+> "His hollow invocation of his constitutional rights elicits no sympathy here for the simple reason that they are not in any way being violated. If, in a criminal case, an accused whose very life is at stake can be compelled to submit to DNA testing, we see no reason why, in this civil case, petitioner herein who does not face such dire consequences cannot be ordered to do the same."
+
+**On the conclusion**
+
+> "For too long, illegitimate children have been marginalized by fathers who choose to deny their existence. The growing sophistication of DNA testing technology finally provides a much needed equalizer for such ostracized and abandoned progeny. We have long believed in the merits of DNA testing and have repeatedly expressed as much in the past. This case comes at a perfect time when DNA testing has finally evolved into a dependable and authoritative form of evidence gathering. We therefore take this opportunity to forcefully reiterate our stand that DNA testing is a valid means of determining paternity."
+
+**Authority relied upon**
+
+- Rule 28, Rules of Court (physical and mental examination of persons)
+- Rule 65, Rules of Court (grounds for certiorari)
+- Arts. 283 and 265, Civil Code, and Sec. 1, Rule 105, Rules of Court (cited by Arnel in his argument; the Court did not apply them)
+- Art. III, Secs. 12 and 17, 1987 Constitution (right against self-incrimination), and the right to privacy
+- *Tayag v. CA*, 209 SCRA 665, and *Briz v. Briz*, 43 Phil. 763 (a complaint to compel recognition may be joined with a claim for ulterior relief)
+- *People v. Yatar*, G.R. No. 150224, May 19, 2004 (admissibility of DNA evidence and the constitutionality of compulsory DNA testing)
+- *Tijing v. CA*, 354 SCRA 17 (2001); *Tecson v. COMELEC*, G.R. Nos. 161434, 161634 and 161824, March 3, 2004
+- *Ople v. Torres*, 354 Phil. 948 (the right to privacy does not bar all incursions)
+- *Pe Lim v. CA*, 336 Phil. 741 (1997) (the earlier, more cautious view)
+
+---
+
+## RATIO DECIDENDI
+
+1. **The complaint stated a cause of action.** The parties agreed on the sexual relationship. The only question was whether it produced Martin, and Martin's right to support depended entirely on the answer.
+2. **Filiation may be decided in the support case.** The order allowed Fe and Martin to prove their cause of action against a father who denied the authenticity of the acknowledgment. A separate action would only multiply suits, so the Court allowed the issues to be tried together, as in *Tayag*.
+3. **DNA testing is a valid means of determining paternity.** The Court traced its earlier caution (*Pe Lim*), the opening in *Tijing*, the endorsement in *Tecson*, and the full acceptance in *Vallejo* and *Yatar*. It held that DNA evidence is relevant and reliable when based on scientifically valid principles.
+4. **The probative value of DNA evidence depends on how it was obtained.** Courts consider how the samples were collected and handled, the chance of contamination, the procedure used in analysis, whether proper standards were followed, and the analyst's qualifications.
+5. **Compulsory DNA testing does not violate the right against self-incrimination.** The right protects against testimonial compulsion, not against being made to provide object evidence such as bodily samples.
+6. **It does not violate the right to privacy.** If an accused person facing grave consequences can be compelled to undergo DNA testing, a defendant in a civil case can be too. The right to privacy does not bar all intrusions.
+7. **The CA committed no grave abuse of discretion.** Certiorari lies only for errors of jurisdiction or grave abuse of discretion, and none was shown.
+
+---
+
+## FALLO
+
+> "WHEREFORE, in view of the foregoing, the petition is hereby DENIED. The Court of Appeals' decision dated January 28, 2004 in CA-G.R. SP No. 80961 is hereby AFFIRMED in toto. Costs against petitioner. SO ORDERED."
+
+---
+
+## REVIEW NOTES: DNA Tests and Their Probative Value in Paternity Cases
+
+**What the case establishes.**
+
+| Point | Holding |
+|---|---|
+| Validity | DNA testing is a valid means of determining paternity |
+| Compulsion | A party may be ordered to submit to DNA testing, even in a civil support case |
+| Self-incrimination | Not violated, because the right covers testimonial compulsion only |
+| Privacy | Not violated, because the right does not bar all intrusions |
+| Reliability | Courts weigh the sample collection, handling, contamination risk, procedure, standards followed, and analyst's qualifications (*Yatar*) |
+| Procedure | Filiation may be resolved in the support case itself |
+
+**DNA and the Family Code (my own reviewer's note).** The Court did not say where DNA evidence fits in the scheme of Arts. 172 and 175. It is not the primary proof (a birth record, a final judgment, or an admission signed by the parent). It is best understood as "any other means allowed by the Rules of Court and special laws" under the second paragraph of Art. 172. That would mean it is secondary proof, with the lifetime-of-the-parent limit in Art. 175 for actions based on that paragraph.
+
+**Later development (my own reviewer's note).** After *Agustin*, the Court promulgated the Rule on DNA Evidence (A.M. No. 06-11-5-SC). As I recall it, a probability of paternity of 99.9% or higher raises a disputable presumption of paternity, and a lower value is only corroborative evidence. Please verify the rule's text before citing it, since I did not retrieve it for this brief.
+
+**Contrast with earlier cases.** In *Cabatania*, the Court said physical resemblance is too subjective to prove paternity and mentioned DNA analysis as the modern alternative. In *Gotardo*, paternity was proved by testimony and the lack of any defense, and no DNA test was used. *Agustin* is the case that makes DNA testing a tool a court may order, even over the putative father's objection.
