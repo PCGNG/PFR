@@ -18,6 +18,7 @@
       --text-muted: #8492a6;
       --read-green: #34d399;
       --bookmark-blue: #38bdf8;
+      --pin-red: #ef4444;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -101,7 +102,7 @@
     /* 3-Pane Workspace Grid */
     .reviewer-workspace {
       display: grid;
-      grid-template-columns: 380px 1.15fr 1.35fr;
+      grid-template-columns: 390px 1.15fr 1.35fr;
       gap: 14px;
       padding: 14px;
       flex: 1;
@@ -304,11 +305,11 @@
       word-break: break-word;
     }
 
-    /* Star & Bookmark Icon Controls inside Syllabus */
+    /* Pin, Star & Bookmark Icon Controls inside Syllabus */
     .item-markers {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 3px;
       flex-shrink: 0;
       margin-top: 1px;
     }
@@ -330,6 +331,13 @@
       transform: scale(1.2);
       color: #cbd5e1;
       background: rgba(255, 255, 255, 0.08);
+    }
+    .marker-btn.has-note {
+      color: var(--pin-red);
+      filter: drop-shadow(0 0 4px rgba(239, 68, 68, 0.7));
+    }
+    .marker-btn.has-note svg {
+      fill: var(--pin-red);
     }
     .marker-btn.starred {
       color: var(--accent-yellow);
@@ -532,10 +540,10 @@
       position: fixed;
       top: 75px;
       right: 28px;
-      width: 360px;
-      min-width: 260px;
-      min-height: 240px;
-      height: 360px;
+      width: 390px;
+      min-width: 280px;
+      min-height: 250px;
+      height: 370px;
       background: #fef08a;
       color: #422006;
       border: 2px solid #eab308;
@@ -570,24 +578,29 @@
       justify-content: space-between;
       border-bottom: 1px dashed #ca8a04;
       font-size: 0.78rem;
-      gap: 6px;
+      gap: 4px;
+    }
+    .postit-tab-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
     }
     .postit-tab {
       background: transparent;
       border: 1px solid #ca8a04;
       color: #713f12;
-      padding: 2px 7px;
+      padding: 2px 6px;
       border-radius: 4px;
       cursor: pointer;
       font-weight: 700;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
     }
     .postit-tab.active {
       background: #ca8a04;
       color: #fff;
     }
     .postit-context-label {
-      padding: 5px 12px 0 12px;
+      padding: 6px 12px 0 12px;
       font-size: 0.78rem;
       font-weight: 700;
       color: #854d0e;
@@ -667,14 +680,15 @@
       <button class="postit-close" id="btnClosePostit" title="Close note">✕</button>
     </div>
     <div class="postit-mode-bar">
-      <div>
-        <button class="postit-tab active" id="tabTopicNote">Current Topic</button>
-        <button class="postit-tab" id="tabGlobalNote">General Scratchpad</button>
+      <div class="postit-tab-group">
+        <button class="postit-tab active" id="tabCaseNote">Current Case</button>
+        <button class="postit-tab" id="tabTopicNote">Current Topic</button>
+        <button class="postit-tab" id="tabGlobalNote">Scratchpad</button>
       </div>
       <span id="postitSaveStatus">Saved</span>
     </div>
-    <div class="postit-context-label" id="postitContextLabel">Topic: General</div>
-    <textarea class="postit-textarea" id="postitTextarea" placeholder="Type your bar review reminders, codal mnemonics, or professor's tips here..."></textarea>
+    <div class="postit-context-label" id="postitContextLabel">Case: None selected</div>
+    <textarea class="postit-textarea" id="postitTextarea" placeholder="Type your case notes, doctrine takeaways, or codal mnemonics here..."></textarea>
     <div class="postit-footer">
       <span>Auto-saved locally</span>
       <button class="postit-btn-small" id="btnExportNotes">Export All (.txt)</button>
@@ -740,9 +754,10 @@
     let flattenedSubtopics = [];
     let allCollapsed = false;
     let isPdfMode = false;
-    let postitMode = 'topic'; // 'topic' or 'global'
+    let postitMode = 'case'; // 'case', 'topic', or 'global'
 
     const BOOKMARK_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
+    const PIN_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"></path><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"></path></svg>`;
 
     /* --- LocalStorage Helpers --- */
     function getReadCases() {
@@ -831,7 +846,7 @@
       });
     }
 
-    /* --- Post-It Note Logic --- */
+    /* --- Post-It Note & Pin Indicator Logic --- */
     function getAllPostitNotes() {
       try {
         const raw = localStorage.getItem('pfr_postit_notes');
@@ -839,12 +854,29 @@
       } catch (e) { return { global: "" }; }
     }
 
+    function caseHasNote(caseId) {
+      const notes = getAllPostitNotes();
+      const val = notes['case_' + caseId];
+      return !!(val && val.trim().length > 0);
+    }
+
     function getActiveNoteKey() {
       if (postitMode === 'global') return 'global';
+      if (postitMode === 'case' && currentCaseItem) {
+        return 'case_' + (currentCaseItem.id || currentCaseItem.title);
+      }
       if (currentSubtopicItem) {
         return 'sub_' + (currentSubtopicItem.subtopic_id || currentSubtopicItem.subtopic_title);
       }
       return 'global';
+    }
+
+    function setPostitTabMode(mode) {
+      postitMode = mode;
+      document.getElementById('tabCaseNote').classList.toggle('active', mode === 'case');
+      document.getElementById('tabTopicNote').classList.toggle('active', mode === 'topic');
+      document.getElementById('tabGlobalNote').classList.toggle('active', mode === 'global');
+      refreshPostitDisplay();
     }
 
     function refreshPostitDisplay() {
@@ -856,25 +888,55 @@
       textarea.value = notes[key] || "";
       if (postitMode === 'global') {
         label.textContent = "Scope: General Scratchpad (All Topics)";
+      } else if (postitMode === 'case') {
+        const cTitle = currentCaseItem ? currentCaseItem.title : "None selected";
+        label.textContent = "Case Digest: " + cTitle;
       } else {
-        const title = currentSubtopicItem ? currentSubtopicItem.subtopic_title : "General";
-        label.textContent = "Topic: " + title;
+        const sTitle = currentSubtopicItem ? currentSubtopicItem.subtopic_title : "General";
+        label.textContent = "Topic Overview: " + sTitle;
       }
     }
 
     function saveCurrentPostitNote() {
       const notes = getAllPostitNotes();
       const key = getActiveNoteKey();
-      notes[key] = document.getElementById('postitTextarea').value;
+      const text = document.getElementById('postitTextarea').value;
+
+      if (text && text.trim().length > 0) {
+        notes[key] = text;
+      } else {
+        delete notes[key];
+      }
+
       localStorage.setItem('pfr_postit_notes', JSON.stringify(notes));
-      const status = document.getElementById('postitSaveStatus');
-      status.textContent = "Saved ✓";
+      document.getElementById('postitSaveStatus').textContent = "Saved ✓";
+
+      // Immediately update the red pin indicator if editing a case note
+      if (postitMode === 'case' && currentCaseItem) {
+        const caseKey = currentCaseItem.id || currentCaseItem.title;
+        updateCaseTreeItem(caseKey);
+      }
+    }
+
+    function openPostitForCase(caseItem, subtopic) {
+      const win = document.getElementById('postitWindow');
+      const caseKey = caseItem.id || caseItem.title;
+      const activeKey = currentCaseItem ? (currentCaseItem.id || currentCaseItem.title) : null;
+
+      if (activeKey !== caseKey) {
+        loadOverviewText(subtopic);
+        loadCaseFile(caseItem, subtopic.subtopic_title);
+      }
+      setPostitTabMode('case');
+      win.classList.add('open');
+      document.getElementById('postitTextarea').focus();
     }
 
     function initPostitControls() {
       const win = document.getElementById('postitWindow');
       const toggleBtn = document.getElementById('btnTogglePostit');
       const closeBtn = document.getElementById('btnClosePostit');
+      const tabCase = document.getElementById('tabCaseNote');
       const tabTopic = document.getElementById('tabTopicNote');
       const tabGlobal = document.getElementById('tabGlobalNote');
       const textarea = document.getElementById('postitTextarea');
@@ -890,19 +952,9 @@
 
       closeBtn.onclick = () => win.classList.remove('open');
 
-      tabTopic.onclick = () => {
-        postitMode = 'topic';
-        tabTopic.classList.add('active');
-        tabGlobal.classList.remove('active');
-        refreshPostitDisplay();
-      };
-
-      tabGlobal.onclick = () => {
-        postitMode = 'global';
-        tabGlobal.classList.add('active');
-        tabTopic.classList.remove('active');
-        refreshPostitDisplay();
-      };
+      tabCase.onclick = () => setPostitTabMode('case');
+      tabTopic.onclick = () => setPostitTabMode('topic');
+      tabGlobal.onclick = () => setPostitTabMode('global');
 
       textarea.addEventListener('input', () => {
         document.getElementById('postitSaveStatus').textContent = "Saving...";
@@ -918,7 +970,13 @@
         flattenedSubtopics.forEach(item => {
           const k = 'sub_' + (item.subtopic.subtopic_id || item.subtopic.subtopic_title);
           if (notes[k] && notes[k].trim()) {
-            output += `[${item.subtopic.subtopic_title}]\n${notes[k].trim()}\n\n------------------------------------------------\n\n`;
+            output += `[TOPIC: ${item.subtopic.subtopic_title}]\n${notes[k].trim()}\n\n------------------------------------------------\n\n`;
+          }
+        });
+        flattenedCases.forEach(item => {
+          const k = 'case_' + (item.caseItem.id || item.caseItem.title);
+          if (notes[k] && notes[k].trim()) {
+            output += `[CASE: ${item.caseItem.title}]\n${notes[k].trim()}\n\n------------------------------------------------\n\n`;
           }
         });
         const blob = new Blob([output], { type: 'text/plain;charset=utf-8' });
@@ -930,7 +988,6 @@
         URL.revokeObjectURL(url);
       };
 
-      // Drag support
       const handle = document.getElementById('postitDragHandle');
       let isDragging = false, startX = 0, startY = 0, initLeft = 0, initTop = 0;
 
@@ -1037,6 +1094,7 @@
       const starredSet = getStarredCases();
       const isRead = readSet.has(caseId);
       const isStarred = starredSet.has(caseId);
+      const hasNote = caseHasNote(caseId);
       const title = li.getAttribute('data-case-title');
 
       const titleSpan = li.querySelector('.case-title-label');
@@ -1045,6 +1103,12 @@
       }
 
       li.classList.toggle('read-case', isRead);
+
+      const pinBtn = li.querySelector('.pin-toggle-btn');
+      if (pinBtn) {
+        pinBtn.classList.toggle('has-note', hasNote);
+        pinBtn.title = hasNote ? 'Has Post-It Note - Click to view/edit' : 'Add Post-It Note to this digest';
+      }
 
       const starBtn = li.querySelector('.star-toggle-btn');
       if (starBtn) {
@@ -1237,6 +1301,7 @@
               const caseKey = c.id || c.title;
               const isRead = readCases.has(caseKey);
               const isStarred = starredCases.has(caseKey);
+              const hasNote = caseHasNote(caseKey);
 
               const li = document.createElement('li');
               li.className = 'case-tree-item' + 
@@ -1252,6 +1317,17 @@
               const markersDiv = document.createElement('div');
               markersDiv.className = 'item-markers';
 
+              // Pushpin Button (Turns Red when digest has a Post-It note)
+              const pinBtn = document.createElement('button');
+              pinBtn.className = 'marker-btn pin-toggle-btn' + (hasNote ? ' has-note' : '');
+              pinBtn.innerHTML = PIN_SVG;
+              pinBtn.title = hasNote ? 'Has Post-It Note - Click to view/edit' : 'Add Post-It Note to this digest';
+              pinBtn.onclick = (e) => {
+                e.stopPropagation();
+                openPostitForCase(c, sub);
+              };
+
+              // Star Button
               const starBtn = document.createElement('button');
               starBtn.className = 'marker-btn star-toggle-btn' + (isStarred ? ' starred' : '');
               starBtn.textContent = isStarred ? '★' : '☆';
@@ -1261,6 +1337,7 @@
                 toggleStarCase(caseKey);
               };
 
+              // Bookmark Button
               const bmBtn = document.createElement('button');
               bmBtn.className = 'marker-btn bookmark-toggle-btn';
               bmBtn.innerHTML = BOOKMARK_SVG;
@@ -1270,6 +1347,7 @@
                 toggleBookmark('case', caseKey);
               };
 
+              markersDiv.appendChild(pinBtn);
               markersDiv.appendChild(starBtn);
               markersDiv.appendChild(bmBtn);
 
@@ -1322,9 +1400,30 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    /* Strips Windows-invalid characters (/:?*"<>|) so PDFs save cleanly */
     function sanitizeFilename(name) {
       return name.replace(/[\/\\:\*\?"<>\|]/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function getTxtCandidatePaths(subtopic) {
+      const paths = [];
+      if (subtopic.overview_file) {
+        paths.push(subtopic.overview_file);
+        const folder = subtopic.overview_file.substring(0, subtopic.overview_file.lastIndexOf('/'));
+
+        if (folder && subtopic.subtopic_title) {
+          const raw = subtopic.subtopic_title;
+          const stripped = sanitizeFilename(raw);
+          const noSemi = sanitizeFilename(raw.replace(/;/g, ''));
+          const spaceSlash = sanitizeFilename(raw.replace(/[\/;]/g, ' '));
+          const dashSlash = sanitizeFilename(raw.replace(/\//g, '-').replace(/;/g, ''));
+
+          paths.push(`${folder}/${stripped}.txt`);
+          paths.push(`${folder}/${noSemi}.txt`);
+          paths.push(`${folder}/${spaceSlash}.txt`);
+          paths.push(`${folder}/${dashSlash}.txt`);
+        }
+      }
+      return [...new Set(paths)];
     }
 
     function getPdfCandidatePaths(subtopic) {
@@ -1334,17 +1433,19 @@
       if (subtopic.subtopic_title) {
         const rawTitle = subtopic.subtopic_title;
         const cleanTitle = sanitizeFilename(rawTitle);
+        const noSemiTitle = sanitizeFilename(rawTitle.replace(/;/g, ''));
+        const spaceTitle = sanitizeFilename(rawTitle.replace(/[\/;]/g, ' '));
 
         paths.push(`PDFs/${rawTitle}.pdf`);
         paths.push(`PDFs/${rawTitle.toUpperCase()}.pdf`);
-
-        if (cleanTitle !== rawTitle) {
-          paths.push(`PDFs/${cleanTitle}.pdf`);
-          paths.push(`PDFs/${cleanTitle.toUpperCase()}.pdf`);
-        }
+        paths.push(`PDFs/${cleanTitle}.pdf`);
+        paths.push(`PDFs/${cleanTitle.toUpperCase()}.pdf`);
+        paths.push(`PDFs/${noSemiTitle}.pdf`);
+        paths.push(`PDFs/${noSemiTitle.toUpperCase()}.pdf`);
+        paths.push(`PDFs/${spaceTitle}.pdf`);
+        paths.push(`PDFs/${spaceTitle.toUpperCase()}.pdf`);
       }
 
-      // Also check matching filename based on overview_file (e.g., Overviews/.../C 1. Legitimated Children.txt -> PDFs/C 1. Legitimated Children.pdf)
       if (subtopic.overview_file) {
         const baseName = subtopic.overview_file.split('/').pop().replace(/\.txt$/i, '');
         paths.push(`PDFs/${baseName}.pdf`);
@@ -1418,7 +1519,7 @@
         }
 
         if (!validUrl) {
-          const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title) + '.pdf';
+          const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title.replace(/;/g, '')) + '.pdf';
           container.innerHTML = `
             <div class="parchment-sheet" style="color:#64748b; text-align:left;">
               <strong style="color:#ef4444;">PDF not found in the PDFs/ folder.</strong><br><br>
@@ -1443,24 +1544,31 @@
       container.innerHTML = `<div class="parchment-sheet" id="overviewDisplay">Loading outline...</div>`;
       const display = document.getElementById('overviewDisplay');
 
-      if (!currentSubtopicItem.overview_file) {
+      const txtCandidates = getTxtCandidatePaths(currentSubtopicItem);
+      if (txtCandidates.length === 0) {
         display.textContent = 'No overview file linked for this subtopic.';
         return;
       }
 
-      try {
-        const fileUrl = encodeURI(currentSubtopicItem.overview_file);
-        const res = await fetch(fileUrl);
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status}: File not found`);
-        }
-        const text = await res.text();
-        display.innerHTML = formatOverviewMarkdown(text.trim()) || "(Overview file is empty)";
-      } catch (err) {
+      let loadedText = null;
+      for (const path of txtCandidates) {
+        try {
+          const fileUrl = encodeURI(path) + '?t=' + Date.now();
+          const res = await fetch(fileUrl);
+          if (res.ok) {
+            loadedText = await res.text();
+            break;
+          }
+        } catch (e) {}
+      }
+
+      if (loadedText !== null) {
+        display.innerHTML = formatOverviewMarkdown(loadedText.trim()) || "(Overview file is empty)";
+      } else {
         display.innerHTML = `
-          <div style="color: #64748b; font-size: 1.15rem; line-height: 1.6;">
+          <div style="color: #64748b; font-size: 1.15rem; line-height: 1.6; text-align:left;">
             <strong style="color: #f59e0b;">Overview outline for this section is being prepared.</strong><br><br>
-            File path: <code>${currentSubtopicItem.overview_file}</code><br><br>
+            Expected file path: <code>${currentSubtopicItem.overview_file}</code><br><br>
             <em>Once the text file is added to your Overviews folder in GitHub, its contents will appear automatically.</em>
           </div>
         `;
@@ -1475,6 +1583,10 @@
 
       updateReadButton(caseKey);
       updateNextButton();
+
+      if (postitMode === 'case') {
+        refreshPostitDisplay();
+      }
 
       document.querySelectorAll('.case-tree-item').forEach(i => i.classList.remove('active'));
       const activeTreeItem = document.querySelector(`.case-tree-item[data-case-id="${caseKey}"]`);
