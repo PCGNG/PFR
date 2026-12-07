@@ -1,0 +1,94 @@
+**Montefalcon v. Vasquez**
+G.R. No. 165016, June 17, 2008, 577 Phil. 383; 554 SCRA 513 (Second Division, Quisumbing, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. The **Family Code** applies, because the child was born after it took effect. The Court relied on Arts. 172, 175, 194, 195(4), 201 and 202. The decision cites no Civil Code provision on support.*
+
+---
+
+## FACTS
+
+Dolores and Vasquez were not married, and Vasquez had his own family. They had a son, Laurence. Vasquez signed Laurence's certificate of live birth as the father and supplied the data entered in it. Since Laurence's birth, Vasquez gave only ₱19,000 in total and refused to give a regular school allowance despite repeated demands.
+
+Dolores sued Vasquez for acknowledgment and support. Vasquez was an overseas seafarer who was abroad when summons was served on his caretaker at his Taguig residence. He was declared in default. He did not deny that Laurence was his child.
+
+At the hearing, Dolores testified that:
+
+1. she had spent around ₱200,000 on Laurence;
+2. she spent ₱8,000 a month for his schooling and their subsistence; and
+3. Vasquez earned US$535 a month under his employment contract and seafarer's information sheet.
+
+The RTC ordered Vasquez to acknowledge Laurence and to pay ₱5,000 monthly support and past support of ₱480,000, less the ₱19,000 already given. Vasquez appeared only after the decision and argued on appeal that the ₱5,000 was excessive. The CA nullified the RTC decision for defective service of summons and remanded the case. Dolores appealed to the SC. The SC held that the substituted service was valid, which is why the support order could stand.
+
+---
+
+## ISSUE
+
+Is Vasquez obliged to support his illegitimate child Laurence, and is the monthly support of ₱5,000 proper in proportion to Laurence's needs and Vasquez's means?
+
+---
+
+## RULING
+
+**On filiation as the basis of the support obligation**
+
+> "Laurence's record of birth is an authentic, relevant and admissible piece of evidence to prove paternity and filiation. Vasquez did not deny that Laurence is his child with Dolores. He signed as father in Laurence's certificate of live birth, a public document. He supplied the data entered in it. Thus, it is a competent evidence of filiation as he had a hand in its preparation. In fact, if the child had been recognized by any of the modes in the first paragraph of Article 172, there is no further need to file any action for acknowledgment because any of said modes is by itself a consummated act."
+
+**On need and capacity to pay**
+
+> "As filiation is beyond question, support follows as matter of obligation. Petitioners were able to prove that Laurence needs Vasquez's support and that Vasquez is capable of giving such support. Dolores testified that she spent around P200,000 for Laurence; she spends P8,000 a month for his schooling and their subsistence. She told the lower court Vasquez was earning US$535 monthly based on his January 10, 2000 contract of employment with Fathom Ship Management and his seafarer information sheet. That income, if converted at the prevailing rate, would be more than sufficient to cover the monthly support for Laurence."
+
+**On the nature and amount of support**
+
+> "Under Article 195 (4) of the Family Code, a parent is obliged to support his illegitimate child. The amount is variable. There is no final judgment thereof as it shall be in proportion to the resources or means of the giver and the necessities of the recipient. It may be reduced or increased proportionately according to the reduction or increase of the necessities of the recipient and the resources or means of the person obliged to support. Support comprises everything indispensable for sustenance, dwelling, clothing, medical attendance, education and transportation, in keeping with the financial capacity of the family. Under the premises, the award of P5,000 monthly support to Laurence is reasonable, and not excessive nor exorbitant."
+
+**On the support order as a whole**
+
+> "In sum, we rule that the Court of Appeals erred in invalidating the substituted service of summons and remanding the case. As there was valid substituted service of summons under the circumstances of this case, the lower court acquired jurisdiction over his person and correctly ordered him to pay past and present monthly support to his illegitimate child as well as attorney's fees and litigation expenses to petitioners."
+
+**Authority relied upon**
+
+- Art. 172, Family Code (proof of filiation)
+- Art. 175, Family Code (illegitimate filiation proven the same way)
+- Art. 194, Family Code (what support comprises)
+- Art. 195(4), Family Code (parents and illegitimate children obliged to support each other)
+- Art. 201, Family Code (support is proportionate to the giver's means and the recipient's needs)
+- Art. 202, Family Code (support may be reduced or increased as the needs and means change)
+- *Divinagracia v. Bellosillo*, 143 SCRA 356, and *Gono-Javier v. CA*, 239 SCRA 593 (a recognition in any mode under Art. 172, par. 1 is a consummated act, requiring no action for acknowledgment)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Filiation was established by Vasquez's own act.** He signed the birth certificate as father and supplied its data, so it was competent proof. His silence in not denying paternity supported it.
+2. **Support follows from filiation.** A parent must support his illegitimate child under Art. 195(4).
+3. **The need was shown.** Dolores proved that Laurence needed support through her testimony about her expenses and ₱8,000 monthly for his schooling and subsistence.
+4. **The capacity to pay was shown.** Vasquez earned US$535 a month under his POEA-supervised contract. Converted to pesos, that income was more than enough to cover ₱5,000 a month.
+5. **The amount is variable and proportionate.** Support is set in proportion to the giver's means and the recipient's needs. It is never final and may be reduced or increased as either changes. It covers sustenance, dwelling, clothing, medical attendance, education, and transportation, in keeping with the family's financial capacity.
+6. **The amount was reasonable.** ₱5,000 was well below the ₱8,000 Dolores was spending and well within Vasquez's income. It was neither excessive nor exorbitant.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED. The Decision dated September 29, 2003 and Resolution dated July 19, 2004 of the Court of Appeals in CA-G.R. CV No. 71944 are REVERSED and SET ASIDE. The Decision dated May 28, 2001 of the Regional Trial Court, Branch 19, Naga City in Civil Case No. RTC '99-4460 is hereby REINSTATED. Costs against respondent. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Actual Need v. Capacity to Pay
+
+**The standard (Art. 201, FC).** The amount of support is proportionate to **two** things: the giver's resources or means and the recipient's necessities. Neither side alone decides it.
+
+| Factor | What the claimant must show | Evidence in *Montefalcon* |
+|---|---|---|
+| **Actual need** | What the child actually requires: sustenance, dwelling, clothing, medical attendance, education, transportation (Art. 194) | Dolores's testimony of ₱200,000 spent, plus ₱8,000 monthly for schooling and subsistence |
+| **Capacity to pay** | The parent's resources or means | Vasquez's contract and seafarer's information sheet: US$535 monthly |
+
+**The result.** The Court set the amount below the child's actual expenses (₱5,000 against ₱8,000) and within the father's income. That is how it was proportionate to both.
+
+**Support is never final (Art. 202, FC).** It may be reduced or increased as the recipient's needs or the giver's means change. Vasquez could therefore ask the court to adjust the amount later.
+
+**Who owes support to whom (Art. 195(4), FC).** Parents and their illegitimate children owe each other support. Once filiation is proven or admitted, the obligation follows as a matter of course.
+
+**Reviewer's note on past support.** The following is my own note, not part of the Court's ruling. Art. 203, FC provides that support is demandable from the time the person entitled needs it, but is payable only from the date of judicial or extrajudicial demand. The Court did not discuss Art. 203. It reinstated the RTC decision, which awarded past support of ₱480,000 for eight years, less the ₱19,000 already given. Review how this award compares with Art. 203 before relying on this case for the start date of support.
+
+**Procedural point.** The SC upheld the substituted service on an overseas seafarer who was temporarily abroad. Without valid service, the court would not have had jurisdiction over Vasquez, and the support order could not have been enforced.
