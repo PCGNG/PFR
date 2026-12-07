@@ -1,0 +1,111 @@
+**Verceles v. Posada**
+G.R. No. 159785, April 27, 2007, 550 Phil. 609 (Second Division, Quisumbing, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. The **Family Code** applies. The Court did not cite Art. 195 or any other article on who must give support. It found the support obligation to follow from the proof of paternity, using Arts. 172 and 175.*
+
+---
+
+## FACTS
+
+Verceles, a married mayor, was about 25 years older than Clarissa. He hired Clarissa as a casual employee in his office. In a hotel room, he made amorous advances and she succumbed. She later wrote him that she was pregnant.
+
+Verceles replied in a handwritten letter, using the alias "Ninoy." He wrote that he would have no regret if she became pregnant. He wrote that the two of them would share responsibility and take care of the child. Clarissa presented three other letters from him, two on his mayor's letterhead, and photographs he gave her with his handwritten notes. He also gave her ₱2,000 in pocket money and, later, another ₱2,000 for her delivery. She gave birth to Verna Aiza.
+
+Clarissa sued for damages with support pendente lite. Verceles denied paternity and said he never signed the birth certificate. He claimed that the letters were only expressions of concern and advice. He presented no evidence of his own, and in his memorandum he admitted the affair, the exchange of letters, and the money he gave her. He also argued that paternity could not be decided in an action for damages.
+
+The RTC ordered him to pay ₱2,000 monthly support to Verna Aiza since her birth, plus damages and attorney's fees. The CA affirmed with modification, and Verceles appealed to the SC.
+
+---
+
+## ISSUE
+
+Is Verceles, the putative father, obliged to give monthly support to Verna Aiza, whose filiation was proven only by his private handwritten letters, even though the complaint was captioned as an action for damages with support pendente lite?
+
+---
+
+## RULING
+
+**On the nature of the action**
+
+> "Could paternity and filiation be resolved in an action for damages? On this score, we find petitioner's stance unmeritorious. The caption is not determinative of the nature of a pleading. In a string of cases we made the following rulings. It is not the caption but the facts alleged which give meaning to a pleading. Courts are called upon to pierce the form and go into the substance thereof. In determining the nature of an action, it is not the caption, but the averments in the petition and the character of the relief sought, that are controlling."
+
+> "A perusal of the Complaint before the RTC shows that although its caption states 'Damages coupled with Support Pendente Lite,' Clarissa's averments therein, her meeting with petitioner, his offer of a job, his amorous advances, her seduction, their trysts, her pregnancy, birth of her child, his letters, her demand for support for her child, all clearly establish a case for recognition of paternity."
+
+**On recognition through authentic writing**
+
+> "We have held that the due recognition of an illegitimate child in a record of birth, a will, a statement before a court of record, or in any authentic writing is, in itself, a consummated act of acknowledgement of the child, and no further court action is required. In fact, any authentic writing is treated not just a ground for compulsory recognition; it is in itself a voluntary recognition that does not require a separate action for judicial approval."
+
+**On the letters as proof of paternity**
+
+> "The letters of petitioner marked as Exhibits 'A' to 'D' are declarations that lead nowhere but to the conclusion that he sired Verna Aiza."
+
+> "Articles 172 and 175 of the Family Code are the rules for establishing filiation. They are as follows:
+>
+> Art. 172. The filiation of legitimate children is established by any of the following:
+>
+> (1) The record of birth appearing in the civil register or a final judgment; or
+>
+> (2) An admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned.
+>
+> In the absence of the foregoing evidence, the legitimate filiation shall be proved by:
+>
+> (1) The open and continuous possession of the status of a legitimate child; or
+>
+> (2) Any other means allowed by the Rules of Court and special laws.
+>
+> Art. 175. Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children.
+>
+> The action must be brought within the same period specified in Article 173, except when the action is based on the second paragraph of Article 172, in which case the action may be brought during the lifetime of the alleged parent."
+
+> "The letters, one of which is quoted above, are private handwritten instruments of petitioner which establish Verna Aiza's filiation under Article 172 (2) of the Family Code. In addition, the array of evidence presented by respondents, the dates, letters, pictures and testimonies, to us, are convincing, and irrefutable evidence that Verna Aiza is, indeed, petitioner's illegitimate child."
+
+**On the failure to rebut**
+
+> "Petitioner not only failed to rebut the evidence presented, he himself presented no evidence of his own. His bare denials are telling. Well-settled is the rule that denials, if unsubstantiated by clear and convincing evidence, are negative and self-serving which merit no weight in law and cannot be given greater evidentiary value over the testimony of credible witnesses who testify on affirmative matters."
+
+**Authority relied upon**
+
+- Arts. 172(2) and 175, Family Code
+- *Eceta v. Eceta*, 428 SCRA 782, citing *De Jesus v. Estate of Dizon*, 366 SCRA 499 (an authentic writing is itself a voluntary recognition)
+- *Carpio v. Valmonte*, 438 SCRA 38 (bare denials carry no weight)
+- Arts. 2219, 2208(2) and (11), Civil Code (applied on damages and attorney's fees only)
+
+---
+
+## RATIO DECIDENDI
+
+1. **The substance of the complaint controls.** The caption "damages with support pendente lite" does not decide the nature of the action. The complaint's allegations, which covered the relationship, the pregnancy, the child's birth, and the demand for support, made it a case for recognition of paternity. The court could therefore decide filiation in that action.
+2. **Verceles's letters were private handwritten instruments signed by the parent.** They fall within Art. 172(2), applied to illegitimate children through Art. 175. They were an admission of filiation. The courts below found them to be in his handwriting, and the handwriting matched his notes on the photographs.
+3. **Filiation was beyond question.** The Court added the dates, pictures, testimonies, and Verceles's own admissions of the affair and the money he gave her. He offered no evidence and only bare denials.
+4. **The support order stood.** Having established that Verceles is Verna Aiza's father, the Court affirmed the order to pay ₱2,000 a month from her birth.
+5. **The Court deleted the damages.** Art. 2219 of the Civil Code on seduction did not apply because Clarissa was an adult. The Court affirmed attorney's fees under Art. 2208.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the assailed Decision dated May 30, 2003 and the Resolution dated August 27, 2003 of the Court of Appeals in CA-G.R. CV No. 50557 are AFFIRMED, with the MODIFICATION that the award of moral damages and exemplary damages be DELETED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Who Must Pay Support
+
+**What the case holds.** The putative father must pay support once his paternity is proven. Here, the proof was his own private handwritten letters, which are primary proof of filiation.
+
+**Who is obliged to support (Art. 195, FC).** This is my own reviewer's note, not part of the Court's ruling. Art. 195 provides that the following are obliged to support each other:
+
+1. the spouses;
+2. legitimate ascendants and descendants;
+3. parents and their legitimate children, and the legitimate and illegitimate children of the latter;
+4. parents and their illegitimate children, and the legitimate and illegitimate children of the latter; and
+5. legitimate brothers and sisters, whether of the full or half blood.
+
+*Montefalcon v. Vasquez*, briefed earlier, applied Art. 195(4) to a father and his illegitimate child. *Verceles* reaches the same result for the same relationship, but the Court did not cite Art. 195.
+
+**Other provisions on who pays.**
+
+- **Art. 196, FC:** brothers and sisters, legitimate or illegitimate, of the full or half blood, must support each other, except when the claimant's need is due to his or her own fault or negligence.
+- **Art. 199, FC (order of liability):** the spouse, then the descendants in the nearest degree, then the ascendants in the nearest degree, then the brothers and sisters.
+- **Art. 200, FC:** if two or more persons are obliged, they share in proportion to their means. If the obligor lacks the means, the next person in order must pay.
+
+**Contrast with the other support case.** In *Montefalcon*, the father signed the birth certificate. In *Verceles*, the father admitted paternity in handwritten letters. In both, proof of filiation is what triggers the obligation to support.
