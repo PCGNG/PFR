@@ -1,0 +1,126 @@
+# CASE BRIEF
+
+**Heirs of Gilberto Roldan v. Heirs of Silvela Roldan**
+G.R. No. 202578, September 27, 2017, 818 Phil. 912 (First Division, Sereno, C.J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. Filiation was the second of three issues in the case. This brief covers only that issue, and it addresses your requirement on proof of illegitimacy.*
+
+---
+
+## FACTS
+
+Natalia owned a parcel of land. She had two children by her first marriage, Gilberto and Silvela. Leopoldo was allegedly her child by another man, Juan.
+
+After Natalia's death, Gilberto's heirs took possession of the land. The heirs of Silvela and the heirs of Leopoldo sued the heirs of Gilberto for partition. Gilberto's heirs argued, among other things, that Leopoldo was not Natalia's child, so his heirs had no cause of action.
+
+There was no record of Leopoldo's birth. The national civil registrar had none, and the local civil registrar's office had been razed by fire. Leopoldo's heirs relied instead on his baptismal certificate and his marriage contract, both of which named Natalia as his mother. Natalia took no part in preparing either document.
+
+The RTC and CA ruled that Leopoldo was Natalia's son on the strength of those two documents. They awarded his heirs an equal one-third share with the heirs of Gilberto and Silvela. The heirs of Gilberto appealed to the SC.
+
+---
+
+## ISSUE
+
+Are a baptismal certificate and a marriage contract, both naming Natalia as the mother but prepared without her participation, sufficient under Arts. 172 and 175 of the Family Code to prove Leopoldo's filiation to Natalia and to entitle his heirs to an equal share with her legitimate children?
+
+---
+
+## RULING
+
+**On the provisions applied by the lower courts**
+
+> "In resolving the issue of filiation, the RTC and the CA referred to Articles 172 and 175 of the Family Code, viz.:
+>
+> Art. 172. The filiation of legitimate children is established by any of the following:
+>
+> (1) The record of birth appearing in the civil register or a final judgment; or
+>
+> (2) An admission of legitimate filiation in a public document or a private handwritten instrument and signed by the parent concerned.
+>
+> In the absence of the foregoing evidence, the legitimate filiation shall be proved by:
+>
+> (1) The open and continuous possession of the status of a legitimate child; or
+>
+> (2) Any other means allowed by the Rules of Court and special laws.
+>
+> Art. 175. Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children.
+>
+> The action must be brought within the same period specified in Article 173, except when the action is based on the second paragraph of Article 172, in which case the action may be brought during the lifetime of the alleged parent."
+
+**On the probative value of a baptismal certificate**
+
+> "Jurisprudence has already assessed the probative value of baptismal certificates. In Fernandez v. Court of Appeals, which referred to our earlier rulings in Berciles v. Government Service Insurance System and Macadangdang v. Court of Appeals, the Court explained that because the putative parent has no hand in the preparation of a baptismal certificate, that document has scant evidentiary value. The canonical certificate is simply a proof of the act to which the priest may certify, i.e., the administration of the sacrament. In other words, a baptismal certificate is 'no proof of the declarations in the record with respect to the parentage of the child baptized, or of prior and distinct facts which require separate and concrete evidence.'"
+
+> "In cases that followed Fernandez, we reiterated that a baptismal certificate is insufficient to prove filiation. But in Makati Shangri-La Hotel and Resort, Inc. v. Harper, this Court clarified that a baptismal certificate has evidentiary value to prove kinship 'if considered alongside other evidence of filiation.' Therefore, to resolve one's lineage, courts must peruse other pieces of evidence instead of relying only on a canonical record. By way of example, we have considered the combination of testimonial evidence, family pictures, as well as family books or charts, alongside the baptismal certificates of the claimants, in proving kinship."
+
+> "In this case, the courts below did not appreciate any other material proof related to the baptismal certificate of Leopoldo that would establish his filiation with Natalia, whether as a legitimate or as an illegitimate son."
+
+**On the marriage contract**
+
+> "The only other document considered by the RTC and the CA was the Marriage Contract of Leopoldo. But, like his baptismal certificate, his Marriage Contract also lacks probative value as the latter was prepared without the participation of Natalia. In Reyes v. Court of Appeals, we held that even if the marriage contract therein stated that the alleged father of the bride was the bride's father, that document could not be taken as evidence of filiation, because it was not signed by the alleged father of the bride."
+
+**On the combination of both documents (quoting *Paa v. Chan*)**
+
+> "As regards the baptismal and marriage certificates of Leoncio Chan, the same are not competent evidence to prove that he was the illegitimate child of Bartola Maglaya by a Chinese father. While these certificates may be considered public documents, they are evidence only to prove the administration of the sacraments on the dates therein specified - which in this case were the baptism and marriage, respectively, of Leoncio Chan - but not the veracity of the statements or declarations made therein with respect to his kinsfolk and/or citizenship."
+
+**On the conclusion**
+
+> "All told, the Baptismal Certificate and the Marriage Contract of Leopoldo, which merely stated that Natalia is his mother, are inadequate to prove his filiation with the property owner. Moreover, by virtue of these documents alone, the RTC and the CA could not have justly concluded that Leopoldo and his successors-in-interest were entitled to a one-third share of the property left by Natalia, equal to that of each of her undisputed legitimate children Gilberto and Silvela. As held in Board of Commissioners v. Dela Rosa, a baptismal certificate is certainly not proof of the status of legitimacy or illegitimacy of the claimant. Therefore, the CA erred in presuming the hereditary rights of Leopoldo to be equal to those of the legitimate heirs of Natalia."
+
+**Authority relied upon**
+
+- Arts. 172 and 175, Family Code
+- *Fernandez v. CA*, 300 Phil. 131 (1994); *Berciles v. GSIS*, 213 Phil. 48 (1984); *Macadangdang v. CA*, 188 Phil. 192 (1980) (a baptismal certificate has scant value because the putative parent has no hand in it)
+- *Makati Shangri-La Hotel and Resort, Inc. v. Harper*, 693 Phil. 596 (2012) (a baptismal certificate has value only alongside other evidence of filiation)
+- *Reyes v. CA*, 220 Phil. 116 (1985) (a marriage contract not signed by the alleged parent is not evidence of filiation)
+- *Paa v. Chan*, 128 Phil. 815 (1967)
+- *Board of Commissioners v. Dela Rosa*, 274 Phil. 1157 (1991) (a baptismal certificate does not prove legitimacy or illegitimacy)
+
+---
+
+## RATIO DECIDENDI
+
+1. **No primary proof existed.** There was no record of birth in the civil register, no final judgment, and no admission by Natalia in a public document or signed private handwritten instrument.
+2. **The baptismal certificate proves only the sacrament.** Natalia had no hand in preparing it, so it is no proof of the parentage stated in it.
+3. **It can help only with other evidence.** A baptismal certificate has value to prove kinship only alongside other proof of filiation, such as testimony, family pictures, or family books and charts. The courts below found none.
+4. **The marriage contract was equally weak.** Natalia took no part in preparing it, and the parent's signature or participation is what gives such a document weight.
+5. **Two documents of the same weakness do not add up to proof.** Together they establish only that the sacraments were administered, not the truth of the statements about his mother.
+6. **The CA wrongly treated Leopoldo as an heir.** It could not presume his hereditary rights equal to those of Natalia's undisputed legitimate children.
+7. **The other issues went against Gilberto's heirs.** The Court upheld the finding that Silvela did not sell her share, and rejected prescription and laches because they were raised for the first time on appeal and involve questions of fact.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition for Review on Certiorari filed by petitioner heirs of Gilberto Roldan is PARTIALLY GRANTED. The Court of Appeals Decision and Resolution in CA-G.R. CEB-CV No. 02327 are hereby MODIFIED to read as follows:
+>
+> 1. Only the heirs of Gilberto Roldan and Silvela Roldan are declared co-owners of the land covered by Original Certificate of Title No. P-7711, which should be partitioned among them in the following proportions:
+>
+> a. One-half share to the heirs of Gilberto Roldan; and
+>
+> b. One-half share to the heirs of Silvela Roldan.
+>
+> 2. Petitioners are ordered to account for and deliver to the heirs of Silvela Roldan their one-half share on the produce of the land.
+>
+> SO ORDERED."
+
+---
+
+## REVIEW NOTES: Proof of Illegitimacy
+
+**Proof of filiation (Arts. 172 and 175, FC).** The two tiers are:
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent concerned |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws |
+
+**What the case adds.** In *Roldan*, the claim failed even though the claimant tried the "any other means" route. Baptismal certificates and marriage contracts count as "other means" only when they are supported by other evidence, such as testimony, photographs, and family records. They do not prove filiation alone.
+
+**Same principle as the earlier cases.**
+
+- *Cabatania*: certificates prepared without the putative parent's participation are not competent proof of paternity.
+- *Eceta*: a birth certificate the parent signed is primary proof.
+- *Ara*: baptismal and marriage certificates and a late-registered birth certificate were inadequate, and after the parent's death the secondary proof is no longer available.
+
+**Timing.** The following is my own reviewer's note, not part of the Court's ruling. The decision quotes Art. 175, par. 2, but the Court did not apply the rule that an action based on the second paragraph of Art. 172 must be brought during the alleged parent's lifetime. Natalia had been dead for decades, and the Court resolved the case on the weakness of the evidence. Compare *Ara*, where the Court did apply that rule. In an exam answer, cite both points: the evidence is insufficient, and the secondary proof is time-barred after the parent's death.
