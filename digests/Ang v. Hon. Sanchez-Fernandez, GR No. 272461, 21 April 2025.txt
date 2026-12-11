@@ -1,0 +1,155 @@
+**Ang v. Hon. Sanchez-Fernandez, et al.**
+G.R. No. 272461, April 21, 2025 (Second Division, J. Lopez, J.)
+
+**Topic:** Parental authority and custody under the Family Code (who exercises parental authority and custody over a nonmarital child; best interest of the child)
+
+---
+
+## FACTS
+
+Kaya was born to Abreau and Ang outside marriage. Abreau was then a bachelor, and Ang was separated in fact from her husband, with her annulment petition having failed. From birth, Ang had sole custody of Kaya. When Kaya was about seven, Ang took her to the US to live with Abreau, a US resident and citizen.
+
+In California, Abreau and Ang executed a Parenting Plan, approved by a judgment of a California court, giving Abreau sole physical custody of Kaya. After a vacation in Mexico, Kaya told her paternal grandmother that Ang had given birth to a younger sibling and that Ang's live-in partner, Demdam, had touched her breast while forcing them to watch pornographic films. Kaya had also told her school teacher. Ang admitted knowing about the incident but brushed it aside as tickling and did not question Demdam. Abreau refused to let Kaya return to the Philippines with Ang. Ang took Kaya back to the Philippines without notice.
+
+Abreau filed a petition for habeas corpus. The RTC awarded sole physical custody and parental authority to Abreau, with visitation for Ang during school vacations. It found that Ang was unfit because of her affair, the alleged molestation, her failure to prove financial capacity, and her lack of a secure residence (she lived in a temple open to the public). Abreau had a stable government job, a four-bedroom home, and access to good schools. Kaya, then about nine, expressed a desire to remain in the Philippines. Ang challenged the writ of execution in the SC, arguing that the Parenting Plan was void and that, under Philippine law, custody of a nonmarital child belongs to the mother.
+
+---
+
+## ISSUE
+
+Who exercises parental authority and custody over a nonmarital child under Art. 176 of the Family Code? May custody of a nonmarital child be awarded to the father over the mother, and by what standard?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Answer to the issue**
+
+> "With this premise in view, this Court holds that it would be in the best interest of Kaya that custody would remain with respondent."
+
+**Governing law on family rights: Art. 15, Civil Code**
+
+> "With more reason, the custodial rights over Kaya, as a Filipino citizen, are governed by Philippine law. Therefore, all issues arising from such custodial rights should be resolved by Philippine courts. According to the nationality principle, 'Philippine laws continue to apply to Filipino citizens when it comes to their "family rights and duties . . . status, condition and legal capacity," even if they do not reside in the Philippines.' This is embodied in Article 15 of the Civil Code, which reads:
+>
+> ARTICLE 15. Laws relating to family rights and duties, or to the status, condition and legal capacity of persons are binding upon citizens of the Philippines, even though living abroad."
+> (*citing* Gaspi v. Judge Pacis-Trinidad, 890 Phil. 819 (2020))
+
+**Paramount consideration: the best interest of the child**
+
+> "It is unequivocal that in custody cases, 'the foremost consideration is always the welfare and best interest of the child.' As emphasized in *Unson III v. Hon. Navarro,* 'in all controversies regarding the custody of minors, the sole and foremost consideration is the physical, education, social[,] and moral welfare of the child concerned, taking into account the respective resources and social and moral situations of the contending parents.'"
+> (*citing* Perez v. CA, 325 Phil. 1014 (1996); Unson III v. Hon. Navarro, 189 Phil. 143 (1980))
+
+**Art. 176, Family Code: mother's parental authority over a nonmarital child**
+
+> "Significantly, this Court recognizes that parental authority over nonmarital children shall be exercised by the mother, under Article 176 of the Family Code:
+>
+> Article 176. Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code. . . . The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child."
+
+**Exception: the mother's unfitness**
+
+> "In this relation, mothers are entitled to the parental custody of their nonmarital children, except in certain circumstances: '[i]n the exercise of [parental] authority, mothers are consequently entitled to keep their [nonmarital] children in their company, and the Court will not deprive them of custody, *absent any imperative cause showing the mother's unfitness to exercise such authority and care.*' To expound, mothers shall only be deprived of parental custody if declared unsuitable for particular instances, such as 'neglect, abandonment, unemployment, immorality, habitual drunkenness, drug addiction, maltreatment of the child, insanity[,] or affliction with a communicable disease.'"
+> (*citing* Masbate v. Relucio, 837 Phil. 515 (2018); Pablo-Gualberto v. Gualberto V, 500 Phil. 226 (2005))
+
+**Involvement of both parents**
+
+> "This notwithstanding, this Court emphasizes the necessity of involving both parents in raising their child. 'The father and the mother complement each other in giving nurture and providing that holistic care which takes into account the physical, emotional, psychological, mental, social[,] and spiritual needs of the child. By precept and example, they mold [their] character during [their] crucial formative years.'"
+> (*citing* Perez v. CA, 325 Phil. 1014 (1996))
+
+**Meaning of "best interest of the child"**
+
+> "SECTION 14. *Factors to consider in determining custody.* — In awarding custody, the court shall consider the best interests of the minor and shall give paramount consideration to his material and moral welfare. The best interests of the minor refer to the totality of the circumstances and conditions as are most congenial to the survival, protection, and feelings of security of the minor encouraging to his physical, psychological and emotional development. *It also means the least detrimental available alternative for safeguarding the growth and development of the minor[.]*" (A.M. No. 03-04-04-SC, Rule on Custody of Minors and Writ of Habeas Corpus in Relation to Custody of Minors)
+
+> "SECTION 4. *Definition of Terms.* —
+>
+> (b) 'Best Interest of the Child' refers to the totality of the circumstances and conditions which are most congenial to the survival, protection[,] and feelings of security of the child and most encouraging to the child's physical, psychological[,] and emotional development. *It also means the least detrimental available alternative for safeguarding the growth and development of the child.*" (R.A. No. 9344, Juvenile Justice and Welfare Act of 2006)
+
+**Choice of the child; court's discretion**
+
+> "Though minors above 7 years of age may express their views with regard to their custody, this Court is not bound by their choice or opinion, as this Court may, in its discretion, award custody to either parent, or even to a third party, 'as it deems fit under the circumstances.'"
+> (*citing* Espiritu v. CA, 312 Phil. 431 (1995))
+
+**Custody orders are never final**
+
+> "[I]t is settled that insofar as the custody of minors are concerned, 'said decision is never final, in the sense that it is subject to review at any time that [this] Court may deem it for the best interest of said minors.' Effectually, 'in accordance with the principle of the "best interest of the child," the award of the custody of minor children to a parent is not an unalterable matter and is subject to a continuing assessment of their fitness and capabilities.'"
+> (*citing* Matute v. Macadaeg, 99 Phil. 340 (1956); Carnabuci v. Tagaña-Carnabuci, G.R. No. 266116, July 22, 2024)
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. The Court could not rule on the Parenting Plan, but could decide custody**
+
+> "As borne by the records, the Parenting Plan executed between the parties cannot be recognized in the Philippines for failure to conform with the rules for recognition of foreign judgments. For this reason, this Court is not placed in a position to resolve the issue on the Parenting Plan's disputed provisions, given that unless recognized, 'courts do not take judicial notice of foreign judgments and laws.'"
+> (*citing* Corpuz v. Sto. Tomas, 642 Phil. 420 (2010); Rules of Court, Rule 132, Secs. 24 and 25; Rule 39, Sec. 48)
+
+> "While this Court concedes that it is not empowered to resolve the assailed provisions of the Parenting Plan, it shall nevertheless decide on the issue regarding the custody of Kaya, whose physical and emotional well-being is of utmost importance to the State as *parens patriae.*"
+
+> "Indeed, the fulfillment of the State's mandate to ensure that full protection is afforded to Kaya shall not be strictly hinged on the recognition or nonrecognition of the foreign judgment providing for her care and custody."
+
+**2. The general rule favors the mother, but this is a case of marital discord requiring a choice**
+
+> "Lamentably, however, the present case is not ideal. Given the marital discord between the parties, this Court is constrained to decide whether Kaya would be better off with one parent, either petitioner or respondent. In arriving at a just conclusion, it is reiterated that this Court must 'invariably look into all relevant factors presented by the contending parents, such as their material resources, social[,] and moral situations.'"
+
+**3. The father is better positioned physically and financially**
+
+> "To begin with, the evidence amply demonstrates that respondent is physically and financially in a better position to take care of Kaya. Respondent is employed in a stable job as a respiratory therapist in a government hospital, earning a good income with substantial benefits. Petitioner herself acknowledged this fact, having voluntarily brought Kaya to the USA to secure a better future for her. Aside from having his own four-bedroom house where Kaya could comfortably stay, respondent also resides in an area where Kaya has access to the best schools."
+
+> "Evidence likewise proves that respondent was never remiss in exercising his custody over Kaya despite being overseas. Even prior to the execution of the Parenting Plan, respondent shouldered all of Kaya's expenses from the time she was born until she was brought to the USA, including her schooling, food, clothing, and her ballet classes."
+
+**4. The risk of sexual abuse in the mother's household**
+
+> "More importantly, this Court's choice of awarding custody to respondent is made clearer, given the likelihood of sexual abuse that Kaya stands to suffer if she continues living with her mother. This is a risk that this Court is not willing to take, given that any potential abuse could create deleterious effects to the moral and social outlook of Kaya, who is still in her formative years."
+
+> "Instead of ensuring her child's safety, petitioner brushed her daughter's revelation aside and was quick to conclude that Demdam was only in a tickling game with Kaya. More questionable, she did not question Demdam as to the incident. Indeed, no respectable mother properly concerned with the moral well-being of her child, especially a girl, would react with such inaction. Under such circumstances, there is no difficulty in seeing that it would be in the best interest of Kaya to be freed from the unsafe and perilous environment under petitioner's care."
+
+**5. The child's preference was not controlling**
+
+> "Finally, this Court is cognizant that Kaya had expressed her desire to remain in the Philippines, given that her stay in the USA was hostile and restrictive. . . . Though minors above 7 years of age may express their views with regard to their custody, this Court is not bound by their choice or opinion, as this Court may, in its discretion, award custody to either parent, or even to a third party, 'as it deems fit under the circumstances.'"
+
+**6. Least detrimental alternative**
+
+> "Such choice, however, would not foreclose feelings of discomfort or distress on the part of the minor, given that this Court's decision for the minor to live with one parent means that latter would have to be separated from the other. Thus, in considering the best interests of the minor in custody cases, courts may sacrifice a child's comfort in their environment, if in the alternative, they may be placed at risk of sexual abuse or molestation. Otherwise stated, considering the best interests of a child also means choosing the 'least detrimental available alternative for safeguarding the growth and development of the child.'"
+
+**7. Conclusion and visitation**
+
+> "In the final analysis, this Court finds it best to affirm the findings of the RTC in its December 27, 2023 Decision and to maintain the custody of Kaya with respondent, in light of her best interests. Therefore, public respondents did not act with grave abuse of discretion in the issuance of the Writ of Execution implementing the RTC Decision."
+
+> "As a last point, this Court stresses that given the visitation rights awarded to petitioner, she is neither constrained from nor deprived of continuing to exercise such rights to nurture her bond with her daughter."
+
+---
+
+## FALLO (verbatim)
+
+> "ACCORDINGLY, the instant Petition is DISMISSED.
+>
+> SO ORDERED."
+
+---
+
+## WHO EXERCISES PARENTAL AUTHORITY AND CUSTODY
+
+The table below states what the Court said.
+
+| Situation | What the Court said |
+|---|---|
+| **Nonmarital (illegitimate) child** | "[P]arental authority over nonmarital children shall be exercised by the mother, under Article 176 of the Family Code." Mothers "are entitled to keep their [nonmarital] children in their company." |
+| **When the mother may be deprived of custody** | Only on an "imperative cause showing the mother's unfitness," e.g., "neglect, abandonment, unemployment, immorality, habitual drunkenness, drug addiction, maltreatment of the child, insanity[,] or affliction with a communicable disease." |
+| **Where marital discord forces a choice between the parents** | The court looks at "all relevant factors presented by the contending parents, such as their material resources, social[,] and moral situations," with the child's best interest paramount. |
+| **Who may be awarded custody** | "[E]ither parent, or even... a third party, 'as it deems fit under the circumstances.'" |
+| **Child's choice** | Minors above seven may express their views, but the court "is not bound by their choice or opinion." |
+| **Role of both parents** | Both are needed to provide holistic care. The Court noted the "necessity of involving both parents." |
+| **Governing law when the parties are Filipino and live abroad** | Philippine law governs family rights and duties (Art. 15, Civil Code). Philippine courts resolve custody issues. |
+| **Effect of a parenting plan approved by a foreign court** | It cannot be given effect or tested for validity in the Philippines unless the foreign judgment is first recognized and proven under Rule 132, Secs. 24 and 25. |
+| **Whether a custody award is final** | It is "never final" and is "subject to a continuing assessment of their fitness and capabilities." |
+| **Marital (legitimate) children; substitute and special parental authority** | Not discussed. |
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Parental authority over a nonmarital child is exercised by the mother (Art. 176, Family Code), and she is entitled to the child's custody.
+2. The mother may be deprived of custody only on an imperative cause showing her unfitness, such as neglect, abandonment, unemployment, immorality, habitual drunkenness, drug addiction, maltreatment, insanity or communicable disease. Exposing the child to a risk of sexual abuse and ignoring it is such a cause.
+3. In all custody cases, the best interest of the child is the foremost consideration. It means the totality of circumstances most congenial to the child's growth, and the least detrimental available alternative.
+4. The court considers the parents' material resources and social and moral situations. A child above seven may state a choice, but the court is not bound by it and may award custody to either parent or a third party.
+5. Philippine law governs the family rights and duties of Filipinos abroad (Art. 15, Civil Code). A foreign judgment, such as one approving a parenting plan, has no effect and cannot be tested for validity in the Philippines unless it is proven and recognized under the Rules of Court.
+6. A custody award is never final. It is subject to continuing assessment in the child's best interest, and the non-custodial parent keeps visitation rights.
