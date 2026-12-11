@@ -1,0 +1,126 @@
+**St. Luke's College of Medicine-William H. Quasha Memorial Foundation v. Spouses Perez and Spouses Quintos**
+G.R. No. 222740, September 28, 2016, 796 Phil. 178 (Third Division, Perez, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. The focus is the liability of the school. The decision cites no article of the Family Code. It rests on the enrollment contract and on prior cases on the obligations of schools.*
+
+---
+
+## FACTS
+
+St. Luke's required its fourth-year medical students to complete a four-week clinical clerkship at the Cabiao Community Clinic, a building owned by the Municipality of Cabiao. St. Luke's had built the clinic with the municipality, and the clerkship's course description named it as the base of operations. The students were housed on the clinic's second floor.
+
+Four students were assigned there, including Jessa (daughter of Spouses Perez) and Cecille (daughter of Spouses Quintos). One night a fire broke out. Jessa and Cecille died from smoke inhalation, and so did another student. Only Ramos survived. St. Luke's paid the parents of the three deceased students ₱300,000 each from insurance proceeds.
+
+The BFP certified that the fire was accidental and caused by unattended cooking. The NBI found otherwise. It concluded that the cause was faulty electrical wiring, and that the building violated the Revised Fire Code. The second floor had no fire exits, alarms, extinguishers, sprinklers, or emergency lights. The windows had permanent iron grills, and at night the students were left alone with the main gate locked from outside. The NBI found that St. Luke's was negligent.
+
+St. Luke's officers admitted that they did not inspect the permits or the physical conditions of the building for safety. They relied on student feedback, on the fact that no untoward incident had happened since 2004, and on the municipality's undertaking to provide 24-hour security.
+
+The parents sued St. Luke's and two of its deans for damages, claiming negligence and breach of the school's contractual duty. The RTC dismissed the complaint. It found no negligence and said the municipality should have been impleaded as an indispensable party. The CA reversed and remanded for reception of evidence on damages. St. Luke's appealed to the SC.
+
+---
+
+## ISSUES
+
+1. Is the Municipality of Cabiao, owner of the clinic, an indispensable party to the action against the school?
+2. Is St. Luke's liable for the students' deaths for breach of its enrollment contract through negligence, despite the BFP finding that the fire was accidental and its reliance on the municipality for security?
+
+---
+
+## RULING
+
+**On the cause of action and the indispensable party**
+
+> "A perusal of the Complaint readily shows that respondents base their cause of action on petitioners' breach of the contractual obligation, as an educational institution, of ensuring that their students, in the performance of a required school activity, would be safe and secure. The Municipality of Cabiao, not being a party to said enrollment contract, is not an indispensable party to the case."
+
+> "An indispensable party is defined by the Rules of Court as a party-in-interest without whom no final determination can be had of an action. In the present case, respondents premise petitioners' liability on their contractual obligation to their students and, certainly, complete relief and a final judgment can be arrived at by weighing the claims and defenses of petitioners and respondents, without need of evaluating the claims and defenses of the Municipality of Cabiao. If at all, the Municipality of Cabiao is a necessary party whose non-inclusion in the case at bar shall not prevent the court from proceeding with the action."
+
+**On the contract between a school and its students (quoting *PSBA v. CA*)**
+
+> "When an academic institution accepts students for enrollment, there is established a contract between them, resulting in bilateral obligations which both parties are bound to comply with. For its part, the school undertakes to provide the student with an education that would presumably suffice to equip him with the necessary tools and skills to pursue higher education or a profession. On the other hand, the student covenants to abide by the school's academic requirements and observe its rules and regulations."
+
+> "Institutions of learning must also meet the implicit or 'built-in' obligation of providing their students with an atmosphere that promotes or assists in attaining its primary undertaking of imparting knowledge. Certainly, no student can absorb the intricacies of physics or higher mathematics or explore the realm of the arts and other sciences when bullets are flying or grenades exploding in the air or where there looms around the school premises a constant threat to life and limb. Necessarily, the school must ensure that adequate steps are taken to maintain peace and order within the campus premises and to prevent the breakdown thereof."
+
+**On the clinic as part of the campus**
+
+> "In the case at bar, the Cabiao Community Clinic is to be considered as part of the campus premises of St. Luke's. In the course description of the clerkship program in preventive and community medicine, it is stated that the Cabiao Community Clinic serves as the base operation of the clerkship program. As such, petitioner had the same obligation to their students, even though they were stationed in the Cabiao Community Clinic, and it was incumbent upon petitioners to ensure that said Clinic was conducive for learning, that it had no constant threats to life and limb, and that peace and order was maintained thereat. After all, although away from the main campus of St. Luke's, the students were still under the same protective and supervisory custody of petitioners as the ones detailed in the main campus."
+
+**On the limits of the school's liability**
+
+> "In the performance of its contractual and inherent obligations, the Court is mindful of the attendant difficulties on the part of institutions of learning, and the Court recognizes that the latter cannot be an insurer of its students against all risks. Thus, as also laid out in the PSBA case, 'the school may still avoid liability by proving that the breach of its contractual obligation to the students was not due to its negligence, here statutorily defined to be the "omission of that degree of diligence which is required by the nature of the obligation and corresponding to the circumstances of persons, time and place."'"
+
+**On the standard of negligence**
+
+> "In Mendoza, et al. v. Sps. Gomez, we defined negligence as 'the failure to observe for the protection of the interests of another person, that degree of care, precaution and vigilance which the circumstances justly demand, whereby such other person suffers injury.'"
+
+> "The standard test in determining whether a person is negligent in doing an act whereby injury or damage results to the person or property of another is this: could a prudent man, in the position of the person to whom negligence is attributed, foresee harm to the person injured as a reasonable consequence of the course actually pursued? If so, the law imposes a duty on the actor to refrain from that course or to take precautions to guard against its mischievous results, and the failure to do so constitutes negligence. Reasonable foresight of harm, followed by the ignoring of the admonition born of this provision, is always necessary before negligence can be held to exist." (*Gaid v. People*, quoted by the Court)
+
+**On the school's negligence**
+
+> "In the case at bar, it is well to remember that the victims were in the Cabiao Community Clinic because it was a requirement of petitioners. The students were complying with an obligation under the enrollment contract — they were rendering medical services in a community center as required by petitioners. It was thus incumbent upon petitioners to comply with their own obligations under the enrollment contract - to ensure that the community center where they would designate their students is safe and secure, among others."
+
+> "Petitioners failed to take the necessary precautions to guard their students against foreseeable harm. As correctly found by the CA, petitioners were remiss in inspecting the premises of the Cabiao Community Clinic and in ensuring that the necessary permits were in order. These precautions could have minimized the risk to the safety of the victims."
+
+> "The petitioners were obviously negligent in detailing their students to a virtual fire trap. As found by the NBI, the Clinic was unsafe and was constructed in violation of numerous provisions of the Revised Fire Code of the Philippines. It had no emergency facilities, no fire exits, and had no permits or clearances from the appropriate government offices."
+
+**On the non-delegable duty**
+
+> "As held in Saludaga v. FEU, et al., a learning institution should not be allowed to completely relinquish or abdicate matters of safety and security to a third party as to do so would result to contracting away its inherent obligation of ensuring a safe learning environment for its students."
+
+> "Similarly, we cannot turn a blind eye on petitioners' total reliance on the Municipality of Cabiao in ensuring the safety and security of their students. The enrollment contract is between petitioners and the victims, and petitioners cannot abdicate on their contractual obligation to provide their students a safe learning environment, nor can it pass or contract away such obligation to a third party."
+
+**On culpa contractual**
+
+> "It is settled that in culpa contractual, the mere proof of the existence of the contract and the failure of its compliance justify, prima facie, a corresponding right of relief."
+
+> "In the case at bar, it was amply shown that petitioners and the victims were bound by the enrollment contracts, and that petitioners were negligent in complying with their obligation under the said contracts to ensure the safety and security of their students. For this contractual breach, petitioners should be held liable."
+
+**Authority relied upon**
+
+- Rule 3, Secs. 7 and 8, Rules of Court (indispensable and necessary parties)
+- *PSBA v. CA*, 282 Phil. 759 (1992) (the school-student contract and the school's built-in obligation of a safe atmosphere)
+- *Mendoza v. Spouses Gomez*, 736 Phil. 460 (2014) (definition of negligence)
+- *Gaid v. People*, 602 Phil. 858 (2009) (test of negligence and foreseeability)
+- *Saludaga v. FEU*, 576 Phil. 680 (2008) (a school cannot abdicate its duty on safety and security to a third party)
+- *Gilat Satellite Networks, Ltd. v. UCPB General Insurance Co., Inc.*, G.R. No. 189563, April 7, 2014 (effect of a breach of contract)
+
+---
+
+## RATIO DECIDENDI
+
+1. **The cause of action rests on the enrollment contract.** The complaint was based on the school's breach of its contractual obligation to keep students safe during a required school activity. The municipality was not a party to that contract, so it was not an indispensable party. At most it was a necessary party, and its absence did not bar the case.
+2. **A school owes students a safe environment.** Accepting a student for enrollment creates a contract. The school has an implicit, "built-in" obligation to provide a safe atmosphere, one with no constant threat to life and limb.
+3. **The clinic counted as part of the campus.** The course description named the clinic as the clerkship's base of operations. So the school owed the same duty there, and the students were under its protective and supervisory custody.
+4. **The school is not an insurer.** It may escape liability by proving that the breach was not due to its negligence.
+5. **The school failed that test.** It sent students to a building with no fire exits, alarms, emergency lights, or permits, and its officers did not inspect the building or the permits. The danger of fire was foreseeable. A prudent school would have inspected the premises and taken precautions.
+6. **Reliance on third parties was no defense.** The school's duty cannot be passed to the municipality. Even the stipulated 24-hour security was never shown to have been enforced.
+7. **Proof of the contract and its breach made the school liable.** In culpa contractual, proving the contract and the failure to comply is prima facie enough for relief. The BFP finding that the fire was accidental did not remove the school's negligence in housing students in an unsafe building.
+
+---
+
+## FALLO
+
+> "WHEREFORE, in view of the foregoing, the Court resolves to DENY the petition for review on certiorari and AFFIRM the Court of Appeals' Decision and Resolution."
+
+(The CA decision, as described at the start of the SC decision, reversed the RTC and remanded the case to the RTC for reception of evidence on the amount of damages.)
+
+---
+
+## REVIEW NOTES: Liability of the School
+
+**The rule.** A school is liable to its students for breach of the enrollment contract if it fails to exercise due diligence to keep them safe during required school activities. The obligation extends to off-campus sites that the school designates as part of its program. The school cannot be an insurer, but it must prove that it was not negligent.
+
+**Basis of liability.** Culpa contractual. The plaintiff need prove only the contract and its breach, and the school then has to show diligence or a fortuitous event.
+
+**What defeated the school's defenses.**
+
+| Defense | Why it failed |
+|---|---|
+| The fire was accidental (BFP finding) | The school's negligence lay in housing students in a building without fire safety features, whatever started the fire |
+| No prior incident since the program began | The hazard of fire was foreseeable, and the school had accepted other precautions, such as iron grills against intrusion |
+| Student feedback showed the clinic was safe | The students trusted that the school had determined the place to be safe |
+| The municipality owned the clinic and provided security | The school's duty is non-delegable, and the security stipulation was never shown to be enforced |
+| The students were adults | The claim is contractual and does not depend on minority |
+
+**Connection to parental authority (reviewer's note).** The Court did not cite the Family Code. The following is my own note, from recollection, so please verify it. Arts. 218 and 219 of the Family Code give schools special parental authority over **minors** while under their supervision, instruction or custody, with solidary liability for damages caused by the minors' acts or omissions. That is a separate basis of liability from the one used here. In this case the students were of age, so the claim stood on the enrollment contract. The Court's phrase "protective and supervisory custody" is not a ruling on special parental authority.
+
+**Procedural point.** An indispensable party is one without whom no final determination can be made. A party that is merely interested in the outcome is a necessary party, and the court may proceed without it.
