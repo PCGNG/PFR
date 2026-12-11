@@ -1,0 +1,105 @@
+**Hebron v. Loyola**
+G.R. No. 168960, July 5, 2010, 637 Phil. 230 (First Division, Del Castillo, J.)
+
+**Topic:** Parental authority under the Family Code: effects of parental authority upon the property of the children (the parent as natural guardian and administrator of the child's inherited property)
+
+---
+
+## FACTS
+
+Januario and Remigia owned two parcels of land and had seven children, among them Conrado. Candida and the descendants of the deceased children, including Conrado's children, were entitled to shares in the properties. Amelia, who administered the lots, started withholding the shares of Candida and the heirs of Conrado. They sued Amelia for partition.
+
+Amelia admitted that they were heirs of Januario and Remigia and that the lots were left by them. Her defense was that Candida and the heirs of Conrado had relinquished their shares in consideration of the financial support extended to them by her mother, Encarnacion. She argued that Conrado's minor children's shares could be alienated by their mother, Victorina, in favor of Encarnacion.
+
+Conrado's children were minors at the time and inherited the lots by representation from their grandparents. The evidence did not show that Victorina obtained court permission for any conveyance or waiver of the minors' shares.
+
+---
+
+## ISSUE
+
+May a mother, as natural guardian of her minor children, validly relinquish, waive or convey the minors' undivided shares in inherited property without court approval?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Answer to the issue**
+
+> "The minor children of Conrado inherited by representation in the properties of their grandparents Remigia and Januario. These children, not their mother Victorina, were the co-owners of the inherited properties. Victorina had no authority or had acted beyond her powers in conveying, if she did indeed convey, to the petitioner's mother the undivided share of her minor children in the property involved in this case."
+
+**Doctrine: the natural guardian's power is administration, not disposition**
+
+> "'The powers given to her by the laws as the natural guardian covers only matters of administration and cannot include the power of disposition. She should have first secured the permission of the court before she alienated that portion of the property in question belonging to her minor children.'"
+> (Badillo v. Soromero, 236 Phil. 438 (1987); *see also* Nario v. Philippine American Life Ins. Co., 126 Phil. 793 (1967))
+
+**Prior rulings on sales by guardians without court approval**
+
+> "In a number of cases, where the guardians, mothers or grandmothers, did not seek court approval of the sale of properties of their wards, minor children, the Court declared the sales void."
+> (*citing* Laforga v. Laforga, 22 Phil. 374 (1912); Ledesma Hermanos v. Castro, 55 Phil. 136 (1930); Inton v. Quintana, 81 Phil. 97 (1948))
+
+**Provisions of law cited by the Court**
+
+> "Art. 980 of the Civil Code states: 'The children of the deceased shall always inherit from him in their own right, dividing the inheritance in equal shares.'"
+
+> "Art. 981. Should children of the deceased and the descendants of other children who are dead, survive, the former shall inherit in their own right, and the latter by right of representation."
+
+> "Section 1. Burden of Proof.- Burden of proof is the duty of a party to present evidence on the facts in issue necessary to establish his claim or defense by the amount of evidence required by law." (Rule 131, Rules of Court)
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. Conrado's children are co-owners in their own right**
+
+> "The minor children of Conrado inherited by representation in the properties of their grandparents Remigia and Januario. These children, not their mother Victorina, were the co-owners of the inherited properties."
+
+**2. Victorina lacked capacity to relinquish her children's shares**
+
+> "Although the CA inaccurately cited Articles 321 and 323 of the Civil Code, its conclusion that Victorina had no capacity to relinquish her children's shares in the inherited properties was, nevertheless, correct."
+
+**3. The relinquishment was not proven (burden of proof on Hebron)**
+
+> "The defense of petitioner is that Candida and the heirs of Conrado have waived or sold their shares in the subject properties. This alleged fact is denied by the respondents. Hence, this is the fact that is at issue and this alleged fact has to be proven by petitioner, who is the one who raised the said alleged fact. The burden of proof of the defense of waiver or sale is on petitioner."
+
+> "Absent a preponderance of evidence on the fact in issue of relinquishment of shares, then Candida and the heirs of Conrado, as admitted heirs of Remigia and Januario, are entitled to their shares in the two subject properties."
+
+**4. Admissions need no proof**
+
+> "'An admission, verbal or written, made by a party in the course of the proceedings in the same case, does not require proof.'" (Rule 130, Sec. 4, Rules of Court)
+
+---
+
+## FALLO (verbatim)
+
+> "WHEREFORE the petition for review is DENIED. The February 22, 2005 Decision and the July 7, 2005 Resolution of the Court of Appeals in CA-G.R. CV. No. 64105 are AFFIRMED.
+>
+> Costs against petitioner.
+>
+> SO ORDERED."
+
+---
+
+## EFFECT OF PARENTAL AUTHORITY UPON THE PROPERTY OF CHILDREN
+
+The table below states what the Court actually said.
+
+| Point | What the Court said |
+|---|---|
+| **Who owns the child's inherited property** | The children. "These children, not their mother... were the co-owners of the inherited properties." |
+| **Source of the minors' property here** | Inheritance by representation from their grandparents, which came to them by gratuitous succession. The Court did not classify it as adventitious or profectitious. |
+| **Extent of the parent's power as natural guardian** | "[O]nly matters of administration and cannot include the power of disposition." |
+| **Requirement for alienation** | Court permission: the parent "should have first secured the permission of the court before she alienated" the minors' property. |
+| **Effect of alienation, waiver or relinquishment without court approval** | Victorina "had no authority or had acted beyond her powers." The Court noted that it has declared such sales void. |
+| **Parent's consent to relinquish a minor's share as payment of support** | Ineffective. Alleged financial assistance from Encarnacion to the heirs did not operate as a waiver or sale of the minors' shares, and Hebron failed to prove one. |
+
+*Note: The decision does not cite or discuss Arts. 225–227 of the Family Code, nor does it classify the minors' property as adventitious (ordinary or extraordinary) or profectitious. The Court cited only Arts. 980 and 981 of the Civil Code and mentioned that the CA "inaccurately cited Articles 321 and 323 of the Civil Code." Its doctrine rests on Badillo v. Soromero and Nario v. Philippine American Life Ins. Co. This brief therefore cannot give a verbatim ruling from the Court on the classification of a child's property. The classification, and the rules on the child's property under Arts. 225–227, would have to come from the Family Code and commentaries. Check those provisions directly, or I can summarize them separately and label them as not part of this ruling.*
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Minor children inherit in their own right or by representation, and they, not their parent, are the co-owners of the inherited property.
+2. A parent, as natural guardian, has the power of administration over the child's property but not the power of disposition.
+3. Alienating, waiving or relinquishing a minor's share in property requires prior court permission. Without it, the parent acts beyond her powers, and sales made by guardians without court approval have been declared void.
+4. A party who raises waiver or sale as an affirmative defense bears the burden of proving it by preponderance of evidence (Rule 131, Sec. 1). Failing that, the heirs are entitled to their shares.
+5. Admissions made in the same case do not require proof (Rule 130, Sec. 4).
