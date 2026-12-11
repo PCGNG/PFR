@@ -1,0 +1,148 @@
+**Landingin v. Republic of the Philippines**
+G.R. No. 164948, June 27, 2006, 493 SCRA 415, 526 Phil. 365 (First Division, Callejo, Sr., J.)
+
+**Topic:** Parental authority under the Family Code: termination of the biological parent's parental authority through adoption, abandonment, and the consent of the biological parent (R.A. No. 8552)
+
+---
+
+## FACTS
+
+Diwata, a US citizen of Filipino parentage living in Guam, petitioned the RTC to adopt Elaine, Elma and Eugene, her deceased brother Manuel's minor children by Amelia. Diwata was a 57-year-old widow working part-time as a restaurant server.
+
+After Manuel died, Amelia left the children with their paternal grandmother and went to work in Italy. She entered a live-in relationship there and had a son. After the grandmother died, a cousin became the children's temporary guardian.
+
+Diwata alleged that Amelia had abandoned the children and no longer communicated with them or her in-laws. At trial she relied solely on her own testimony and Elaine's, which she offered to prove that Amelia had abandoned the children. She did not submit Amelia's written consent to the adoption and did not present Amelia as a witness. The DSWD social worker's report said Amelia had voluntarily consented to the adoption during an interview, when Amelia was in the Philippines on a three-week vacation. Diwata did not present the social worker or offer the report in evidence.
+
+The same report showed that Amelia had left because of financial constraints, still consulted with Elaine on serious personal problems, and sent monthly financial support, though a minimal amount compared to what the paternal relatives gave. The RTC granted the adoption. The CA reversed it, and Diwata went to the SC.
+
+---
+
+## ISSUE
+
+Can a decree of adoption, which severs the legal ties and parental authority of the biological mother over her children, be granted without the biological mother's written consent, on the claim that she abandoned the children by working abroad? What must be shown to dispense with that consent?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Answer to the issue**
+
+> "Clearly, the written consent of the biological parents is indispensable for the validity of a decree of adoption. Indeed, the natural right of a parent to his child requires that his consent must be obtained before his parental rights and duties may be terminated and re-established in adoptive parents. In this case, petitioner failed to submit the written consent of Amelia Ramos to the adoption."
+
+**Section 9, R.A. No. 8552 (Domestic Adoption Act of 1998)**
+
+> "Sec. 9. Whose Consent is Necessary to the Adoption. - After being properly counseled and informed of his/her right to give or withhold his/her approval of the adoption, the written consent of the following to the adoption is hereby required:
+>
+> (a) The adoptee, if ten (10) years of age or over;
+>
+> (b) The biological parent(s) of the child, if known, or the legal guardian, or the proper government instrumentality which has legal custody of the child;
+>
+> (c) The legitimate and adopted sons/daughters, ten (10) years of age or over, of the adopter(s) and adoptee, if any;
+>
+> (d) The illegitimate sons/daughters, ten (10) years of age or over, of the adopter, if living with said adopter and the latter's souse, if any;
+>
+> (e) The spouse, if any, of the person adopting or to be adopted."
+
+**Purpose of the consent requirement**
+
+> "The general requirement of consent and notice to the natural parents is intended to protect the natural parental relationship from unwarranted interference by interlopers, and to insure the opportunity to safeguard the best interests of the child in the manner of the proposed adoption."
+> (*citing* Re Adoption of Cannon, 243 Iowa 828, 53 N.W.2d 877)
+
+**Adoption requires due regard to the natural rights of parents**
+
+> "However, in *Cang v. Court of Appeals,* the Court also ruled that the liberality with which this Court treats matters leading to adoption insofar as it carries out the beneficent purposes of the law to ensure the rights and privileges of the adopted child arising therefrom, ever mindful that the paramount consideration is the overall benefit and interest of the adopted child, should be understood in its proper context and perspective. The Court's position should not be misconstrued or misinterpreted as to extend to inferences beyond the contemplation of law and jurisprudence. Thus, the discretion to approve adoption proceedings is not to be anchored solely on best interests of the child but likewise, with due regard to the natural rights of the parents over the child."
+> (Cang v. Court of Appeals, G.R. No. 105308, September 25, 1998, 296 SCRA 128)
+
+**Abandonment: when consent may be dispensed with**
+
+> "Ordinarily, abandonment by a parent to justify the adoption of his child without his consent, is a conduct which evinces a settled purpose to forego all parental duties. The term means neglect and refusal to perform the filial and legal obligations of love and support. If a parent withholds presence, love, care, the opportunity to display filial affection, and neglects to lend support and maintenance, the parent, in effect, abandons the child."
+
+> "Merely permitting the child to remain for a time undisturbed in the care of others is not such an abandonment. To dispense with the requirement of consent, the abandonment must be shown to have existed at the time of adoption."
+
+**Effect of adoption on the biological parent's parental authority (R.A. No. 8552, Sec. 16)**
+
+> "Let it be emphasized, nevertheless, that the adoption of the minors herein will have the effect of severing all legal ties between the biological mother, Amelia, and the adoptees, and that the same shall then be vested on the adopter. It would thus be against the spirit of the law if financial consideration were to be the paramount consideration in deciding whether to deprive a person of parental authority over his/her children. More proof has to be adduced that Amelia has emotionally abandoned the children, and that the latter will not miss her guidance and counsel if they are given to an adopting parent. Again, it is the best interest of the child that takes precedence in adoption."
+> (R.A. No. 8552, Sec. 16; Cang v. Court of Appeals)
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. The written consent of the biological mother was lacking and could have been easily obtained**
+
+> "We note that in her Report, Pagbilao declared that she was able to interview Amelia Ramos who arrived in the Philippines with her son, John Mario in May 2002. If said Amelia Ramos was in the Philippines and Pagbilao was able to interview her, it is incredible that the latter would not require Amelia Ramos to execute a Written Consent to the adoption of her minor children. Neither did the petitioner bother to present Amelia Ramos as witness in support of the petition."
+
+**2. If abandonment was claimed, the legal guardian's written consent should have been submitted**
+
+> "Petitioner's contention must be rejected. When she filed her petition with the trial court, Rep. Act No. 8552 was already in effect. Section 9 thereof provides that if the written consent of the biological parents cannot be obtained, the written consent of the legal guardian of the minors will suffice. If, as claimed by petitioner, that the biological mother of the minors had indeed abandoned them, she should, thus have adduced the written consent of their legal guardian."
+
+**3. Abandonment was not established**
+
+> "In this case, petitioner relied solely on her testimony and that of Elaine Ramos to prove her claim that Amelia Ramos had abandoned her children."
+
+> "Thus, when Amelia left for Italy, she had not intended to abandon her children, or to permanently sever their mother-child relationship. She was merely impelled to leave the country by financial constraints. Yet, even while abroad, she did not surrender or relinquish entirely her motherly obligations of rearing the children to her now deceased mother-in-law, for, as claimed by Elaine herself, she consulted her mother, Amelia, for serious personal problems. Likewise, Amelia continues to send financial support to the children, though in minimal amounts as compared to what her affluent in-laws provide."
+> (*quoting* the DSWD Home Study Report, as quoted by the Court)
+
+**4. Documents not formally offered have no probative value (Rule 132, Sec. 34)**
+
+> "Section 34, Rule 132 of the Rules of Court provides that the Court shall consider no evidence which has not been formally offered. The purpose for which the evidence is offered must be specified. The offer of evidence is necessary because it is the duty of the Court to rest its findings of fact and its judgment only and strictly upon the evidence offered by the parties. Unless and until admitted by the court in evidence for the purpose or purposes for which such document is offered, the same is merely a scrap of paper barren of probative weight. Mere identification of documents and the markings thereof as exhibits do not confer any evidentiary weight on documents unless formally offered."
+> (*citing* Republic v. Sandiganbayan, G.R. Nos. 112708-09, March 29, 1996, 255 SCRA 438)
+
+> "Petitioner failed to offer in evidence Pagbilao's Report and of the Joint Affidavit of Consent purportedly executed by her children; the authenticity of which she, likewise, failed to prove."
+
+**5. The adopter's children's consent was inadmissible (Act No. 2103, Sec. 2)**
+
+> "As the alleged written consent of petitioner's legitimate children did not comply with the afore-cited law, the same can at best be treated by the Rules as a private document whose authenticity must be proved either by anyone who saw the document executed or written; or by evidence of the genuineness of the signature or handwriting of the makers."
+> (*citing* Rules of Court, Rule 132, Sec. 20)
+
+> "Since, in the instant case, no further proof was introduced by petitioner to authenticate the written consent of her legitimate children, the same is inadmissible in evidence."
+
+**6. The adopter's financial capacity**
+
+> "Since the primary consideration in adoption is the best interest of the child, it follows that the financial capacity of prospective parents should also be carefully evaluated and considered. Certainly, the adopter should be in a position to support the would-be adopted child or children, in keeping with the means of the family."
+
+> "Given these limited facts, it is indeed doubtful whether petitioner will be able to sufficiently handle the financial aspect of rearing the three children in the US. She only has a part-time job, and she is rather of age. While petitioner claims that she has the financial support and backing of her children and siblings, the OSG is correct in stating that the ability to support the adoptees is personal to the adopter, as adoption only creates a legal relation between the former and the latter."
+
+**7. Disposition**
+
+> "While the Court recognizes that petitioner has only the best of intentions for her nieces and nephew, there are legal infirmities that militate against reversing the ruling of the CA. In any case, petitioner is not prevented from filing a new petition for adoption of the herein minors."
+
+---
+
+## FALLO (verbatim)
+
+> "WHEREFORE, premises considered, the petition is hereby DENIED.
+>
+> SO ORDERED."
+
+---
+
+## TERMINATION OF A BIOLOGICAL PARENT'S PARENTAL AUTHORITY THROUGH ADOPTION
+
+The table below uses only the Court's own statements.
+
+| Point | What the Court said |
+|---|---|
+| **Effect of adoption on the biological parent's authority** | It "will have the effect of severing all legal ties between the biological mother... and the adoptees, and that the same shall then be vested on the adopter" (R.A. No. 8552, Sec. 16). |
+| **Consent needed to terminate it** | "[T]he natural right of a parent to his child requires that his consent must be obtained before his parental rights and duties may be terminated and re-established in adoptive parents." The written consent of the biological parents is "indispensable." |
+| **If the biological parent's consent cannot be obtained** | "[T]he written consent of the legal guardian of the minors will suffice" (Sec. 9). |
+| **When consent may be dispensed with** | Only upon abandonment, shown "to have existed at the time of adoption." It must be "a conduct which evinces a settled purpose to forego all parental duties." |
+| **What abandonment is** | "[N]eglect and refusal to perform the filial and legal obligations of love and support." A parent who "withholds presence, love, care, the opportunity to display filial affection, and neglects to lend support and maintenance... in effect, abandons the child." |
+| **What is not abandonment** | "Merely permitting the child to remain for a time undisturbed in the care of others." Leaving to work abroad out of financial constraints, while consulting with the child and sending minimal support, was not shown to be abandonment. |
+| **Weight of financial considerations** | Not paramount. It "would... be against the spirit of the law if financial consideration were to be the paramount consideration in deciding whether to deprive a person of parental authority over his/her children." |
+| **Standard** | The best interest of the child, "with due regard to the natural rights of the parents over the child." |
+
+*Note: The decision does not cite or discuss Arts. 229 and 232 of the Family Code or R.A. No. 7610, and does not address the grounds for suspension of parental authority. It deals with termination of the biological parent's authority through adoption, applying Secs. 9 and 16 of R.A. No. 8552. For the grounds for termination and suspension in Arts. 229 and 232 of the Family Code and R.A. No. 7610, check those provisions directly, as they are not part of this ruling.*
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Adoption severs all legal ties between the biological parent and the adoptee and vests parental authority in the adopter (R.A. No. 8552, Sec. 16).
+2. The written consent of the biological parents is indispensable to the validity of a decree of adoption (Sec. 9). If it cannot be obtained, the written consent of the legal guardian suffices.
+3. The requirement of consent protects the natural parental relationship from unwarranted interference by interlopers. The liberality of adoption laws does not extend to ignoring the natural rights of parents.
+4. Consent may be dispensed with only on proof of abandonment existing at the time of adoption. Abandonment means a settled purpose to forego all parental duties, shown by neglect and refusal to perform the filial and legal obligations of love and support.
+5. Leaving the children with relatives to work abroad out of financial need, while keeping some contact and sending support, is not abandonment. Letting a child stay undisturbed in the care of others is not abandonment.
+6. Financial inadequacy is not the paramount consideration in depriving a parent of parental authority.
+7. Evidence not formally offered has no probative weight (Rule 132, Sec. 34). A document notarized abroad that does not satisfy Act No. 2103, Sec. 2 is a mere private document whose authenticity must be proved.
+8. The adopter must herself be able to provide support in keeping with the means of the family. The ability to support is personal to the adopter.
