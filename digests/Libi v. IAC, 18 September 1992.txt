@@ -1,0 +1,145 @@
+**Libi v. Intermediate Appellate Court**
+G.R. No. 70890, September 18, 1992 (En Banc, Regalado, J.)
+
+**Topic:** Parental authority and custody under the Family Code (effects of parental authority upon the persons of the children; civil liability of parents for the acts of their minor children; Arts. 219–221)
+
+---
+
+## FACTS
+
+Wendell, a minor between 18 and 19 years old, lived with his parents, the Spouses Libi. He and Julie Ann were sweethearts for more than two years until Julie Ann broke up with him, finding him sadistic and irresponsible. Wendell pestered her with demands for reconciliation and threatened her when she refused.
+
+Wendell and Julie Ann were both found dead, each from a single gunshot wound from a revolver licensed in the name of Cresencio Libi, Wendell's father. The gun was recovered inside Julie Ann's family residence. No one witnessed the shooting. The evidence pointed to Wendell as the assailant, motivated by revenge for her rejection.
+
+Amelia, Wendell's mother, testified that Cresencio kept the gun in a safety deposit box in a bedroom drawer. Each parent held a key, and Amelia kept hers in her bag. Wendell knew these facts. The parents had never seen Wendell take or use the gun, but on the night of the incident it was no longer in the box. A photograph showed Wendell, with a handwritten dedication to Julie Ann, holding a revolver. The parents did not know that Wendell worked as an informer for the Constabulary Anti-Narcotics Unit.
+
+Julie Ann's parents, the Gotiongs, sued the Spouses Libi for damages under Art. 2180 of the Civil Code. The Libis argued that they had exercised the diligence of a good father of a family. The trial court dismissed the complaint, but the IAC reversed it and held the Libis liable. The IAC described their liability as subsidiary.
+
+---
+
+## ISSUE
+
+Are the parents of a minor who is over 18 but below 21 and living with them civilly liable for the damage caused by his act, whether a crime or a quasi-delict, by virtue of their parental authority over his person? Is that liability primary or subsidiary, and does the defense of diligence of a good father of a family apply?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Answer to the issue**
+
+> "Under the foregoing considerations, therefore, we hereby rule that the parents are and should be held primarily liable for the civil liability arising from criminal offenses committed by their minor children under their legal authority or control, or who live in their company, unless it is proven that the former acted with the diligence of a good father of a family to prevent such damages. That primary liability is premised on the provisions of Article 101 of the Revised Penal Code with respect to damages *ex delicto* caused by their children 9 years of age or under, or over 9 but under 15 years of age who acted without discernment; and, with regard to their children over 9 but under 15 years of age who acted with discernment, or 15 years or over but under 21 years of age, such primary liability shall be imposed pursuant to Article 2180 of the Civil Code."
+
+**Art. 2180, Civil Code (as quoted by the Court)**
+
+> "'The father, and in case of his death or incapacity, the mother, are responsible for the damages caused by their minor children who live in their company.'"
+
+> "[T]he last paragraph of Article 2180 provides that '(t)he responsibility treated of in this article shall cease when the persons herein mentioned prove that they observed all the diligence of a good father of a family to prevent damages.'"
+
+**Art. 101, Revised Penal Code**
+
+> "'ARTICLE 101. Rules regarding civil liability in certain cases. —
+>
+> x x x
+>
+> First. In cases of subdivisions . . . 2, and 3 of Article 12, the civil liability for acts committed by . . . a person under nine years of age, or by one over nine but under fifteen years of age, who has acted without discernment, shall devolve upon those having such person under their legal authority or control, unless it appears that there was no fault or negligence on their part.'"
+
+> "Should there be no person having such . . . minor under his authority, legal guardianship or control, or if such person be insolvent, said . . . minor shall respond with (his) own property, excepting property exempt from execution, in accordance with civil law."
+
+**Arts. 2182 and 2194, Civil Code**
+
+> "Article 2182 of the Civil Code states that '(i)f the minor causing damage has no parents or guardian, the minor . . . shall be answerable with his own property in an action against him where a guardian *ad litem* shall be appointed.'"
+
+> "[I]f we apply Article 2194 of said code which provides for solidary liability of joint tortfeasors, the persons responsible for the act or omission, in this case the minor and the father and, in case of his death of incapacity, the mother, are solidarily liable."
+
+**Family Code, Art. 221 (as quoted in the Court's footnote, citing E.O. No. 209, as amended by E.O. No. 227)**
+
+> "Parents and other persons exercising parental authority shall be civilly liable for the injuries and damages caused by the act or omissions of their unemancipated children living in their company and under their parental authority subject to the appropriate defenses provided by law."
+
+**Who bears the liability under the Civil Code, the Child and Youth Welfare Code and the Family Code**
+
+> "Under said Article 2180, the enforcement of such liability shall be effected against the father and, in case of his death or incapacity, the mother. This was amplified by the Child and Youth Welfare Code which provides that the same shall devolve upon the father and, in case of his death or incapacity, upon the mother or, in case of her death or incapacity, upon the guardian, but the liability may also be voluntarily assumed by a relative or family friend of the youthful offender. However, under the Family Code, this civil liability is now, without such alternative qualification, the responsibility of the parents and those who exercise parental authority over the minor offender. For civil liability arising from quasi-delicts committed by minors, the same rules shall apply in accordance with Articles 2180 and 2182 of the Civil Code, as so modified."
+> (*citing* Art. 201, P.D. No. 603)
+
+**Art. 236, Family Code (as amended by R.A. No. 6809), as cited in the Court's footnote**
+
+> "While R.A. No. 6809 amended Art. 234 of the Family Code to provide that majority commences at the age of 18 years, Art. 236 thereof, as likewise amended, states that '(n)othing in this Code shall be construed to derogate from the duty or responsibility of parents and guardians for children and wards below twenty-one years of age mentioned in the second and third paragraphs of Article 2180 of the Civil Code.'"
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. The Court's concern: primary or subsidiary liability, and the availability of the good-father defense**
+
+> "Now, we do not have any objection to the doctrinal rule holding, the parents liable, but the categorization of their liability as being subsidiary, and not primary, in nature requires a hard second look considering previous decisions of this court on the matter which warrant comparative analyses. Our concern stems from our readings that if the liability of the parents for crimes or quasi-delicts of their minor children is subsidiary, then the parents can neither invoke nor be absolved of civil liability on the defense that they acted with the diligence of a good father of a family to prevent damages. On the other hand, if such liability imputed to the parents is considered direct and primary, that diligence would constitute a valid and substantial defense."
+
+**2. Liability for quasi-delicts is primary, not subsidiary**
+
+> "We believe that the civil liability of parents for quasi-delicts of their minor children, as contemplated in Article 2180 of the Civil Code, is primary and not subsidiary. In fact, if we apply Article 2194 of said code which provides for solidary liability of joint tortfeasors, the persons responsible for the act or omission, in this case the minor and the father and, in case of his death of incapacity, the mother, are solidarily liable. Accordingly, such parental liability is primary and not subsidiary, hence the last paragraph of Article 2180 provides that '(t)he responsibility treated of in this article shall cease when the persons herein mentioned prove that they observed all the diligence of a good father of a family to prevent damages.'"
+
+**3. Liability for felonies is likewise primary**
+
+> "We are also persuaded that the liability of the parents for felonies committed by their minor children is likewise primary, not subsidiary."
+
+> "Accordingly, just like the rule in Article 2180 of the Civil Code, under the foregoing provision the civil liability of the parents for crimes committed by their minor children is likewise direct and primary, and also subject to the defense of lack of fault or negligence on their part, that is, the exercise of the diligence of a good father of a family."
+
+**4. The minor answers with his own property only in the absence or insolvency of the parents**
+
+> "That in both quasi-delicts and crimes the parents primarily respond for such damages is buttressed by the corresponding provisions in both codes that the minor transgressor shall be answerable or shall respond with his own property only in the absence or in case of insolvency of the former."
+
+**5. Subsidiary liability under the Revised Penal Code is limited to specified persons**
+
+> "It bears stressing, however, that the Revised Penal Code provides for subsidiary liability only for persons causing damages under the compulsion of irresistible force or under the impulse of an uncontrollable fear; innkeepers, tavernkeepers and proprietors of establishments; employers, teachers, persons and corporations engaged in industry; and principals, accomplices and accessories for the unpaid civil liability of their co-accused in the other classes."
+
+**6. The respondent court's reliance on *Fuellas v. Cadano* was inaccurate**
+
+> "Also, coming back to respondent court's reliance on Fuellas in its decision in the present case, it is not exactly accurate to say that Fuellas provided for subsidiary liability of the parents therein. A careful scrutiny shows that what respondent court quoted verbatim in its decision now on appeal in the present case, and which it attributed to Fuellas, was the syllabus on the law report of said case which spoke of 'subsidiary' liability. However, such categorization does not specifically appear in the text of the decision in Fuellas."
+
+**7. The parents failed to exercise the diligence of a good father of a family**
+
+> "The diligence of a good father of a family required by law in a parent and child relationship consists, to a large extent, of the instruction and supervision of the child. Petitioners were gravely remiss in their duties as parents in not diligently supervising the activities of their son, despite his minority and immaturity, so much so that it was only at the time of Wendell's death that they allegedly discovered that he was a CANU agent and that Cresencio's gun was missing from the safety deposit box. Both parents were sadly wanting in their duty and responsibility in monitoring and knowing the activities of their children who, for all they know, may be engaged in dangerous work such as being drug informers, or even drug users."
+
+> "We, accordingly, cannot but entertain serious doubts that petitioner spouses had really been exercising the diligence of a good father of a family by safely locking the fatal gun away. Wendell could not have gotten hold thereof unless one of the keys to the safety deposit box was negligently left lying around or he had free access to the bag of his mother where the other key was."
+
+**8. Application to this case**
+
+> "In the case at bar, whether the death of the hapless Julie Ann Gotiong was caused by a felony or a quasi-delict committed by Wendell Libi, respondent court did not err in holding petitioners liable for damages arising therefrom. Subject to the preceding modifications of the premises relied upon by it therefor and on the bases of the legal imperatives herein explained, we conjoin in its findings that said petitioners failed to duly exercise the requisite *diligentissimi patris familias* to prevent such damages."
+
+---
+
+## FALLO (verbatim)
+
+> "ACCORDINGLY, the instant Petition is DENIED and the assailed judgment of Respondent Court of Appeals is hereby AFFIRMED, with costs against petitioners.
+>
+> SO ORDERED."
+
+---
+
+## CIVIL LIABILITY OF PARENTS FOR ACTS OF THEIR MINOR CHILDREN
+
+The table below uses only the Court's own statements.
+
+| Child's age and circumstance | Governing provision (per the Court) | Nature of parents' liability |
+|---|---|---|
+| 9 years or under, or over 9 but under 15 who acted **without discernment** (crime) | Art. 101, Revised Penal Code | Primary and direct, subject to the defense of no fault or negligence ("diligence of a good father of a family"). |
+| Over 9 but under 15 who acted **with discernment**, or 15 or over but under 21 (crime) | Art. 2180, Civil Code | Primary and direct, subject to the same defense. |
+| Quasi-delict by a minor | Arts. 2180, 2182 and 2194, Civil Code | Primary. The minor and the parent are solidarily liable. The parents are relieved on proof of diligence. |
+| Minor has no parents or guardian, or the parent is insolvent | Art. 2182, Civil Code; Art. 101, RPC (third paragraph) | The minor answers with his own property. |
+| Under the Family Code | Art. 221 (cited in a footnote); Art. 236 | Parents and others exercising parental authority are civilly liable for the injuries and damages caused by their unemancipated children living in their company and under their parental authority, "subject to the appropriate defenses provided by law." Art. 236 preserves the responsibility of parents for children below 21 under Art. 2180 even though majority now begins at 18. |
+
+**Who enforces liability:** under Art. 2180, "the father and, in case of his death or incapacity, the mother"; under the Child and Youth Welfare Code, the father, then the mother, then the guardian (with possible voluntary assumption by a relative or family friend); under the Family Code, "the parents and those who exercise parental authority over the minor offender."
+
+**Defense:** proof that the parents "observed all the diligence of a good father of a family to prevent damages." This diligence "consists, to a large extent, of the instruction and supervision of the child."
+
+*Note: The Court did not cite or discuss Arts. 219 and 220 of the Family Code. Of the Family Code provisions you asked about, it cited only Art. 221, in a footnote, and Art. 236 (as amended by R.A. No. 6809). Its basis is mainly Arts. 2180, 2182 and 2194 of the Civil Code and Art. 101 of the Revised Penal Code. The case was decided under the Civil Code and Revised Penal Code, with the Family Code referenced as modifying who bears the liability.*
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Parents are primarily liable for the civil liability arising from crimes committed by their minor children who are under their legal authority or control or live in their company. The liability is direct and primary, not subsidiary.
+2. The same rule applies to quasi-delicts of minors under Art. 2180 of the Civil Code. The minor and the parent are solidarily liable under Art. 2194.
+3. Parents may defeat the liability by proving the "diligence of a good father of a family to prevent such damages."
+4. That diligence consists, to a large extent, of the instruction and supervision of the child. Failing to supervise a minor's activities, and failing to keep a dangerous weapon from his reach, is a lack of diligence.
+5. The minor answers with his own property only where he has no parents or guardian, or they are insolvent (Art. 2182, Civil Code; Art. 101, RPC).
+6. Under the Family Code, the liability is the responsibility of "the parents and those who exercise parental authority over the minor offender" (Art. 221). Art. 236 preserves parental responsibility under Art. 2180 for children below 21, even though majority begins at 18.
+7. Subsidiary liability under the Revised Penal Code is limited to persons causing damage under irresistible force or uncontrollable fear, innkeepers and similar proprietors, employers, teachers and persons engaged in industry, and principals, accomplices and accessories as to their co-accused.
