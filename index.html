@@ -351,7 +351,7 @@
       fill: var(--bookmark-blue);
     }
 
-    /* Column 2: Overview (Parchment Card) */
+    /* Column 2: Overview (Parchment Card & Embedded PDF Viewer) */
     .overview-container {
       background-color: #0b111c;
       padding: 12px;
@@ -380,6 +380,15 @@
     }
     .parchment-sheet em {
       font-style: italic;
+    }
+
+    /* Embedded PDF Frame */
+    .pdf-viewer-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 8px;
+      background: #1e293b;
     }
 
     /* Subtopic Divider (---) */
@@ -476,14 +485,14 @@
       background: transparent;
       border: 1px solid var(--border-line);
       color: var(--text-muted);
-      font-size: 0.90rem;
+      font-size: 0.88rem;
       font-weight: 600;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 4px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       text-transform: none;
       white-space: nowrap;
     }
@@ -505,9 +514,24 @@
       color: var(--accent-pink);
       border-color: rgba(244, 114, 182, 0.35);
     }
-    .btn-pdf-toggle:hover {
+    .btn-pdf-toggle:hover:not(:disabled) {
       background: rgba(244, 114, 182, 0.15);
       border-color: var(--accent-pink);
+      color: #fff;
+    }
+    .btn-pdf-toggle.active-pdf {
+      background: rgba(244, 114, 182, 0.25);
+      border-color: var(--accent-pink);
+      color: #fff;
+    }
+
+    .btn-pdf-newtab {
+      color: #c084fc;
+      border-color: rgba(192, 132, 252, 0.35);
+    }
+    .btn-pdf-newtab:hover:not(:disabled) {
+      background: rgba(192, 132, 252, 0.15);
+      border-color: #c084fc;
       color: #fff;
     }
 
@@ -697,13 +721,14 @@
       <div class="pane-content" id="syllabusTree">Loading syllabus...</div>
     </section>
 
-    <!-- Col 2: Middle Pane (Topic Overview & Open PDF in New Tab) -->
+    <!-- Col 2: Middle Pane (Topic Overview, Inline PDF Toggle, & Open in New Tab) -->
     <section class="pane-card">
       <div class="pane-titlebar">
         <span style="white-space: nowrap;">• Overview</span>
-        <span style="color: var(--accent-yellow); font-size: 0.92rem; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="activeSubtopicLabel">OUTLINE</span>
+        <span style="color: var(--accent-yellow); font-size: 0.90rem; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="activeSubtopicLabel">OUTLINE</span>
         <div class="pane-actions">
-          <button class="btn-pane-action btn-pdf-toggle" id="btnOpenPdf" title="Open subtopic PDF in a new browser tab">📄 Open PDF ↗</button>
+          <button class="btn-pane-action btn-pdf-toggle" id="btnTogglePdf" title="Toggle inline PDF viewer inside this pane">📄 View PDF</button>
+          <button class="btn-pane-action btn-pdf-newtab" id="btnOpenPdfTab" title="Open subtopic PDF in a new browser tab">↗ New Tab</button>
           <button class="btn-pane-action btn-read-toggle" id="btnMarkOverviewRead">Mark as Read</button>
         </div>
       </div>
@@ -739,6 +764,7 @@
     let flattenedCases = [];
     let flattenedSubtopics = [];
     let allCollapsed = false;
+    let isPdfMode = false;
     let postitMode = 'case'; // 'case', 'topic', or 'global'
 
     const BOOKMARK_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
@@ -1436,33 +1462,53 @@
       return [...new Set(paths)];
     }
 
-    async function openSubtopicPdfInNewTab() {
-      if (!currentSubtopicItem) return;
-      const btn = document.getElementById('btnOpenPdf');
-      const candidates = getPdfCandidatePaths(currentSubtopicItem);
-      if (candidates.length === 0) return;
-
-      const originalLabel = btn.textContent;
-      btn.textContent = '⏳ Finding PDF...';
-      btn.disabled = true;
-
-      let validUrl = null;
+    async function resolveSubtopicPdfUrl(subtopic) {
+      const candidates = getPdfCandidatePaths(subtopic);
       for (const path of candidates) {
         const encoded = encodeURI(path);
         try {
           const check = await fetch(encoded, { method: 'HEAD' });
           if (check.ok) {
-            validUrl = encoded;
-            break;
+            return { url: encoded, candidates };
           }
         } catch (e) {}
       }
+      return { url: null, candidates };
+    }
 
-      btn.textContent = originalLabel;
-      btn.disabled = false;
+    function updatePdfToggleButton() {
+      const btn = document.getElementById('btnTogglePdf');
+      const tabBtn = document.getElementById('btnOpenPdfTab');
+      if (!currentSubtopicItem) {
+        btn.style.display = 'none';
+        tabBtn.style.display = 'none';
+        return;
+      }
+      btn.style.display = 'inline-flex';
+      tabBtn.style.display = 'inline-flex';
+      if (isPdfMode) {
+        btn.classList.add('active-pdf');
+        btn.textContent = '📝 View Overview';
+      } else {
+        btn.classList.remove('active-pdf');
+        btn.textContent = '📄 View PDF';
+      }
+    }
 
-      if (validUrl) {
-        window.open(validUrl, '_blank', 'noopener');
+    async function openSubtopicPdfInNewTab() {
+      if (!currentSubtopicItem) return;
+      const tabBtn = document.getElementById('btnOpenPdfTab');
+      const originalLabel = tabBtn.textContent;
+      tabBtn.textContent = '⏳ Opening...';
+      tabBtn.disabled = true;
+
+      const { url } = await resolveSubtopicPdfUrl(currentSubtopicItem);
+
+      tabBtn.textContent = originalLabel;
+      tabBtn.disabled = false;
+
+      if (url) {
+        window.open(url, '_blank', 'noopener');
       } else {
         const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title.replace(/;/g, '')) + '.pdf';
         alert(`PDF not found in the PDFs/ folder.\n\nSave your PDF inside PDFs/ as:\n${suggestedName}`);
@@ -1471,6 +1517,8 @@
 
     async function loadOverviewText(subtopic) {
       currentSubtopicItem = subtopic;
+      isPdfMode = false;
+      updatePdfToggleButton();
 
       const subKey = subtopic.subtopic_id || subtopic.subtopic_title;
       updateOverviewReadButton(subKey);
@@ -1493,6 +1541,35 @@
       const container = document.getElementById('overviewContainer');
       if (!currentSubtopicItem) return;
 
+      // Mode 1: Inline PDF Viewer inside Middle Pane
+      if (isPdfMode) {
+        container.innerHTML = `<div class="parchment-sheet">Loading PDF...</div>`;
+        const { url, candidates } = await resolveSubtopicPdfUrl(currentSubtopicItem);
+
+        if (!url) {
+          const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title.replace(/;/g, '')) + '.pdf';
+          container.innerHTML = `
+            <div class="parchment-sheet" style="color:#64748b; text-align:left;">
+              <strong style="color:#ef4444;">PDF not found in the PDFs/ folder.</strong><br><br>
+              Save your PDF inside the <code>PDFs/</code> folder using this clean filename (special characters removed):<br>
+              <code style="background:#e2e8f0; padding:3px 6px; border-radius:4px; color:#0f172a;">${suggestedName}</code><br><br>
+              <small>Checked paths:<br>${candidates.map(p => '• ' + p).join('<br>')}</small>
+            </div>`;
+          return;
+        }
+
+        container.innerHTML = `
+          <iframe class="pdf-viewer-frame" src="${url}">
+            <div class="parchment-sheet">
+              Your browser cannot display embedded PDFs directly. 
+              <a href="${url}" target="_blank" style="color:#0369a1; font-weight:bold;">Click here to open the PDF in a new tab.</a>
+            </div>
+          </iframe>
+        `;
+        return;
+      }
+
+      // Mode 2: Text Overview
       container.innerHTML = `<div class="parchment-sheet" id="overviewDisplay">Loading outline...</div>`;
       const display = document.getElementById('overviewDisplay');
 
@@ -1669,7 +1746,14 @@
       }
     };
 
-    document.getElementById('btnOpenPdf').onclick = openSubtopicPdfInNewTab;
+    document.getElementById('btnTogglePdf').onclick = () => {
+      if (!currentSubtopicItem) return;
+      isPdfMode = !isPdfMode;
+      updatePdfToggleButton();
+      renderMiddlePaneContent();
+    };
+
+    document.getElementById('btnOpenPdfTab').onclick = openSubtopicPdfInNewTab;
 
     document.getElementById('btnMarkRead').onclick = () => {
       if (currentCaseItem) {
