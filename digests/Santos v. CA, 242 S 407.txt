@@ -1,0 +1,129 @@
+Let me get the full text.
+
+# CASE BRIEF
+
+**Santos, Sr. v. Court of Appeals and Spouses Bedia**
+G.R. No. 113054, March 16, 1995, 242 SCRA 407 (Third Division, Romero, J.)
+
+**Topic:** Parental authority and custody under the Family Code (substitute parental authority of grandparents; Art. 214)
+
+---
+
+## FACTS
+
+Santos, Sr., an army lieutenant, married Julia, a nurse. They had one son, Leouel Jr. From infancy, Leouel Jr. was in the care of his maternal grandparents, the Spouses Bedia, under an agreement between Santos, Sr. and Julia to place him in their temporary custody. The Bedias paid the hospital bills and the boy's support, because Santos, Sr. could not afford them.
+
+Julia left for the United States to work. Santos, Sr. did not know her whereabouts, and his efforts to locate her failed. The Bedias claimed that Julia sent them financial support for her son from abroad. There was no decree of legal separation, and Santos, Sr.'s attempt to annul the marriage on the ground of psychological incapacity had failed.
+
+When Leouel Jr. was three years old, Santos, Sr. visited the Bedia home with his two brothers and took the boy to his hometown without the Bedias' permission. The Bedias petitioned the RTC for custody. The RTC awarded custody to them in an ex parte hearing, and the CA affirmed. The CA found that Santos, Sr. was not depraved, a habitual drunkard or poor, but still found him unsuitable because:
+- he had shown little interest in the boy's welfare;
+- he had given no financial support;
+- the Bedias were well off;
+- as a soldier he might be unable to attend to the boy; and
+- the boy was sickly and asthmatic.
+
+Santos, Sr. argued before the SC that substitute parental authority of the grandparents under Art. 214 of the Family Code is inappropriate unless he is shown to be unfit and unsuitable.
+
+---
+
+## ISSUE
+
+Where the mother is abroad and her whereabouts are unknown, but the father is present, may the maternal grandparents exercise substitute parental authority and be awarded custody of the minor child under Art. 214 of the Family Code without proof that the father is unfit or unsuitable?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Answer to the issue**
+
+> "The issue to be resolved here boils down to who should properly be awarded custody of the minor Leouel Santos, Jr."
+
+> "Private respondents' attachment to the young boy whom they have reared for the past three years is understandable. Still and all, the law considers the natural love of a parent to outweigh that of the grandparents, such that only when the parent present is shown to be unfit or unsuitable may the grandparents exercise substitute parental authority, a fact which has not been proven here."
+
+**Joint parental authority; effect of absence or death of a parent; when substitute parental authority arises**
+
+> "The law vests on the father and mother joint parental authority over the persons of their common children. In case of absence or death of either parent, the parent present shall continue exercising parental authority. Only in case of the parents' death, absence or unsuitability may substitute parental authority be exercised by the surviving grandparent."
+> (Family Code, Arts. 211, 212 and 214, cited in footnotes 16, 17 and 18)
+
+**Nature of parental authority**
+
+> "The right of custody accorded to parents springs from the exercise of parental authority. Parental authority or *patria potestas* in Roman Law is the juridical institution whereby parents rightfully assume control and protection of their unemancipated children to the extent required by the latter's needs. It is a mass of rights and obligations which the law grants to parents for the purpose of the children's physical preservation and development, as well as the cultivation of their intellect and the education of their heart and senses. As regards parental authority, 'there is no power, but a task; no complex of rights, but a sum of duties; no sovereignty but a sacred trust for the welfare of the minor.'"
+> (*citing* Reyes v. Alvarez, 8 Phil. 732; Puig Peña, cited in Reyes and Puno, Outline of the Philippine Civil Law)
+
+**Parental authority is inalienable; waiver; temporary entrustment of custody**
+
+> "Parental authority and responsibility are inalienable and may not be transferred or renounced except in cases authorized by law. The right attached to parental authority, being purely personal, the law allows a waiver of parental authority only in cases of adoption, guardianship and surrender to a children's home or an orphan institution. When a parent entrusts the custody of a minor to another, such as a friend or godfather, even in a document, what is given is merely temporary custody and it does not constitute a renunciation of parental authority. Even if a definite renunciation is manifest, the law still disallows the same."
+> (Family Code, Arts. 210, 222-224, cited in footnotes 10 and 11; *citing* Celis v. Cafuir, 86 Phil. 555; Art. 313, Civil Code)
+
+**Parents as natural guardians; welfare of the child paramount**
+
+> "The father and mother, being the natural guardians of unemancipated children, are duty-bound and entitled to keep them in their custody and company. The child's welfare is always the paramount consideration in all questions concerning his care and custody."
+> (Family Code, Arts. 209 and 211, cited in footnote 14; Art. 8, P.D. 603, Child and Youth Welfare Code; *citing* Cervantes v. Fajardo, G.R. No. 79955, January 27, 1989, 169 SCRA 575; Unson v. Navarro, L-52242, November 17, 1980, 101 SCRA 182)
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. The parents' situation: the mother abroad, the father present**
+
+> "The situation obtaining in the case at bench is one where the mother of the minor Santos, Jr., is working in the United States while the father, petitioner Santos, Sr., is present. Not only are they physically apart but are also emotionally separated. There has been no decree of legal separation and petitioner's attempt to obtain an annulment of the marriage on the ground of psychological incapacity of his wife has failed."
+
+**2. The CA's grounds were insufficient to defeat the father's parental authority**
+
+> "We find the aforementioned considerations insufficient to defeat petitioner's parental authority and the concomitant right to have custody over the minor Leouel Santos, Jr., particularly since he has not been shown to be an unsuitable and unfit parent. Private respondents' demonstrated love and affection for the boy, notwithstanding, the legitimate father is still preferred over the grandparents. The latter's wealth is not a deciding factor, particularly because there is no proof that at the present time, petitioner is in no position to support the boy."
+> (*citing* Bacayo v. Calum, (CA) 53 O.G. 8607)
+
+**3. Past lack of support is not abandonment**
+
+> "The fact that he was unable to provide financial support for his minor son from birth up to over three years when he took the boy from his in-laws without permission, should not be sufficient reason to strip him of his permanent right to the child's custody. While petitioner's previous inattention is inexcusable and merits only the severest criticism, it cannot be construed as abandonment. His appeal of the unfavorable decision against him and his efforts to keep his only child in his custody may be regarded as serious efforts to rectify his past misdeeds. To award him custody would help enhance the bond between parent and son. It would also give the father a chance to prove his love for his son and for the son to experience the warmth and support which a father can give."
+
+**4. The father's being a soldier is no bar**
+
+> "His being a soldier is likewise no bar to allowing him custody over the boy. So many men in uniform who are assigned to different parts of the country in the service of the nation, are still the natural guardians of their children. It is not just to deprive our soldiers of authority, care and custody over their children merely because of the normal consequences of their duties and assignments, such as temporary separation from their families."
+
+**5. Trickery in taking the boy is not a ground to deprive him of custody**
+
+> "Petitioner's employment of trickery in spiriting away his boy from his in-laws, though unjustifiable, is likewise not a ground to wrest custody from him."
+
+**6. Grandparents' love is not incompatible with the father's right**
+
+> "The strong bonds of love and affection possessed by private respondents as grandparents should not be seen as incompatible with petitioner' right to custody over the child as a father. Moreover, who is to say whether the petitioner's financial standing may improve in the future?"
+
+---
+
+## FALLO (verbatim)
+
+> "WHEREFORE, the petition is GRANTED. The decision of the respondent Court of Appeals dated April 30, 1992 as well as its Resolution dated November 13, 1992 are hereby REVERSED and SET ASIDE. Custody over the minor Leouel Santos Jr. is awarded to his legitimate father, herein petitioner Leouel Santos, Sr.
+>
+> SO ORDERED."
+
+---
+
+## SUBSTITUTE PARENTAL AUTHORITY: WHEN APPLICABLE, WHO MAY EXERCISE, EXTENT
+
+The table below states what the Court actually said.
+
+| Point | What the Court said |
+|---|---|
+| **Rule while both parents are alive and present** | "The law vests on the father and mother joint parental authority over the persons of their common children." (Art. 211) |
+| **Absence or death of one parent** | "In case of absence or death of either parent, the parent present shall continue exercising parental authority." (Art. 212) |
+| **When substitute parental authority may arise (Art. 214)** | "Only in case of the parents' death, absence or unsuitability may substitute parental authority be exercised by the surviving grandparent." Applied to this case: "only when the parent present is shown to be unfit or unsuitable may the grandparents exercise substitute parental authority." |
+| **Who may exercise it here** | The surviving grandparents (Art. 214). The Court did not discuss the other persons in the Family Code's order of substitute authority. |
+| **Why substitute authority was not proper here** | The father was present and "has not been shown to be an unsuitable and unfit parent." The mother's absence in the US did not displace him, since the parent present continues exercising authority. |
+| **Insufficient grounds to show unfitness or unsuitability** | The grandparents' wealth and love, the father's past lack of support ("cannot be construed as abandonment"), his being a soldier, and his trickery in taking the boy. |
+| **Temporary entrustment of the child to grandparents** | "[W]hat is given is merely temporary custody and it does not constitute a renunciation of parental authority." |
+| **Whether parental authority can be waived** | "[I]nalienable and may not be transferred or renounced except in cases authorized by law": adoption, guardianship, and surrender to a children's home or orphan institution. |
+| **Standard** | "The child's welfare is always the paramount consideration," but the natural love of a parent is preferred over that of grandparents unless the parent present is unfit or unsuitable. |
+
+*Note: The Court cited Arts. 209, 210, 211, 212, 214 and 222-224 of the Family Code and Art. 8 of P.D. 603. It did not cite or discuss Arts. 216, 217 or 233 (the order of persons who may exercise substitute parental authority, and the extent of that authority). Check the Family Code text for those provisions. The Court gave the grandparents' rights only as the substitute authority under Art. 214. It did not otherwise define the extent of substitute authority.*
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Parental authority is joint over the common children. If either parent is absent or dead, the parent present continues to exercise it (Arts. 211 and 212).
+2. Substitute parental authority of the surviving grandparent arises only upon the parents' death, absence or unsuitability (Art. 214). Where one parent is present, the grandparents may exercise it only if that parent is shown to be unfit or unsuitable.
+3. The natural love of a parent outweighs that of grandparents. The legitimate father is preferred, and a grandparent's wealth and demonstrated affection are not deciding factors.
+4. Parental authority and responsibility are inalienable. A parent's temporary entrustment of the child to others is not a renunciation of authority, and waiver is allowed only in adoption, guardianship and surrender to a children's home or orphan institution.
+5. A parent's past neglect of support, his being a soldier assigned away from home, or his trickery in taking the child is not by itself unfitness or abandonment.
+6. The child's welfare is always the paramount consideration. It is weighed with the preference given to the parent present over the grandparents.
