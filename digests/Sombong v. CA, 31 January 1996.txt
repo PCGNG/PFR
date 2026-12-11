@@ -1,0 +1,100 @@
+**Sombong v. Court of Appeals**
+G.R. No. 111876, January 31, 1996, 322 Phil. 737; 253 SCRA 663 (First Division, Hermosisima, Jr., J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. **The SC did not decide whether the mother's parental authority was suspended or terminated.** It decided the case on identity of the child and the child's best interest, and cited Art. 231 of the Family Code only in passing. The RTC and CA discussed suspension and deprivation of parental authority in detail, so I include their reasoning in the facts. My notes on Arts. 228 to 232 are reviewer's notes from my own recollection and should be checked before use.*
+
+---
+
+## FACTS
+
+Johanna's infant daughter Arabella was confined at the Sir John Clinic. Johanna could not pay the ₱300 bill, so the clinic did not release the child. Johanna visited only after two years, berated the clinic owners, and resurfaced three years later to claim her. Dr. Ty, the clinic owner, said Arabella was turned over to a guardian in 1989.
+
+Meanwhile, in 1988, a different abandoned baby was taken in by Alviar, a relative of Dr. Ty, and her mother. The baby was baptized as Cristina Neri that same year.
+
+Johanna filed a petition for habeas corpus against Alviar, claiming Cristina was Arabella. At a confrontation before the NBI, neither Johanna nor Dr. Ty could say that Cristina was Arabella. Dr. Trono, Johanna's own witness, said that several babies were at the clinic and she could not tell which was given to the Alviars.
+
+The RTC granted the writ and found that Cristina was Arabella. It held that abandonment was no longer a ground under Art. 231 of the Family Code for separating a child under seven from the mother, and that Johanna's efforts to recover her child showed no culpable negligence.
+
+The CA reversed. It held that Johanna had not proven the identity of the child, that abandonment can fall under "culpable negligence" in Art. 231, and that the child's welfare lay with the Alviars. Johanna had no fixed income, no stable job, had separated from a man previously married to another woman, and planned to leave her other child with nuns and go abroad. Johanna appealed to the SC.
+
+---
+
+## ISSUE
+
+Is Johanna, who claims parental authority over a child she left at a clinic for years, entitled to recover custody by habeas corpus where the child's identity is not established and the child's welfare lies with the foster custodians?
+
+---
+
+## RULING
+
+**On the Family Code's authority to deprive parents of parental authority**
+
+> "Considering that the child's welfare is an all-important factor in custody cases, the Child and Youth Welfare Code unequivocally provides that in all questions regarding the care and custody, among others, of the child, his welfare shall be the paramount consideration. In the same vein, the Family Code authorizes the courts to, if the welfare of the child so demands, deprive the parents concerned of parental authority over the child or adopt such measures as may be proper under the circumstances."
+
+(The Court's footnote cites Article 231 of the Family Code for this statement.)
+
+**On the nature of custody cases**
+
+> "In passing on the writ in a child custody case, the court deals with a matter of an equitable nature. Not bound by any mere legal right of parent or guardian, the court gives his or her claim to the custody of the child due weight as a claim founded on human nature and considered generally equitable and just. Therefore, these cases are decided, not on the legal right of the petitioner to be relieved from unlawful imprisonment or detention, as in the case of adults, but on the court's view of the best interests of those whose welfare requires that they be in custody of one person or another. Hence, the court is not bound to deliver a child into the custody of any claimant or of any person, but should, in the consideration of the facts, leave it in such custody as its welfare at the time appears to require. In short, the child's welfare is the supreme consideration."
+
+**On the requisites for the writ**
+
+> "The foregoing principles considered, the grant of the writ in the instant case will all depend on the concurrence of the following requisites: (1) that the petitioner has the right of custody over the minor; (2) that the rightful custody of the minor is being withheld from the petitioner by the respondent; and (3) that it is to the best interest of the minor concerned to be in the custody of petitioner and not that of the respondent."
+
+**On the first requisite (identity)**
+
+> "Petitioner does not have the right of custody over the minor Cristina because, by the evidence disclosed before the court a quo, Cristina has not been shown to be petitioner's daughter, Arabella. The evidence adduced before the trial court does not warrant the conclusion that Arabella is the same person as Cristina."
+
+**On the second requisite**
+
+> "Since we hold that petitioner has not been established by evidence to be entitled to the custody of the minor Cristina on account of mistaken identity, it cannot be said that private respondents are unlawfully withholding from petitioner the rightful custody over Cristina. At this juncture, we need not inquire into the validity of the mode by which private respondents acquired custodial rights over the minor, Cristina. This matter is not ripe for adjudication in this instant petition for habeas corpus."
+
+**On the third requisite (best interest)**
+
+> "We find that private respondents are financially, physically and spiritually in a better position to take care of the child, Cristina. They have the best interest of Cristina at heart. On the other hand, it is not to the best interest of the minor, Cristina, to be placed in the custody of petitioner, had the petitioner's custody rights over Cristina been established."
+
+**Authority relied upon**
+
+- Art. 231, Family Code (the court may deprive parents of parental authority or adopt other proper measures if the child's welfare so demands)
+- Art. 8, P.D. No. 603, Child and Youth Welfare Code (the child's welfare is the paramount consideration)
+- Sec. 1, Rule 102, Rules of Court (habeas corpus)
+- *Villavicencio v. Lukban*, 39 Phil. 778 (essential object and purpose of the writ)
+- *Salvana v. Gaela*, 55 Phil. 680 (habeas corpus is the proper remedy for parents to regain custody of a minor child)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Habeas corpus in custody cases determines who has the right of custody.** It is not limited to cases of illegal restraint of liberty. Parents may use it to recover a child held by a third person, even one who has the child of her own free will.
+2. **The child's welfare is the supreme consideration.** The court is not bound to deliver a child to any claimant and leaves the child in such custody as her welfare requires.
+3. **Three requisites must concur.** Johanna had to show that she had the right of custody, that it was being withheld, and that custody with her served the child's best interest.
+4. **Identity was not proven.** Neither Johanna nor the clinic doctors could say that Cristina was Arabella. Dr. Trono said several babies were at the clinic, and the dates did not fit. Arabella was at the clinic until April 1989, but the Alviars had taken Cristina in 1988 and had her baptized that year. So Cristina was not Arabella.
+5. **Without identity, the second requisite also failed.** Alviar was not withholding rightful custody from Johanna. The Court did not examine how the Alviars acquired custody.
+6. **Best interest favored the Alviars.** They were better placed financially, physically and spiritually. Johanna had no fixed income or stable job and planned to leave the country.
+7. **The Court left suspension and deprivation unresolved.** It did not decide whether abandonment is a ground for depriving or suspending parental authority under Art. 231, or whether Johanna's authority had ended, because it found no right of custody to begin with.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the appealed decision of the Court of Appeals in CA-G.R. SP No. 30574 is AFFIRMED IN TOTO. Costs against petitioner. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Termination and Suspension of Parental Authority
+
+**What the case contributes.** *Sombong* confirms that a parent's claim to custody gives way to the child's best interest, and that a court may deprive parents of parental authority if the child's welfare demands it (Art. 231). It does not apply the termination or suspension articles to the facts.
+
+**The rules on termination and suspension (Family Code).** These are my own reviewer's notes, not part of the Court's ruling. Please verify the wording before using them in an answer.
+
+| Effect | Ground | Provision |
+|---|---|---|
+| **Terminates permanently** | Death of the parents; death of the child; emancipation of the child | Art. 228 |
+| **Terminates, unless revived by final judgment** | Adoption of the child; appointment of a general guardian; judicial declaration of abandonment of the child in a case filed for the purpose; final judgment divesting the parent of authority; judicial declaration of absence or incapacity of the person exercising authority | Art. 229 |
+| **Suspended** | Conviction of a crime carrying civil interdiction; reinstated automatically on service of the penalty, pardon or amnesty | Art. 230 |
+| **Suspended or deprived by the court** | Treating the child with excessive harshness or cruelty; giving corrupting orders, counsel or example; compelling the child to beg; subjecting or allowing the child to be subjected to acts of lasciviousness. These include cases resulting from culpable negligence. Suspension or deprivation may be revoked if the cause has ceased and will not be repeated | Art. 231 |
+| **Permanently deprived** | Subjecting the child or allowing the child to be subjected to sexual abuse | Art. 232 |
+
+**The point of dispute in the lower courts.** The RTC held that abandonment is no longer a ground under Art. 231, and that only culpable negligence is. The CA held that abandonment is itself culpable negligence. The SC did not settle the matter, so *Sombong* is not authority on whether abandonment suspends or terminates parental authority.
+
+**Related rule.** Under Art. 213, FC, no child under seven may be separated from the mother unless the court finds compelling reasons. The RTC applied this rule, since Arabella was about five when the case was filed.
