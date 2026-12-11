@@ -1,0 +1,129 @@
+# CASE BRIEF
+
+**CCC v. DDD, EEE, FFF, GGG & HHH**
+G.R. No. 264846, February 5, 2024 (Third Division, Dimaampao, J.)
+
+*I prepared this from the full text of the decision on Lawphil. The ruling passages below are quoted from that text. The names are anonymized in the decision, so I use the initials as given. **The decision cites no article of the Family Code.** The Court decided the custody question under the requisites for a writ of habeas corpus involving minors, the paramount rule of the child's best interest, and Section 14 of A.M. No. 03-04-04-SC. The Family Code provisions on parental authority appear only in my reviewer's notes.*
+
+---
+
+## FACTS
+
+CCC married III, and they had two children, AAA and BBB. After seven years, the marriage turned sour. III left the marital home with the children and stayed at her parents' house. A Shari'a Court later dissolved the marriage by divorce. III then died. The children stayed in the care of III's relatives: EEE, her brother, and her sisters.
+
+EEE became the children's judicially appointed guardian. He worked as a seaman abroad but gave monthly support of ₱40,000 for the children.
+
+CCC later found the children living with III's siblings in an apartment. He filed a petition for habeas corpus and custody of the minors.
+
+At the hearing, AAA testified that CCC physically abused him, his sister, and their mother. AAA said CCC once went to the mother's town only to threaten her life, and that he refused to acknowledge her as his wife and the children as his own. AAA said he preferred to live with his mother's siblings and expressed deep hatred toward his father. BBB gave consistent testimony. She wanted to stay with her aunts and uncle, who treated her kindly, and she did not want to live with CCC because he already has another wife and children.
+
+CCC denied abandoning III and the children. He claimed that III's siblings influenced the children, that he had a new wife who agreed to take them in, and that he intended to address his past shortcomings.
+
+The RTC denied the petition, kept custody with EEE, and ordered CCC to give ₱40,000 monthly support. It also ordered counselling and gradual visitation. The CA affirmed, and CCC appealed to the SC.
+
+---
+
+## ISSUE
+
+After the mother's death, who is entitled to custody of the minor children: the surviving father, or the maternal uncle appointed by the court as their guardian, taking into account the children's best interest?
+
+---
+
+## RULING
+
+**On the purpose of habeas corpus in custody cases**
+
+> "A writ of habeas corpus shall extend to all cases where the rightful custody of any person is withheld from the persons entitled thereto. In cases involving minors, the purpose of a petition for habeas corpus is not limited to the production of the child before the court. The main purpose of the petition for habeas corpus is to determine who has the rightful custody over the child. In deciding custody issues, the child's welfare is the most important consideration."
+
+**On the court's task and the deference owed to the trial court**
+
+> "Along this grain, the trial court must carefully consider the totality of the circumstances. Ultimately, such issue is factual in nature, which the Court is not tasked to undertake under a Rule 45 petition as it is not a trier of facts. Thus, as a matter of sound practice and procedure, the Court defers and accords finality to the factual findings of trial courts."
+
+**On the requisites for the writ**
+
+> "As earlier adumbrated, in custody cases involving minors, the writ of habeas corpus is prosecuted for the purpose of determining the right of custody over a child. The grant of the writ depends on the concurrence of the following requisites: (1) that the petitioner has the right of custody over the minor; (2) that the rightful custody of the minor is being withheld from the petitioner by the respondent; and (3) that it is to the best interest of the minor concerned to be in the custody of petitioner and not that of the respondent."
+
+**On the factors for determining custody**
+
+> "Section 14 of A.M. No. 03-04-04-SC fleshes out the factors in determining custody, thus:
+>
+> Section 14. Factors to consider in determining custody. - In awarding custody, the court shall consider the best interests of the minor and shall give paramount consideration to his material and moral welfare. The best interests of the minor refer to the totality of the circumstances and conditions as are most congenial to the survival, protection, and feelings of security of the minor encouraging to his physical, psychological and emotional development. It also means the least detrimental available alternative for safeguarding the growth and development of the minor.
+>
+> The court shall also consider the following:
+>
+> (a) Any extrajudicial agreement which the parties may have bound themselves to comply with respecting the rights of the minor to maintain direct contact with the non custodial parent on a regular basis, except when there is an existing threat or danger of physical, mental, sexual or emotional violence which endangers the safety and best interests of the minor;
+>
+> (b) The desire and ability of one parent to foster an open and loving relationship between the minor and the other parent;
+>
+> (c) The health, safety and welfare of the minor;
+>
+> (d) Any history of child or spousal abuse by the person seeking custody or who has had any filial relationship with the minor, including anyone courting the parent;
+>
+> (e) The nature and frequency of contact with both parents;
+>
+> (f) Habitual use of alcohol, dangerous drugs or regulated substances;
+>
+> (g) Marital misconduct;
+>
+> (h) The most suitable physical, emotional, spiritual, psychological and educational environment for the holistic development and growth of the minor; and
+>
+> (i) The preference of the minor over seven years of age and of sufficient discernment, unless the parent chosen is unfit."
+
+**On the application to the facts**
+
+> "Here, both the RTC and the CA deep dived into the significant and negative inner feelings of hatred expressed by AAA and BBB towards petitioner. These sentiments stem from the purported physical and emotional abuses he had inflicted upon them and their deceased mother. Additionally, the minors explicitly stated their preference for their aunts and uncle to be their custodians. These circumstances provide sufficient justification for maintaining custody of the minors to respondents."
+
+> "In the same breath, it is worth noting that EEE, as the judicially appointed guardian, has been fulfilling his role responsibly. Petitioner failed to proffer any evidence to demonstrate the unfitness of EEE to continue acting as the guardian of his children. Thence, there are no compelling reasons to revoke EEE's guardianship and disturb the current custody arrangement."
+
+**Authority relied upon**
+
+- Rule 45, Rules of Court (the SC is not a trier of facts)
+- Sec. 14, A.M. No. 03-04-04-SC (Rule on Custody of Minors and Writ of Habeas Corpus in Relation to Custody of Minors)
+- *Bagtas v. Santos*, 621 Phil. 94 (2009) (purpose of habeas corpus in custody cases; child's welfare is paramount)
+- *Masbate v. Relucio*, 837 Phil. 515 (2018) (three requisites for the writ)
+- *Pascual v. Pangyarihan-Ang*, 872 Phil. 1035 (2020) (deference to trial court findings)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Custody is decided by the child's welfare.** The main purpose of habeas corpus in a custody case is to determine who has rightful custody, and the child's welfare is the most important consideration.
+2. **The petitioner must prove three requisites.** CCC had to show that he had the right of custody, that it was being withheld, and that custody with him served the children's best interest. He failed on the third.
+3. **Best interest is judged by the totality of circumstances.** Section 14 of A.M. No. 03-04-04-SC lists the factors. Two were decisive: the history of abuse and the children's preference.
+4. **The children's testimony carried weight.** AAA and BBB testified about physical and emotional abuse by CCC and expressed a clear preference for their aunts and uncle.
+5. **The guardian's fitness was unchallenged.** EEE was appointed by the court, had cared for the children, and supported them. CCC offered no proof that EEE was unfit.
+6. **The findings of the trial court were binding.** Custody is a factual question, and the SC does not review facts under Rule 45. It gave finality to the findings of the RTC, which the CA affirmed.
+7. **The Court's disposition did not extinguish CCC's role.** The RTC's orders on support, counselling, and gradual visitation remained.
+
+---
+
+## FALLO
+
+> "ACCORDINGLY, the Verified Appeal by Certiorari is hereby DENIED. The June 21, 2022 Decision and the November 14, 2022 Resolution of the Court of Appeals in CA-G.R. SP No. 10277-MIN are AFFIRMED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Who Exercises Parental Authority and Custody
+
+**What the case holds.** A surviving parent is not automatically entitled to custody. The writ of habeas corpus will issue only if it serves the child's best interest. A court-appointed guardian may keep custody against the surviving father when the evidence, including abuse and the children's own preference, supports that result.
+
+**The general rules on parental authority (Family Code).** The Court did not cite any of the following. These are my own reviewer's notes, from my recollection of the Family Code, so please verify the wording before using them in an answer.
+
+| Situation | Who exercises parental authority and custody | Provision |
+|---|---|---|
+| Parents together, children legitimate | The father and mother jointly. In case of disagreement, the father's decision prevails unless a court order says otherwise | Art. 211 |
+| One parent dies or is absent | The surviving or present parent continues | Art. 212 |
+| Parents separate | The parent designated by the court, taking into account all relevant considerations, especially the choice of a child over seven, unless that parent is unfit. No child under seven is to be separated from the mother unless the court finds compelling reasons | Art. 213 |
+| Illegitimate children | The mother | Art. 176, as amended by R.A. No. 9255 |
+| Death, absence or unsuitability of both parents | Substitute parental authority by the surviving grandparent; if several, the one designated by the court | Art. 214 |
+| No parent or judicially appointed guardian | In order: surviving grandparent, the oldest sibling over 21, the child's actual custodian over 21, unless unfit | Art. 216 |
+
+**How this case fits.** After III's death, Art. 212 would ordinarily allow CCC, as the surviving parent, to continue exercising parental authority. The Court did not discuss Art. 212 or the Family Code. It applied the child's best interest, A.M. No. 03-04-04-SC, and the facts of abuse and the children's preference. The case shows that the surviving parent's right gives way when the child's welfare requires it.
+
+**The three requisites for habeas corpus over a child.**
+
+1. The petitioner has the right of custody over the minor.
+2. The rightful custody is being withheld by the respondent.
+3. It is in the minor's best interest to be in the petitioner's custody, not the respondent's.
+
+**The key custody factors in Sec. 14, A.M. No. 03-04-04-SC.** The court considers the best interests of the minor, history of child or spousal abuse, and the minor's preference if over seven and of sufficient discernment, unless the chosen parent is unfit. It also considers the minor's health, safety and welfare, and the most suitable environment for the minor's growth.
