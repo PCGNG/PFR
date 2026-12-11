@@ -1,0 +1,152 @@
+**Sister Pilar Versoza v. People of the Philippines, et al.**
+G.R. No. 184535, September 3, 2019, 861 Phil. 230 (En Banc, Resolution, Per Curiam)
+
+**Topic:** Parental authority under the Family Code (transfer of parental authority through guardianship; how parental authority is exercised; child-caring institution's standing under R.A. No. 7610)
+
+---
+
+## FACTS
+
+Larry, a child with mild mental deficiency, was a ward of the Heart of Mary Villa, a licensed child-caring agency. Sister Versoza was its nursery supervisor. The Aguirre Spouses took Larry in as a ward, and the agency consented to their legal guardianship. The RTC later appointed them his legal guardians.
+
+When Larry was 24 years old, with a mental age of about eight, his guardian Pedro consented to a bilateral vasectomy on him, upon a psychiatrist's report that decision-making could be left to his guardian. Sister Versoza, as the former nursery supervisor of the agency, filed a criminal complaint against Pedro, Michelina (one of the Aguirres' children), and Dr. Pascual (the psychiatrist) for child abuse under Secs. 3 and 10 of R.A. No. 7610.
+
+The RTC dismissed the information for lack of probable cause and held that Sister Versoza had no legal capacity to sue, since parental authority had passed to the Aguirre Spouses and the agency's ties to Larry were severed. The CA affirmed. The OSG argued that the guardianship severed the ties between the agency and Larry. Sister Versoza died while her petition was pending in the SC, and no appeal was filed by the OSG.
+
+---
+
+## ISSUE
+
+When parental authority over a child has been transferred through guardianship to the guardians, does that transfer sever the child-caring institution's ties to the child, so that its officer or representative may no longer file a complaint for child abuse against the guardians under Sec. 27(d) of R.A. No. 7610? How should parental authority exercised by guardians be understood?
+
+---
+
+## RULING OF THE COURT (verbatim)
+
+**Parental authority may be transferred only as authorized by law (Family Code, Art. 210)**
+
+> "By itself, respondents' position of an almost jealous monopoly of parental authority may seem to have basis. Guardianship, similar to adoption, is one (1) of the instances under the Family Code where parental authority may be legally transferred:
+>
+> TITLE IX
+> Parental Authority
+>
+> . . . .
+>
+> ARTICLE 210. Parental authority and responsibility may not be renounced or transferred except in the cases authorized by law.
+>
+> . . . .
+>
+> ARTICLE 222. The courts may appoint a guardian of the child's property, or a guardian *ad litem* when the best interests of the child so require."
+
+**Rights and duties of those exercising parental authority (Family Code, Art. 220)**
+
+> "However, these provisions do not exist independently of other Family Code provisions pertaining to parental authority. In particular, Article 220 enumerates the rights and duties that parents and those exercising parental authority have to their children or wards:
+>
+> ARTICLE 220. The parents and those exercising parental authority shall have with respect to their unemancipated children or wards the following rights and duties:
+>
+> (1) To keep them in their company, to support, educate and instruct them by right precept and good example, and to provide for their upbringing in keeping with their means;
+>
+> (2) To give them love and affection, advice and counsel, companionship and understanding;
+>
+> (3) To provide them with moral and spiritual guidance, inculcate in them honesty, integrity, self-discipline, self-reliance, industry and thrift, stimulate their interest in civic affairs, and inspire in them compliance with the duties of citizenship;
+>
+> (4) To enhance, protect, preserve and maintain their physical and mental health at all times;
+>
+> (5) To furnish them with good and wholesome educational materials, supervise their activities, recreation and association with others, protect them from bad company, and prevent them from acquiring habits detrimental to their health, studies and morals;
+>
+> (6) To represent them, in all matters affecting their interests;
+>
+> (7) To demand from them respect and obedience;
+>
+> (8) To impose discipline on them as may be required under a the circumstances; and
+>
+> (9) To perform such other duties as are imposed by law upon parents and guardians."
+
+**Nature of parental authority**
+
+> "Taken together, the exercise of parental authority should be understood more as 'a sum of duties' to be exercised in favor of the child's best interest. The nature of parental authority was explained in *Santos, Sr. v. Court of Appeals*:
+>
+> The right of custody accorded to parents springs from the exercise of parental authority. Parental authority or patria potestas in Roman Law is the juridical institution whereby parents rightfully assume control and protection of their unemancipated children to the extent required by the latter's needs. It is a mass of rights and obligations which the law grants to parents for the purpose of the children s physical preservation and development, as well as the cultivation of their intellect and the education of their heart and senses. As regards parental authority, 'there is no power, but a task; no complex of rights, but a sum of duties; no sovereignty but a sacred trust for the welfare of the minor.'"
+
+**R.A. No. 7610, Sec. 27 (who may file a complaint)**
+
+> "SECTION 27. Who May File a Complaint. — Complaints on cases of unlawful acts committed against children as enumerated herein may be filed by the following:
+>
+> (a) Offended party;
+> (b) Parents or guardians;
+> (c) Ascendant or collateral relative within the third degree of consanguinity;
+> (d) Officer, social worker or representative of a licensed child-caring institution;
+> (e) Officer or social worker of the Department of Social Welfare and Development;
+> (f) Barangay chairman; or
+> (g) At least three (3) concerned responsible citizens where the violation occurred."
+
+**R.A. No. 7610, Sec. 3(a) (definition of "children")**
+
+> "SECTION 3. Definition of Terms. —
+>
+> (a) 'Children' refers to person below eighteen (18) years of age or those over but are unable to fully take care of themselves or protect themselves from abuse, neglect, cruelty, exploitation or discrimination because of a physical or mental disability or condition[.]"
+
+**Rules on who may appeal in criminal cases (dispositive ground)**
+
+> "As a private complainant to the criminal action, petitioner's role is confined to being a mere witness, her interest in the case limited to only the civil liability. Only the State, through the Office of the Solicitor General, can appeal the criminal aspect of the case. Thus, absent any action on the part of the Office of the Solicitor General, the appeal cannot prosper."
+
+> "Moreover, considering that petitioner died during the pendency of this case, she no longer has the legal capacity to pursue the appeal."
+
+---
+
+## RATIO DECIDENDI (verbatim)
+
+**1. The guardians' authority is a responsibility, not a monopoly**
+
+> "The authority granted to the Aguirre Spouses to raise Larry as their ward is a responsibility that went beyond the mere transfer of the child's physical custody. When they were granted guardianship, the Aguirre Spouses committed themselves to protect and uphold Larry's best interests. The State entrusted Larry's growth and development to the Aguirre Spouses, so that when the time comes, he may be an empowered citizen of the country, capable of making his own choices and fully undertaking his own responsibilities."
+
+**2. Transfer of parental authority does not sever the institution's standing to protect the child**
+
+> "Granted, family affairs cannot always be subject to the State's inquiry, especially if no one comes forward to shed light on ongoing abuses, or worse still, if the abused merely sees the acts as matters of fact. Indeed, in child abuse cases, the parents or guardians may be the abusers themselves. Those entrusted with the care and protection of the child could very well be complicit in the abuse, if not its perpetrators. In these situations, allowing another person to represent the abused becomes apparent and more urgent, which is why barangay chairs, social workers, and concerned responsible citizens are enjoined to file a complaint. When the abuse happens, no one else will protect them from such harm."
+
+> "Thus, the argument that the transfer of parental authority has severed all ties between Larry and Heart of Mary Villa does not hold water. To tolerate this line of reasoning would be to allow the persistence of abuses against children. Under no circumstances must child abuse be allowed to hide behind a shroud of secrecy, even more so if it is committed under the guise of parental authority. The title of a parent or guardian is not a magic word to be wielded with immunity. With it comes the ultimate responsibility of raising the child or ward under the best conditions, allowing him or her to mature into an empowered individual."
+
+**3. A person with cognitive disability is a "child" under R.A. No. 7610 based on mental age**
+
+> "The provision recognizes a distinction between a person's chronological age and mental age, such that someone with cognitive disability, regardless of his or her chronological age, would automatically be entitled to the protective mantle of the law."
+
+> "In light of this interpretation, and based on the distinction set forth in Section 3(a), a person who has a cognitive disability would be considered a child under Republic Act No. 7610 based on his or her mental age, not chronological age."
+
+> "In this case, it is without question that, despite his chronological age, Larry is a child under the law. He has a mild mental deficiency rendering him incapable of making crucial decisions on his own, let alone fend for himself. At the time of the vasectomy, he had a mental age of an 8-year-old."
+
+**4. The substantive issue was not decided**
+
+> "While the case before us presents a novel issue, this Court reached the consensus that the action must be denied for lack of a party, on account of petitioner's death, and for lack of an appeal from the Office of the Solicitor General. Therefore, the substantive issue of whether there was a violation of Republic Act No. 7610 will not be tackled here."
+
+---
+
+## FALLO (verbatim)
+
+> "WHEREFORE, the Petition is DENIED.
+>
+> SO ORDERED."
+
+---
+
+## WHAT THE DECISION SAYS ON PARENTAL AUTHORITY, AND WHAT IT LEAVES UNADDRESSED
+
+| Point | What the Court said |
+|---|---|
+| **Transfer of parental authority** | "Parental authority and responsibility may not be renounced or transferred except in the cases authorized by law" (Art. 210). Guardianship and adoption are instances where it may be legally transferred. |
+| **Appointment of guardians** | "The courts may appoint a guardian of the child's property, or a guardian *ad litem* when the best interests of the child so require" (Art. 222). |
+| **Content of parental authority** | Art. 220 sets out the rights and duties of "parents and those exercising parental authority," including support, love and counsel, protection of mental and physical health, representation, and discipline. |
+| **Character of the authority** | "[A] sum of duties" exercised for the child's best interest. Not "an almost jealous monopoly." |
+| **Effect of guardianship on others' standing** | The transfer "has [not] severed all ties" between the child and the child-caring institution. Sec. 27(d) of R.A. No. 7610 lets its officer or representative file a complaint. |
+| **Who is a "child"** | Under R.A. No. 7610, Sec. 3(a), a person over 18 who cannot fully protect himself because of disability is a child, determined by mental age. |
+| **Special parental authority (Arts. 218–219)** | Not discussed in the decision. |
+| **Whether the vasectomy was child abuse** | Not decided. |
+
+---
+
+## CONTROLLING PRINCIPLES (review points)
+
+1. Parental authority and responsibility cannot be renounced or transferred except in cases authorized by law (Art. 210). Guardianship and adoption are such cases.
+2. Parental authority, including that exercised by guardians, is "a sum of duties" and "a sacred trust" for the child's welfare, with the rights and duties listed in Art. 220. It is not a license for immunity from scrutiny.
+3. A transfer of parental authority to a legal guardian does not strip a licensed child-caring institution's officer, social worker or representative of the right to file a complaint for child abuse (R.A. No. 7610, Sec. 27(d)).
+4. A person with cognitive disability is a "child" under R.A. No. 7610, Sec. 3(a), determined by mental age, not chronological age.
+5. A private complainant in a criminal case is a mere witness. Only the State, through the OSG, may appeal the criminal aspect. The petitioner's death extinguished her legal capacity to pursue the appeal. The Court did not decide whether the vasectomy was child abuse.
