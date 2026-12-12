@@ -1,0 +1,113 @@
+**Republic v. Coseteng-Magpayo** (Republic of the Philippines v. Julian Edward Emerson Coseteng-Magpayo a.k.a. Julian Edward Emerson Marquez-Lim Coseteng)
+G.R. No. 189476, February 2, 2011, 656 Phil. 550; 641 SCRA 533 (Third Division, Carpio Morales, J.)
+
+*You sent only the case name, so I assumed the topic is the use of names and surnames, continuing from* Remo*,* Stephanie Garcia *and* Miller*. Tell me if you want another topic. I prepared this from the full text of the decision on the SC E-Library, and the ruling passages below are quoted from it. The decision cites no provision of the Family Code. It rests on Rules 103 and 108 of the Rules of Court and on prior cases.*
+
+---
+
+## FACTS
+
+Julian's birth certificate shows that his parents, Fulvio and Anna, married each other. Julian claimed that his parents were never legally married. He presented an NSO certification that his mother does not appear in its national indices of marriage. He also presented school records from elementary to college and his own child's birth certificate, all showing him using the surname "Coseteng." He had also run and won as Quezon City councilor under the name "Julian M.L. Coseteng."
+
+Julian filed a petition under Rule 103 in the RTC of Quezon City to change his name from "Julian Edward Emerson Coseteng Magpayo" to "Julian Edward Emerson Marquez-Lim Coseteng." Notice was published and the OSG was furnished a copy. No one opposed, and an order of general default was entered. His birth was registered in Makati, but neither the Makati civil registrar nor his parents were parties.
+
+The RTC granted the petition. It ordered the Makati civil registrar to delete the entry on the date and place of his parents' marriage, change his last name from "Magpayo" to "Coseteng," delete "Coseteng" from the middle name, and delete his father's name. The Republic appealed on a pure question of law. It argued that deleting the marriage entry changes Julian's civil status from legitimate to illegitimate and needs an adversary proceeding. It also argued that the RTC went beyond what Julian's prayer asked for.
+
+---
+
+## ISSUE
+
+May a person use a Rule 103 petition for change of name to drop his father's surname and adopt his mother's surname on the claim that his parents were never married, where that would change his status from legitimate to illegitimate?
+
+---
+
+## RULING
+
+**On the grounds for a change of name under Rule 103**
+
+> "A person can effect a change of name under Rule 103 (CHANGE OF NAME) using valid and meritorious grounds including (a) when the name is ridiculous, dishonorable or extremely difficult to write or pronounce; (b) when the change results as a legal consequence such as legitimation; (c) when the change will avoid confusion; (d) when one has continuously used and been known since childhood by a Filipino name, and was unaware of alien parentage; (e) a sincere desire to adopt a Filipino name to erase signs of former alienage, all in good faith and without prejudicing anybody; and (f) when the surname causes embarrassment and there is no showing that the desired change of name was for a fraudulent purpose or that the change of name would prejudice public interest. Respondent's reason for changing his name cannot be considered as one of, or analogous to, recognized grounds, however."
+
+**On the distinction from *Alfon v. Republic***
+
+> "The present petition must be differentiated from Alfon v. Republic of the Philippines. In Alfon, the Court allowed the therein petitioner, Estrella Alfon, to use the name that she had been known since childhood in order to avoid confusion. Alfon did not deny her legitimacy, however. She merely sought to use the surname of her mother which she had been using since childhood. Ruling in her favor, the Court held that she was lawfully entitled to use her mother's surname, adding that the avoidance of confusion was justification enough to allow her to do so. In the present case, however, respondent denies his legitimacy."
+
+**On the effect of the change on his civil status**
+
+> "The change being sought in respondent's petition goes so far as to affect his legal status in relation to his parents. It seeks to change his legitimacy to that of illegitimacy. Rule 103 then would not suffice to grant respondent's supplication."
+
+> "Labayo-Rowe v. Republic categorically holds that 'changes which may affect the civil status from legitimate to illegitimate . . . are substantial and controversial alterations which can only be allowed after appropriate adversary proceedings . . .'"
+
+**On the applicable rule and venue**
+
+> "Since respondent's desired change affects his civil status from legitimate to illegitimate, Rule 108 applies."
+
+> "Rule 108 clearly directs that a petition which concerns one's civil status should be filed in the civil registry in which the entry is sought to be cancelled or corrected - that of Makati in the present case, and 'all persons who have or claim any interest which would be affected thereby' should be made parties to the proceeding."
+
+**On the separate nature of Rules 103 and 108 (quoting *Republic v. Belmonte*)**
+
+> "The procedure recited in Rule 103 regarding change of name and in Rule 108 concerning the cancellation or correction of entries in the civil registry are separate and distinct. They may not be substituted one for the other for the sole purpose of expediency. To hold otherwise would render nugatory the provisions of the Rules of Court allowing the change of one's name or the correction of entries in the civil registry only upon meritorious grounds. . . ."
+
+**On the failure to implead**
+
+> "Republic v. Labrador mandates that 'a petition for a substantial correction or change of entries in the civil registry should have as respondents the civil registrar, as well as all other persons who have or claim to have any interest that would be affected thereby.' It cannot be gainsaid that change of status of a child in relation to his parents is a substantial correction or change of entry in the civil registry."
+
+**On the rule that applies to substantial changes**
+
+> "IN FINE, when a petition for cancellation or correction of an entry in the civil register involves substantial and controversial alterations including those on citizenship, legitimacy of paternity or filiation, or legitimacy of marriage, a strict compliance with the requirements of Rule 108 of the Rules of Court is mandated."
+
+**Authority relied upon**
+
+- Rule 103, Rules of Court (change of name), especially Sec. 2 (residency requirement)
+- Rule 108, Rules of Court (cancellation or correction of entries in the civil registry), Secs. 1, 3, 4 and 5
+- *Republic v. Hernandez*, 323 Phil. 606 (1996) (valid grounds for a change of name)
+- *Alfon v. Republic*, 186 Phil. 600 (1980) (use of the mother's surname to avoid confusion)
+- *Labayo-Rowe v. Republic*, 168 SCRA 294 (1988) (substantial and controversial alterations need an adversary proceeding, with indispensable parties impleaded)
+- *Republic v. Belmonte*, 241 Phil. 966 (1988) (Rules 103 and 108 are separate and distinct)
+- *Republic v. Labrador*, 305 SCRA 438 (1999) (all persons who would be affected must be made respondents)
+- *Barco v. CA*, 465 Phil. 39 (2004), and *Republic v. Kho*, 526 SCRA 177 (2007) (publication of notice may cure the failure to implead a party left out inadvertently)
+- *Republic v. Capote*, 514 SCRA 76 (2007) (distinguished)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Julian's reason was not a recognized ground.** The grounds for a change of name under Rule 103 are limited. His wish to drop his father's surname because his parents were not married was neither one of them nor analogous to one.
+2. ***Alfon* did not help him.** Alfon admitted her legitimacy and only asked to use the mother's surname she had always used, to avoid confusion. Julian denied his own legitimacy. His petition would change his legal status in relation to his parents.
+3. **A change from legitimate to illegitimate is substantial and controversial.** It can be allowed only after an appropriate adversary proceeding. Rule 108, not Rule 103, governs it.
+4. **Rules 103 and 108 cannot substitute for each other.** They have different requirements and may not be used for expediency.
+5. **Julian did not comply with Rule 108.** He filed in Quezon City instead of Makati, where the birth was registered. He also failed to implead the Makati civil registrar and the affected parties, including his parents.
+6. **Publication and notice did not cure the defect.** The petition was a Rule 103 petition and did not meet the Rule 108 requirements. Unlike *Barco* and *Kho*, the omitted parties were not simply unknown. Julian's own father and mother were known and were never impleaded.
+7. **The RTC went beyond the prayer.** Julian prayed only for a change of name, yet the RTC ordered the deletion of his father's name and of the marriage entry.
+8. **A strict compliance with Rule 108 is required.** When a petition involves substantial and controversial alterations, including legitimacy of paternity or filiation or legitimacy of marriage, strict compliance is mandatory.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is, in light of the foregoing discussions, GRANTED. The January 8, 2009 Decision of Branch 77 of the Regional Trial Court of Quezon City in SP Proc. No. Q-0863058 is NULLIFIED. SO ORDERED."
+
+---
+
+## REVIEW NOTES: Use of Names and Surnames
+
+**The rule.** A change of name is allowed only on proper grounds and through the proper remedy. A change that touches legitimacy, filiation, or other civil status is not a simple change of name. It needs a Rule 108 adversary proceeding in which the civil registrar and everyone affected are parties.
+
+**Rule 103 and Rule 108 compared.**
+
+| | Rule 103 (change of name) | Rule 108 (correction of entries) |
+|---|---|---|
+| Purpose | A change of name on valid grounds | Cancelling or correcting entries in the civil register |
+| Substantial or status-changing alterations | Not the proper vehicle | Proper, but only after a full adversary proceeding |
+| Venue | RTC of the petitioner's residence (three-year residency) | RTC of the province where the civil registry is located |
+| Parties | The petitioner, with notice and publication | The civil registrar and all persons who have or claim an interest |
+
+**Valid grounds under Rule 103, as listed by the Court.** The name is ridiculous, dishonorable, or extremely difficult to write or pronounce. The change is a legal consequence, such as legitimation. The change avoids confusion. The person has used a Filipino name since childhood, unaware of alien parentage. There is a sincere desire to adopt a Filipino name to erase signs of former alienage. The surname causes embarrassment, with no fraudulent purpose and no prejudice to public interest.
+
+**Link to the earlier briefs.**
+
+- *Miller* (2019): the same principle, that legitimacy and filiation cannot be collaterally attacked in a petition for correction of entries.
+- *Stephanie Garcia*: the Court allowed the mother's surname as the middle name of an adopted illegitimate child.
+- *Remo*: a woman who chose to use her husband's surname could not revert to her maiden name at will.
+- *Coseteng-Magpayo*: the Court did not decide whether Julian's parents were married or whether he is legitimate, and his birth certificate entries stayed in place.
+
+**Reviewer's notes.** These are my own notes, so please verify them before using them in an answer. From my recollection of the Family Code, legitimate children principally use the father's surname (Art. 364, Civil Code), and illegitimate children use the mother's surname unless they qualify under Art. 176 as amended by R.A. No. 9255 to use the father's. A later resolution, *Gan v. Republic* (G.R. No. 207147, September 14, 2016), appeared in my search as having treated *Coseteng-Magpayo* as inapplicable to an illegitimate child who sought a change of name without altering status, so check it before relying on this case in that setting.
