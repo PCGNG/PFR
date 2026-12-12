@@ -1,0 +1,123 @@
+**Miller v. Miller y Espenida** (Glenn M. Miller, substituted by his heirs, v. Joan Miller y Espenida a.k.a. Johnlyn Miller y Espenida and the Local Civil Registrar of Gubat, Sorsogon)
+G.R. No. 200344, August 28, 2019, 860 Phil. 463; 116 O.G. No. 45, 7220 (Nov. 9, 2020) (Third Division, Leonen, J.)
+
+*I prepared this from the full text of the decision on the SC E-Library. The ruling passages below are quoted from that text. **The Court did not decide Joan's right to the surname or whether she proved her filiation.** It held that a Rule 108 petition is the wrong vehicle for attacking legitimacy and filiation. The parties' arguments on the surname (Art. 368 of the Civil Code, Art. 176 of the Family Code, R.A. No. 9255) and on proof of filiation (Arts. 172 and 173, FC) appear in the decision only as arguments. The review notes keep the Court's holding separate from those arguments.*
+
+---
+
+## FACTS
+
+John was legally married to Beatriz, and they had four legitimate children, including Glenn. Joan was born in 1982. She claimed to be John's illegitimate child with Lennie, and her birth certificate listed John as her father. Two birth certificates existed for her, both naming John as father and bearing the surname Miller. Neither showed John's name or signature in the space for the parent's affidavit of acknowledgment. Joan admitted that John did not sign her birth certificate.
+
+John died in 1990. Joan, through Lennie, sued for partition and accounting of John's estate. Glenn separately filed a petition under Rule 108 of the Rules of Court to cancel Joan's birth certificate and have the registrar replace her surname "Miller" with "Espenida." He argued that John had never acknowledged Joan.
+
+Joan said John openly and continuously treated her as his child. She grew up on his ranch and he financed her schooling. He mentioned her in a letter to Lennie. In his holographic will he gave her one-eighth of his estate. By a separate document he named his daughter Betty as Joan's guardian and her inheritance's administrator, and Betty obtained an educational plan for her. Glenn disputed the authenticity of these documents.
+
+The RTC dismissed Glenn's petition and ordered Joan to continue using the surname Miller. It held that John's recognition in a will and other authentic writings was a consummated act of acknowledgment. The CA affirmed, relying on Arts. 172 and 173 of the Family Code and the holographic will. Glenn's heirs appealed to the SC.
+
+---
+
+## ISSUE
+
+May the legitimacy and filiation of Joan, and so her right to use the surname "Miller," be attacked and decided in a Rule 108 petition for correction of entries in her certificate of live birth?
+
+---
+
+## RULING
+
+**On the opening principle**
+
+> "The legitimacy and filiation of children cannot be collaterally attacked in a petition for correction of entries in the certificate of live birth."
+
+**On the nature of the petition**
+
+> "This Court stresses that Glenn's initiatory pleading before the Regional Trial Court of Masbate City is a Petition for Correction of Entries in the Certificate of Live Birth of Joan Miller y Espenida. This type of petition is governed by Rule 108 of the Rules of Court."
+
+**On the limited scope of Rule 108 (quoting *In re Barretto*)**
+
+> ". . . the summary procedure for correction of entries in the civil registry under article 412 of the Civil Code and Rule 108 of the Rules of Court is confined to 'innocuous or clerical errors, such as misspellings and the like, errors that are visible to the eyes or obvious to the understanding' or corrections that are not controversial and are supported by indubitable evidence."
+
+**On the application to the facts**
+
+> "Here, petitioners sought the correction of private respondent's surname in her birth certificate registered as Local Civil Registrar No. 825. They want her to use her mother's surname, Espenida, instead of Miller, claiming that she was not an acknowledged illegitimate child of John."
+
+> "What petitioners seek is not a mere clerical change. It is not a simple matter of correcting a single letter in private respondent's surname due to a misspelling. Rather, private respondent's filiation will be gravely affected, as changing her surname from Miller to Espenida will also change her status. This will affect not only her identity, but her successional rights as well. Certainly, this change is substantial."
+
+**On the proper remedy (quoting *Braza*)**
+
+> "In Braza v. The City Civil Registrar of Himamaylan City, Negros Occidental, this Court emphasized that 'legitimacy and filiation can be questioned only in a direct action seasonably filed by the proper party, and not through collateral attack[.]' Moreover, impugning the legitimacy of a child is governed by Article 171 of the Family Code, not Rule 108 of the Rules of Court."
+
+**Authority relied upon**
+
+- Rule 108, Rules of Court (cancellation or correction of entries in the civil registry), especially Secs. 1 and 2
+- Art. 412, Civil Code (judicial order required to change an entry in the civil register)
+- Art. 171, Family Code (who may impugn the legitimacy of a child)
+- *In re Barretto v. The Local Registrar of Manila*, 165 Phil. 858 (1976) (the summary procedure is confined to clerical errors or uncontroversial corrections supported by indubitable evidence)
+- *Braza v. The City Civil Registrar of Himamaylan City*, 622 Phil. 654 (2009) (legitimacy and filiation can be questioned only in a direct action by the proper party)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Rule 108 covers only clerical or uncontested corrections.** The summary procedure of Rule 108 and Art. 412 is limited to innocuous or clerical errors, or corrections that are not controversial and are supported by indubitable evidence.
+2. **Glenn's petition was a substantial change.** Replacing Joan's surname Miller with Espenida would change her status as John's illegitimate child. That would affect her identity and her successional rights.
+3. **Legitimacy and filiation need a direct action.** A direct action must be brought in due time by the proper party. A collateral attack in a Rule 108 petition is not allowed. Challenging legitimacy is governed by Art. 171 of the Family Code.
+4. **Both courts exceeded the scope of the petition.** The RTC and the CA declared Joan's legitimacy and filiation in a case about the correction of an entry. Those declarations were void.
+5. **The Court did not weigh the evidence of filiation.** It left untouched the arguments on the holographic will, letters, and guardianship document, and the arguments on Art. 368 of the Civil Code, Art. 176 of the Family Code, and R.A. No. 9255. All of these may be raised in a proper direct action.
+6. **The petition for correction stayed dismissed.** The dismissal was proper because the petition could not prosper under Rule 108.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the Petition for Review on Certiorari is PARTIALLY GRANTED. The Court of Appeals' June 30, 2011 Decision and February 3, 2012 Resolution in CA-G.R. CV No. 84826 are AFFIRMED insofar as they affirm the November 26, 2004 Judgment of the Regional Trial Court of Masbate City, Branch 48 in Spec. Proc. No. 4703, which dismissed the Petition for Correction of Entries in the Certificate of Live Birth of Joan Miller y Espenida.
+>
+> However, the declarations of the Court of Appeals and the Regional Trial Court as to the legitimacy and filiation of private respondent Joan Miller y Espenida are NULLIFIED and SET ASIDE. The Regional Trial Court's other pronouncements in its November 26, 2004 Judgment are also NULLIFIED and SET ASIDE.
+>
+> This Decision is WITHOUT PREJUDICE to the refiling of the appropriate action before the proper court.
+>
+> Finally, this Court resolves to treat the Memorandum of petitioners . . . as a formal administrative complaint against Judge Jacinta B. Tambago of Branch 48, Regional Trial Court, Masbate City. The administrative complaint is referred to the Office of the Court Administrator for proper investigation, report, and recommendation. SO ORDERED."
+
+---
+
+## REVIEW NOTES
+
+### A. Use of Surname
+
+**What the Court held.** Questions about the surname of an illegitimate child cannot be settled in a Rule 108 petition when the change would affect her filiation. The Court did not decide which surname Joan may use.
+
+**The arguments the Court left open.**
+
+| Argument | Made by | Status |
+|---|---|---|
+| Art. 368, Civil Code applies because Joan was born in 1982, so an illegitimate child bears the mother's surname | Glenn's heirs | Not decided |
+| Art. 176, FC, as amended by R.A. No. 9255, cannot be applied retroactively because it would dilute the hereditary rights of the compulsory heirs | Glenn's heirs | Not decided |
+| R.A. No. 9255 applies to illegitimate children born before or after its effectivity | Joan | Not decided |
+| The father's right to prove non-filiation during his lifetime (Art. 176) is a condition for the child to use his surname, and John's death ended it | Glenn's heirs | Not decided |
+
+**The rule on the illegitimate child's surname (Art. 176, FC, as amended by R.A. No. 9255).** The following is my own reviewer's note, from my recollection, so please verify it. An illegitimate child uses the surname of the mother. The child may use the surname of the father if the father expressly recognized the filiation through the record of birth in the civil register, or by an admission in a public document or a private handwritten instrument made by the father. The father may sue during his lifetime to prove non-filiation.
+
+**Related cases.** In *Remo*, the surname of a married woman was governed by Art. 370 of the Civil Code. In *Stephanie Garcia*, an adopted child kept her mother's surname as her middle name. In *Miller*, the Court did not reach the surname question.
+
+### B. Proof of Illegitimacy
+
+**What the Court held.** Filiation and legitimacy must be litigated in a direct action, not collaterally in a civil registry correction. The RTC and CA findings on filiation were nullified.
+
+**The evidence in the case, which the Court did not evaluate.**
+
+| Evidence | Where it stands |
+|---|---|
+| Two birth certificates naming John as father, but with no signature or affidavit of acknowledgment | Not evaluated; compare *Cabatania* and *Ara*, where a birth certificate without the parent's participation was weak |
+| Holographic will giving Joan one-eighth of the estate | The CA treated the will as sufficient proof under Arts. 172 and 173, citing *Gono-Javier* (a will is an authentic writing and no further judicial action is needed); the SC left the question open |
+| Letter, guardianship document, educational plan, and school support | The RTC treated them as acts of recognition; Glenn disputed their authenticity; the SC left the question open |
+
+**The standard rules (Arts. 172 and 175, FC).** The two tiers below come from the earlier briefs. They are not from this decision.
+
+| Tier | Proof |
+|---|---|
+| **Primary** | (1) Record of birth in the civil register, or a final judgment; (2) admission in a public document or a signed private handwritten instrument by the parent |
+| **Secondary** (only if the primary proof is absent) | (1) Open and continuous possession of the status of a child; (2) any other means allowed by the Rules of Court and special laws |
+
+**Who may attack legitimacy.** Art. 171, FC governs the impugning of legitimacy. In *De Jesus v. Estate of Dizon* (briefed earlier), the Court also held that legitimacy cannot be attacked collaterally.
+
+**Procedural point on timing.** The following is my own reviewer's note. John died in 1990, so under Art. 175 an action based on the secondary proof would have to be brought during the alleged parent's lifetime (see *Ara*). The Court did not discuss this, since it dismissed the case on the wrong remedy. A later decision, *Lee v. Lee* (G.R. No. 180802, 2022), quotes the opening sentence of *Miller*. Please read it for how the Court has treated Rule 108 and filiation afterward.
