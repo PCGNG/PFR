@@ -1,0 +1,104 @@
+**Guerrero v. Regional Trial Court of Ilocos Norte, Br. XVI, and Hernando**
+G.R. No. 109068, January 10, 1994, 229 SCRA 274 (First Division, Bellosillo, J.)
+
+*I prepared this from the full text of the decision on ChanRobles. The ruling passages below are quoted from that text. The Court cites Arts. 149 and 151 of the Family Code and refers to Art. 150 only by description. My review notes on Art. 150 and on compromise are labeled as reviewer's notes.*
+
+---
+
+## FACTS
+
+Guerrero sued Hernando in an accion publiciana to recover a lot, with damages. The complaint did not allege that the parties had made earnest efforts toward a compromise. Hernando did not move to dismiss and did not raise the omission in his answer.
+
+At the pre-trial, the RTC judge noted that Guerrero and Hernando are married to half-sisters, so they are brothers-in-law. The judge treated this as a family relationship and required Guerrero to amend the complaint to allege that earnest efforts toward a compromise had been made and failed. The judge considered the omission a jurisdictional defect.
+
+Guerrero argued that brothers by affinity are not members of the same family, and that Hernando had waived the defect by not raising it. The RTC denied the motion for reconsideration. When Guerrero did not amend within five days, the RTC dismissed the case without prejudice. Guerrero appealed to the SC.
+
+---
+
+## ISSUES
+
+1. Are brothers-in-law "members of the same family" under the Family Code, so that a suit between them requires an allegation of earnest efforts toward a compromise?
+2. Is the absence of that allegation a ground for dismissal that Hernando waived by not raising it in a motion to dismiss or in his answer?
+
+---
+
+## RULING
+
+**On the policy behind the rule**
+
+> "The Constitution protects the sanctity of the family and endeavors to strengthen it as a basic autonomous social institution. This is also embodied in Art. 149, and given flesh in Art. 151, of the Family Code, which provides:
+>
+> Art. 151. No suit between members of the same family shall prosper unless it should appear from the verified complaint or petition that earnest efforts toward a compromise have been made, but that the same had failed. If it is shown that no such efforts were in fact made, the case must be dismissed.
+>
+> This rule shall not apply to cases which may not be the subject of compromise under the Civil Code."
+
+> "Art. 149. The family, being the foundation of the nation, is a basic social institution which public policy cherishes and protects. Consequently, family relations are governed by law and no custom, practice and agreement destructive of the family shall be recognized or given effect." (Footnote 3 of the decision)
+
+**On the mandatory nature of the rule**
+
+> "Considering that Art. 151 herein-quoted starts with the negative word 'No', the requirement is mandatory that the complaint or petition, which must be verified, should allege that earnest efforts towards a compromise have been made but that the same failed, so that '[i]f it is shown that no such efforts were in fact made, the case must be dismissed.'"
+
+> "Further, Art. 151 is contemplated by Sec. 1, par. (j), Rule 16, of the Rules of Court which provides as a ground for motion to dismiss '(t)hat the suit is between members of the same family and no earnest efforts towards a compromise have been made.'"
+
+**On the reason for the requirement (Code Commission)**
+
+> "This rule is introduced because it is difficult to imagine a sadder and more tragic spectacle than a litigation between members of the same family. It is necessary that every effort should be made toward a compromise before a litigation is allowed to breed hate and passion in the family. It is known that a lawsuit between close relatives generates deeper bitterness than between strangers . . . A litigation in a family is to be lamented far more than a lawsuit between strangers . . ."
+
+**On who are members of the same family**
+
+> "But the instant case presents no occasion for the application of the above-quoted provisions. As early as two decades ago, we already ruled in Gayon v. Gayon that the enumeration of 'brothers and sisters' as members of the same family does not comprehend 'sisters-in-law'. In that case, then Chief Justice Concepcion emphasized that 'sisters-in-law' (hence, also 'brothers-in-law') are not listed under Art. 217 of the New Civil Code as members of the same family. Since Art. 150 of the Family Code repeats essentially the same enumeration of 'members of the family', we find no reason to alter existing jurisprudence on the matter. Consequently, the court a quo erred in ruling that petitioner Guerrero, being a brother-in-law of private respondent Hernando, was required to exert earnest efforts towards a compromise before filing the present suit."
+
+**On waiver of the defect**
+
+> "As regards the second issue, we need only reiterate our ruling in O'Laco v. Co Cho Chit, citing Mendoza v. Court of Appeals, that the attempt to compromise as well as the inability to succeed is a condition precedent to the filing of a suit between members of the same family, the absence of such allegation in the complaint being assailable at any stage of the proceeding, even on appeal, for lack of cause of action."
+
+> "It is not therefore correct, as petitioner contends, that private respondent may be deemed to have waived the aforesaid defect in failing to move or dismiss or raise the same in the Answer."
+
+**On the dismissal for failure to comply with the court's order**
+
+> "A review of the assailed orders does not show any directive which Guerrero supposedly defied. . . . Moreover, since the assailed orders do not find support in our jurisprudence but, on the other hand, are based on an erroneous interpretation and application of the law, petitioner could not be bound to comply with them."
+
+**Authority relied upon**
+
+- Sec. 12, Art. II, 1987 Constitution (sanctity of the family)
+- Arts. 149 and 151, Family Code; Art. 150, Family Code (enumeration of family members)
+- Arts. 217 and 222, Civil Code (the precursor provisions)
+- Sec. 1(j), Rule 16, Rules of Court (ground for a motion to dismiss); Sec. 3, Rule 17, Rules of Court (dismissal for failure to comply with an order)
+- *Gayon v. Gayon*, 36 SCRA 104 (1970) (sisters-in-law are not members of the same family)
+- *O'Laco v. Co Cho Chit*, G.R. No. 58010, March 31, 1993, and *Mendoza v. CA*, 19 SCRA 756 (1967) (an attempt to compromise is a condition precedent)
+- *Fule v. CA*, G.R. No. 79094, June 22, 1988 (a negative word in a rule makes it mandatory)
+
+---
+
+## RATIO DECIDENDI
+
+1. **Art. 151 is mandatory.** It begins with the negative word "No," so a suit between members of the same family cannot prosper unless the verified complaint alleges that earnest efforts toward a compromise were made and failed.
+2. **The rule protects the family.** Public policy cherishes the family, and a lawsuit between relatives breeds hate and passion.
+3. **Brothers-in-law are not members of the same family.** Art. 150 gives the same enumeration of family members as Art. 217 of the Civil Code. *Gayon* excluded sisters-in-law, and so brothers-in-law are excluded too. The relationship here was by affinity, which the law does not count, so the RTC wrongly required Guerrero to allege earnest efforts.
+4. **A defect in a case that Art. 151 does cover is not waived.** The attempt to compromise is a condition precedent to the cause of action. The omission may be attacked at any stage, even on appeal, for lack of cause of action. So Hernando's silence would have been no waiver if the case had been covered.
+5. **Guerrero did not defy any order.** The RTC's orders only warned him that the complaint should be amended and that he should do so if he so desired. They were also based on an erroneous reading of the law, so he was not bound by them. Dismissal for failure to comply with an order was therefore unjustified.
+6. **The Court left a factual question open.** Hernando argued that the wives, who are half-sisters, were interested in the land, which would make the suit one between half-sisters. The Court left this to the RTC to resolve on remand.
+
+---
+
+## FALLO
+
+> "WHEREFORE, the petition is GRANTED and the appealed Orders of 7 December 1992, 22 December 1992 and 29 January 1993 are SET ASIDE. The Regional Trial Court of Laoag City, Branch 16, or whichever branch of the court the case may now be assigned, is directed to continue with Civil Case No. 10084-16 with deliberate dispatch. SO ORDERED."
+
+---
+
+## REVIEW NOTES: The Family
+
+**The rule in the case.** A suit between members of the same family cannot prosper unless the verified complaint alleges earnest efforts at compromise that failed. "Family" for this purpose is limited to the persons the law lists.
+
+**Who are "members of the same family" (Art. 150, FC).** The following is my own reviewer's note, since the decision describes Art. 150 only generally. Family relations are those between husband and wife, between parents and children, among other ascendants and descendants, and among brothers and sisters, whether of the full or half-blood. Relatives by affinity, such as brothers-in-law and sisters-in-law, are outside the list.
+
+**Later developments from *Hontiveros v. RTC* (G.R. No. 125465, June 29, 1999).** I read this decision while searching for the case, and it quotes *Guerrero*. These are my own reviewer's notes.
+
+- A complaint is not dismissed for jurisdiction simply because the verification required by Art. 151 is missing. Verification is a formal requirement, and the court can order the complaint verified.
+- The inclusion of a stranger to the family as a party takes the case out of Art. 151. The spouses of the brothers were considered strangers, since the law gives no effect to relationship by affinity.
+- The Court did not rule on whether Art. 151 amends the Rules of Court, since it was not the *lis mota* of the case.
+
+**Cases outside Art. 151.** The second paragraph excludes cases that may not be the subject of compromise under the Civil Code. From my recollection of Art. 2035, Civil Code, these include the civil status of persons, the validity of a marriage or a legal separation, any ground for legal separation, future support, the jurisdiction of courts, and future legitime. Please verify before using.
+
+**Contrast with the cases on family status.** In *Remo*, the Court dealt with the name a married woman may use. In *Stephanie Garcia*, the Court dealt with the surname of an adopted child. In *Guerrero*, the Court dealt with procedural consequences of family relationship. In each, the relationship defined by law decides the rights and duties.
